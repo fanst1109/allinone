@@ -55,7 +55,13 @@ $$\frac{\text{Sáng}_1}{\text{Sáng}_2} = \left(\frac{1000}{100}\right)^2 = 10^2
 > - *"Kính nghiệp dư 200 mm thấy được gì?"* — Vành Sao Thổ, các vệ tinh Galileo của Sao Mộc, nhiều tinh vân — vì thu sáng ~800 lần mắt.
 
 > 🔁 **Thực hành.** Kính A có khẩu độ 40 cm, kính B 20 cm. A thu sáng gấp mấy lần B?
-> <details><summary>Đáp án</summary>$(40/20)^2 = 2^2 = 4$ lần. (Không phải 2 lần — nhớ bình phương!)</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: khả năng thu sáng $\propto D^2$ (diện tích) — lập tỉ số $(D_A/D_B)^2$.
+>
+> $(40/20)^2 = 2^2 = 4$ lần. (Không phải 2 lần — nhớ bình phương!)
+> </details>
 
 > 📝 **Tóm tắt mục 1.** Khẩu độ = cái xô hứng photon. Lượng sáng $\propto D^2$. Đây là công dụng chính của kính, quan trọng hơn phóng đại.
 
@@ -111,7 +117,13 @@ $$\begin{aligned}
 > - *"Tại sao $\theta$ phụ thuộc $\lambda$?"* — Vì nhiễu xạ mạnh hơn với bước sóng dài. Kính vô tuyến ($\lambda$ rất dài) cần khẩu độ **khổng lồ** (hàng chục–trăm mét) để có cùng độ phân giải.
 
 > 🔁 **Thực hành.** Cùng khẩu độ, quan sát bằng tia hồng ngoại ($\lambda$ lớn hơn khả kiến) thì độ phân giải tốt hơn hay kém hơn?
-> <details><summary>Đáp án</summary>**Kém hơn** ($\theta$ lớn hơn) vì $\theta \propto \lambda$. Bước sóng dài → nhiễu xạ mạnh → khó tách hai điểm. Muốn bù phải tăng D.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: tiêu chí Rayleigh $\theta \propto \lambda / D$ — giữ $D$, tăng $\lambda$ thì $\theta$ (góc phân giải được) to hay nhỏ đi?
+>
+> **Kém hơn** ($\theta$ lớn hơn) vì $\theta \propto \lambda$. Bước sóng dài → nhiễu xạ mạnh → khó tách hai điểm. Muốn bù phải tăng D.
+> </details>
 
 > 📝 **Tóm tắt mục 2.** Độ phân giải $\theta = 1{,}22\lambda/D$. $\theta$ nhỏ = nét hơn. Khẩu độ lớn → $\theta$ nhỏ ($\propto 1/D$). Bước sóng dài → $\theta$ lớn ($\propto \lambda$). Khí quyển có thể làm kính mặt đất kém hơn lý thuyết.
 
@@ -147,7 +159,13 @@ $$\begin{aligned}
 > ❓ **Câu hỏi tự nhiên.** *"Vì sao kính lớn đều là phản xạ?"* — Vì thấu kính lớn rất nặng, chỉ đỡ được ở viền (giữa võng xuống), và bị quang sai màu. Gương đỡ được toàn bộ mặt sau và không quang sai màu → mọi kính khổng lồ (Hubble, Keck, JWST) đều dùng gương.
 
 > 🔁 **Thực hành.** Kính khẩu độ 80 mm. Phóng đại hữu ích tối đa khoảng bao nhiêu?
-> <details><summary>Đáp án</summary>~2× khẩu độ(mm) $= 2 \times 80 = 160\times$. Zoom quá mức này chỉ phóng to ảnh mờ.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: quy tắc kinh nghiệm: phóng đại hữu ích tối đa ≈ 2× khẩu độ tính bằng mm.
+>
+> ~2× khẩu độ(mm) $= 2 \times 80 = 160\times$. Zoom quá mức này chỉ phóng to ảnh mờ.
+> </details>
 
 > 📝 **Tóm tắt mục 3.** Phóng đại $= f_{\text{vật}}/f_{\text{thị}}$, đổi bằng thị kính. Hữu ích tối đa ~2× khẩu độ(mm). Kính lớn dùng gương (phản xạ).
 
@@ -206,7 +224,13 @@ $$\begin{aligned}
 > - *"Vì sao Hubble vẫn hữu ích dù nhỏ hơn kính mặt đất?"* — Trên khí quyển, không bị turbulence → đạt độ phân giải gần giới hạn lý thuyết θ ~0.06″, ổn định.
 
 > 🔁 **Thực hành.** Muốn quan sát tia X từ đĩa khí quanh một lỗ đen, kính mặt đất có làm được không?
-> <details><summary>Đáp án</summary>**Không.** Khí quyển chặn gần hết tia X. Phải dùng kính không gian (như Chandra) đặt trên khí quyển.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: tra cửa sổ khí quyển: tia X có lọt xuống mặt đất không? Nếu không thì kính phải đặt ở đâu?
+>
+> **Không.** Khí quyển chặn gần hết tia X. Phải dùng kính không gian (như Chandra) đặt trên khí quyển.
+> </details>
 
 > 📝 **Tóm tắt mục 4.** Phổ điện từ: radio → IR → khả kiến → UV → X → gamma (λ giảm, năng lượng tăng). Mỗi dải kể chuyện khác → quan sát đa bước sóng. Khí quyển chỉ mở "cửa sổ" khả kiến + vô tuyến → các dải khác cần kính không gian (Hubble, JWST, Chandra).
 

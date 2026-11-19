@@ -799,7 +799,7 @@ Số đo: NoPool 250 ns/op / 192 B/op / 2 allocs vs WithPool 200 ns/op / 32 B/op
 
 ### Lời giải BT5
 
-1. **Foo và Baz** statistically significant (p < 0.001). **Bar không** (p=0.604 > 0.05).
+1. **Foo và Baz** statistically significant (p &lt; 0.001). **Bar không** (p=0.604 > 0.05).
 2. **Bar** không có % vì benchstat ẩn khi p ≥ 0.05 — chênh lệch không phân biệt được với noise. `~` hàm ý "không đáng kể".
 3. **Phụ thuộc context**:
    - Nếu Foo và Baz đều là hot path: chọn cái có **tổng tiết kiệm** lớn hơn = `Δns × calls_per_second`. Baz tiết kiệm 20ns/call, Foo tiết kiệm 150ns/call → Foo có lẽ thắng nếu cả 2 cùng tần suất.

@@ -103,7 +103,13 @@ $$v \approx c\,z = 300\,000 \ \text{km/s} \times 0{,}0102 = 3060 \ \text{km/s}$$
 > - *"Có thiên hà nào dịch xanh (lùi lại gần) không?"* — Có, vài thiên hà rất gần (như Andromeda) đang tiến về ta vì lực hấp dẫn cục bộ thắng giãn nở. Giãn nở Hubble chỉ thắng ở khoảng cách lớn.
 
 > 🔁 **Thực hành.** Vạch chuẩn $\lambda_0 = 500 \ \text{nm}$, đo được $\lambda = 515 \ \text{nm}$. Tính $z$ và $v$.
-> <details><summary>Đáp án</summary>$z = (515-500)/500 = 15/500 = 0{,}03$. $v \approx cz = 300\,000 \times 0{,}03 = 9000 \ \text{km/s}$. (Và $d = 9000/70 \approx 129 \ \text{Mpc}$.)</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: $z = (\lambda - \lambda_0)/\lambda_0$, rồi $v \approx cz$ với $c = 300\,000$ km/s.
+>
+> $z = (515-500)/500 = 15/500 = 0{,}03$. $v \approx cz = 300\,000 \times 0{,}03 = 9000 \ \text{km/s}$. (Và $d = 9000/70 \approx 129 \ \text{Mpc}$.)
+> </details>
 
 ---
 
@@ -123,7 +129,13 @@ $$v \approx c\,z = 300\,000 \ \text{km/s} \times 0{,}0102 = 3060 \ \text{km/s}$$
 > ❓ **Câu hỏi tự nhiên.** *"Nếu không có tâm thì Big Bang nổ ở đâu?"* — Ở **khắp nơi**. Lúc đầu toàn bộ không gian (kể cả chỗ bây giờ là bạn) bị nén cực nóng đặc. Giãn nở là *không gian tự lớn ra*, không phải vật chất văng ra từ một điểm. (Lesson 02 nói kỹ.)
 
 > 🔁 **Thực hành.** Trong mô hình bánh mì nho, nếu một quan sát viên ngồi trên hạt nho ở rìa ổ bánh, người đó có thấy mình là tâm không?
-> <details><summary>Đáp án</summary>Có. Người đó vẫn thấy mọi hạt khác lùi xa mình, hạt xa lùi nhanh hơn — y hệt người ở giữa ổ. Không hạt nào phân biệt được mình "ở rìa" chỉ bằng quan sát giãn nở. Đó là ý nghĩa "không có tâm".</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: thử đứng ở hạt nho RÌA: mọi hạt khác vẫn lùi xa và hạt xa lùi nhanh hơn — có phép đo nào phân biệt được rìa với tâm không?
+>
+> Có. Người đó vẫn thấy mọi hạt khác lùi xa mình, hạt xa lùi nhanh hơn — y hệt người ở giữa ổ. Không hạt nào phân biệt được mình "ở rìa" chỉ bằng quan sát giãn nở. Đó là ý nghĩa "không có tâm".
+> </details>
 
 ---
 
@@ -151,7 +163,13 @@ t_H &= \frac{1}{H_0} = \frac{1}{2{,}268 \times 10^{-18}} = 4{,}41 \times 10^{17}
 > ❓ **Câu hỏi tự nhiên.** *"Vì sao $t_H = 14$ tỉ nhưng tuổi thật là 13.8 tỉ? Sai do đâu?"* — Vì $t_H$ giả định giãn nở **đều mãi mãi**. Thực tế hấp dẫn từng hãm giãn nở (làm vũ trụ trẻ hơn ước lượng đơn giản), rồi năng lượng tối lại tăng tốc (Lesson 03). Hai hiệu ứng gần triệt tiêu nên $1/H_0$ trùng hợp rất sát tuổi thật.
 
 > 🔁 **Thực hành.** Nếu $H_0$ đo được lớn hơn (vd $100 \ \text{km/s/Mpc}$), tuổi vũ trụ ước lượng sẽ lớn hơn hay nhỏ hơn?
-> <details><summary>Đáp án</summary>Nhỏ hơn. $t_H = 1/H_0$, $H_0$ lớn ⇒ $t_H$ nhỏ. $H_0 = 100$ cho $t_H \approx 9{,}8$ tỉ năm. (Đây từng là "khủng hoảng tuổi" lịch sử: $H_0$ lớn cho vũ trụ trẻ hơn cả các sao già nhất — vô lý — nên $H_0$ phải nhỏ hơn.)</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: tuổi Hubble $t_H = 1/H_0$ — $H_0$ nằm ở mẫu số, tăng $H_0$ thì $t_H$ đi đâu?
+>
+> Nhỏ hơn. $t_H = 1/H_0$, $H_0$ lớn ⇒ $t_H$ nhỏ. $H_0 = 100$ cho $t_H \approx 9{,}8$ tỉ năm. (Đây từng là "khủng hoảng tuổi" lịch sử: $H_0$ lớn cho vũ trụ trẻ hơn cả các sao già nhất — vô lý — nên $H_0$ phải nhỏ hơn.)
+> </details>
 
 > 📝 **Tóm tắt toàn bài.**
 > - **Định luật Hubble**: $v = H_0 \, d$, $H_0 \approx 70 \ \text{km/s/Mpc}$. Thiên hà càng xa lùi càng nhanh.

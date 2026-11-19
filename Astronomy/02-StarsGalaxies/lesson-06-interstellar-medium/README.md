@@ -31,7 +31,13 @@ Sau bài này bạn sẽ:
 > ⚠ **Lỗi thường gặp.** Nghĩ "không gian giữa sao là chân không tuyệt đối". Sai — nó cực loãng nhưng không trống. Chính lượng bụi nhỏ bé này gây hiệu ứng quan sát rõ rệt (làm đỏ, tắt sáng) trên quãng đường hàng nghìn năm ánh sáng.
 
 > 🔁 **Thực hành.** Khí hay bụi chiếm khối lượng lớn hơn trong ISM?
-> <details><summary>Đáp án</summary>Khí (~99%). Bụi chỉ ~1% khối lượng, nhưng gây hiệu ứng quang học (làm đỏ, tắt sáng) lớn không cân xứng với khối lượng.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: tách 2 chuyện: tỉ lệ KHỐI LƯỢNG (khí ~99%) với mức ảnh hưởng quang học (bụi gây đỏ/tắt sáng) — câu hỏi hỏi cái nào?
+>
+> Khí (~99%). Bụi chỉ ~1% khối lượng, nhưng gây hiệu ứng quang học (làm đỏ, tắt sáng) lớn không cân xứng với khối lượng.
+> </details>
 
 ---
 
@@ -64,7 +70,13 @@ Sau bài này bạn sẽ:
 > - *"Cái gì biến HI thành HII?"* — Bức xạ tử ngoại năng lượng cao từ các sao **O và B** (nóng > 25.000 K) bứt electron khỏi nguyên tử hydro, tạo vùng HII (vùng Strömgren) bao quanh chúng.
 
 > 🔁 **Thực hành.** Bạn quan sát một đám khí phát mạnh vạch Hα 656 nm màu đỏ. Đó là trạng thái hydro nào, và gần nó có gì?
-> <details><summary>Đáp án</summary>HII (hydro ion hóa). Hα phát ra khi electron tái hợp với proton → gần đó phải có sao nóng (O/B) phát tử ngoại đang ion hóa khí.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: vạch Hα sinh ra khi electron TÁI HỢP với proton — vậy hydro phải đang ở trạng thái nào, và cái gì ion hóa nó?
+>
+> HII (hydro ion hóa). Hα phát ra khi electron tái hợp với proton → gần đó phải có sao nóng (O/B) phát tử ngoại đang ion hóa khí.
+> </details>
 
 ---
 
@@ -96,7 +108,13 @@ Sau bài này bạn sẽ:
 > - *"Bụi có chặn được mọi bước sóng không?"* — Không. Bước sóng **càng dài càng ít bị chặn**: hồng ngoại và radio xuyên qua bụi tốt → kính hồng ngoại (JWST) nhìn được vào trong các đám mây sinh sao mà kính nhìn-thấy không thấy.
 
 > 🔁 **Thực hành.** Một sao thật màu trắng-xanh nhưng quan sát thấy hơi vàng-cam. Bụi đã làm gì?
-> <details><summary>Đáp án</summary>Reddening: bụi tán xạ/chặn ánh xanh mạnh hơn ánh đỏ → màu quan sát dịch về phía đỏ (vàng-cam) so với màu thật. Đồng thời sao mờ đi (extinction).</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: bụi tán xạ ánh XANH mạnh hơn ánh đỏ — màu quan sát bị kéo về phía nào so với màu thật?
+>
+> Reddening: bụi tán xạ/chặn ánh xanh mạnh hơn ánh đỏ → màu quan sát dịch về phía đỏ (vàng-cam) so với màu thật. Đồng thời sao mờ đi (extinction).
+> </details>
 
 ---
 
@@ -114,7 +132,13 @@ Sau bài này bạn sẽ:
 > ⚠ **Lỗi thường gặp.** Nhầm tinh vân **phản xạ** (xanh, vì tán xạ xanh) với tinh vân **phát xạ** (đỏ, vì Hα). Mẹo: phản xạ = xanh (như bầu trời xanh do tán xạ), phát xạ = đỏ (Hα). Và **tinh vân hành tinh** không liên quan hành tinh — là sao nhỏ chết (xem [Lesson 05](../lesson-05-star-death/)).
 
 > 🔁 **Thực hành.** Một đám mây trông như vệt đen cắt ngang dải sáng phía sau, không tự phát sáng. Loại nào?
-> <details><summary>Đáp án</summary>Tinh vân tối (dark nebula) — bụi dày che ánh sáng phía sau, ví dụ Tinh vân Đầu Ngựa.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: phân loại tinh vân theo cách nó tương tác ánh sáng: không tự phát sáng, chỉ CHE nền phía sau → loại nào?
+>
+> Tinh vân tối (dark nebula) — bụi dày che ánh sáng phía sau, ví dụ Tinh vân Đầu Ngựa.
+> </details>
 
 ---
 
@@ -142,7 +166,13 @@ $$\frac{M_J(B)}{M_J(A)} = \left(\frac{40}{10}\right)^{3/2} = 4^{3/2} = 4 \cdot \
 > - *"Sinh ra một sao hay nhiều sao?"* — Thường **nhiều**: một đám lớn vỡ thành nhiều mảnh (fragmentation), mỗi mảnh thành một sao → sao thường sinh theo **cụm (cluster)**.
 
 > 🔁 **Thực hành.** Hai đám cùng khối lượng và mật độ, một ở 10 K, một ở 100 K. Đám nào dễ sụp đổ sinh sao?
-> <details><summary>Đáp án</summary>Đám 10 K. Vì $M_J \propto T^{3/2}$, đám lạnh có khối lượng Jeans nhỏ hơn → khối lượng thật dễ vượt ngưỡng → dễ sụp.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: khối lượng Jeans $M_J \propto T^{3/2}$ — đám lạnh có ngưỡng sụp đổ cao hay thấp hơn?
+>
+> Đám 10 K. Vì $M_J \propto T^{3/2}$, đám lạnh có khối lượng Jeans nhỏ hơn → khối lượng thật dễ vượt ngưỡng → dễ sụp.
+> </details>
 
 ---
 

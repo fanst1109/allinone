@@ -291,7 +291,7 @@ Tỉ lệ $[\text{HCO}_3^-]/[\text{H}_2\text{CO}_3]$ trong máu = 20:1. Tính pH
 
 (Thực tế ~ 7.4 do thêm hệ thống đệm protein/phosphate.)
 
-Nếu pH máu < 7.35 → **acidosis** (toan máu); > 7.45 → **alkalosis** (kiềm máu). Cả 2 đều nguy hiểm.
+Nếu pH máu &lt; 7.35 → **acidosis** (toan máu); > 7.45 → **alkalosis** (kiềm máu). Cả 2 đều nguy hiểm.
 
 ### 📝 Tóm tắt mục 4
 

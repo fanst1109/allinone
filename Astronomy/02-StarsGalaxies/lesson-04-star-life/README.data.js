@@ -44,7 +44,13 @@ Sau bài này bạn sẽ:
 > ⚠ **Lỗi thường gặp.** Tưởng "áp suất do nhiệt hạch nổ tung đẩy ra". Không hẳn — áp suất chủ yếu là **áp suất nhiệt của khí** (và áp suất bức xạ ở sao nặng). Nhiệt hạch chỉ *duy trì nhiệt độ* để giữ áp suất đó. Nếu nhiệt hạch là "vụ nổ" thì sao đã tan; thực ra nó là "lò sưởi" điều hòa.
 
 > 🔁 **Thực hành.** Điều gì xảy ra với một sao nếu nhiệt hạch ở lõi đột ngột yếu đi?
-> <details><summary>Đáp án</summary>Áp suất giảm → hấp dẫn thắng → lõi **co lại**. Co lại làm nhiệt độ tăng (nén khí) → có thể khơi lại nhiệt hạch (hoặc đốt nhiên liệu nặng hơn). Đây là động lực của giai đoạn cuối đời sao (Lesson 05).</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: lần theo chuỗi cân bằng thủy tĩnh: nhiệt hạch yếu → áp suất giảm → bên nào thắng, và co lại làm nhiệt độ đi đâu?
+>
+> Áp suất giảm → hấp dẫn thắng → lõi **co lại**. Co lại làm nhiệt độ tăng (nén khí) → có thể khơi lại nhiệt hạch (hoặc đốt nhiên liệu nặng hơn). Đây là động lực của giai đoạn cuối đời sao (Lesson 05).
+> </details>
 
 ---
 
@@ -77,7 +83,13 @@ Mỗi phản ứng tiêu 4 proton → tiêu $3{,}6 \\times 10^{38}$ proton/giây
 > - *"Heli sản phẩm có cháy tiếp không?"* — Chưa, trong giai đoạn dải chính. Heli tích lại ở lõi; chỉ khi hydro lõi cạn và lõi co nóng lên ~100 triệu K thì heli mới cháy (Lesson 05).
 
 > 🔁 **Thực hành.** Sao 5 M☉ (lớp B) chủ yếu dùng cơ chế nào? Vì sao?
-> <details><summary>Đáp án</summary>**Chu trình CNO.** Vì sao nặng có lõi nóng hơn (>17 triệu K), nơi CNO (nhạy T) vượt trội chuỗi p–p. Đó cũng là lý do nó đốt nhiên liệu cực nhanh.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: so nhiệt độ lõi sao 5 M☉ với ngưỡng ~17 triệu K — cơ chế nào (p–p hay CNO) nhạy nhiệt độ hơn và thắng ở lõi nóng?
+>
+> **Chu trình CNO.** Vì sao nặng có lõi nóng hơn (>17 triệu K), nơi CNO (nhạy T) vượt trội chuỗi p–p. Đó cũng là lý do nó đốt nhiên liệu cực nhanh.
+> </details>
 
 ---
 
@@ -128,7 +140,13 @@ Mỗi phản ứng tiêu 4 proton → tiêu $3{,}6 \\times 10^{38}$ proton/giây
 > ⚠ **Lỗi thường gặp.** Quên dấu **âm** trong số mũ → kết luận ngược (sao nặng sống lâu). Luôn nhớ: số mũ $-2{,}5$ ⇒ **nặng = ngắn**.
 
 > 🔁 **Thực hành.** Sao $4 \\ M_\\odot$ sống được bao lâu (so với 10 tỉ năm của Mặt Trời)?
-> <details><summary>Đáp án</summary>$\\dfrac{t}{t_\\odot} = 4^{-2{,}5} = (2^2)^{-2{,}5} = 2^{-5} = \\dfrac{1}{32} = 0{,}03125$; $t = 10 \\text{ tỉ} \\times 0{,}03125 \\approx 313$ triệu năm.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: tuổi thọ dải chính: $t \\propto M^{-2{,}5}$ — tính $4^{-2{,}5}$ qua $4 = 2^2$ rồi nhân 10 tỉ năm.
+>
+> $\\dfrac{t}{t_\\odot} = 4^{-2{,}5} = (2^2)^{-2{,}5} = 2^{-5} = \\dfrac{1}{32} = 0{,}03125$; $t = 10 \\text{ tỉ} \\times 0{,}03125 \\approx 313$ triệu năm.
+> </details>
 
 ---
 
@@ -162,7 +180,13 @@ Mỗi phản ứng tiêu 4 proton → tiêu $3{,}6 \\times 10^{38}$ proton/giây
 > ⚠ **Lỗi thường gặp.** Tưởng tiền sao đã "cháy" nhiệt hạch. Chưa — tiền sao sáng nhờ **co hấp dẫn**, nhiệt hạch chỉ bật khi lõi chạm ~10 triệu K. Ranh giới đó mới là lúc "sao thật" ra đời.
 
 > 🔁 **Thực hành.** Một vật khối lượng $0{,}05 \\ M_\\odot$ co lại từ đám mây. Nó có trở thành sao dải chính không?
-> <details><summary>Đáp án</summary>**Không.** $0{,}05 \\ M_\\odot < 0{,}08 \\ M_\\odot$ → lõi không bao giờ đạt ~10 triệu K để đốt hydro → thành **sao lùn nâu**, không vào dải chính.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: so khối lượng với ngưỡng đốt hydro $0{,}08 \\ M_\\odot$ — dưới ngưỡng thì lõi có đạt ~10 triệu K không?
+>
+> **Không.** $0{,}05 \\ M_\\odot < 0{,}08 \\ M_\\odot$ → lõi không bao giờ đạt ~10 triệu K để đốt hydro → thành **sao lùn nâu**, không vào dải chính.
+> </details>
 
 ---
 

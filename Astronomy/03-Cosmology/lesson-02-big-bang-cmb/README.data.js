@@ -52,7 +52,13 @@ Sau bài này bạn sẽ:
 > - *"Vì sao trước tái kết hợp vũ trụ mờ đục?"* — Vì electron tự do tán xạ photon rất mạnh (như sương mù tán xạ ánh đèn pha). Hết electron tự do thì hết sương mù.
 
 > 🔁 **Thực hành.** Vì sao ta **không thể** quan sát trực tiếp vũ trụ ở thời điểm trước tái kết hợp bằng ánh sáng?
-> <details><summary>Đáp án</summary>Vì trước tái kết hợp vũ trụ mờ đục (plasma tán xạ photon). Ánh sáng không thoát ra được. CMB chính là "bức tường" xa nhất ta thấy được bằng ánh sáng — gọi là *mặt tán xạ cuối (last scattering surface)*. Muốn nhìn xa hơn phải dùng neutrino hoặc sóng hấp dẫn.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: trước tái kết hợp vũ trụ là plasma — photon bị tán xạ liên tục thì ánh sáng có truyền thẳng tới ta được không?
+>
+> Vì trước tái kết hợp vũ trụ mờ đục (plasma tán xạ photon). Ánh sáng không thoát ra được. CMB chính là "bức tường" xa nhất ta thấy được bằng ánh sáng — gọi là *mặt tán xạ cuối (last scattering surface)*. Muốn nhìn xa hơn phải dùng neutrino hoặc sóng hấp dẫn.
+> </details>
 
 ---
 
@@ -98,7 +104,13 @@ Arno Penzias và Robert Wilson (Bell Labs) đo anten vi sóng và mãi không lo
 > ❓ **Câu hỏi tự nhiên.** *"Vì sao một tiếng ù tình cờ lại quan trọng đến thế?"* — Vì nó là **dự đoán được kiểm chứng**: Big Bang *tiên đoán* nền nhiệt vài Kelvin từ trước; mô hình vũ trụ tĩnh (steady state) thì không. Đo được đúng nền đó → ủng hộ mạnh Big Bang, loại bỏ đối thủ.
 
 > 🔁 **Thực hành.** Nếu vũ trụ tương lai giãn thêm gấp đôi nữa, nhiệt độ CMB sẽ thành bao nhiêu?
-> <details><summary>Đáp án</summary>Giãn gấp đôi ⇒ bước sóng dài gấp đôi ⇒ nhiệt độ giảm một nửa: $2{,}725 / 2 \\approx 1{,}36 \\ \\text{K}$. CMB sẽ ngày càng lạnh khi vũ trụ giãn.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: nhiệt độ CMB $\\propto 1/a$ (nghịch với hệ số giãn) — giãn gấp đôi thì $T$ thành bao nhiêu?
+>
+> Giãn gấp đôi ⇒ bước sóng dài gấp đôi ⇒ nhiệt độ giảm một nửa: $2{,}725 / 2 \\approx 1{,}36 \\ \\text{K}$. CMB sẽ ngày càng lạnh khi vũ trụ giãn.
+> </details>
 
 ---
 

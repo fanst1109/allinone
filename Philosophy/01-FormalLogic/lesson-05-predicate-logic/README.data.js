@@ -156,6 +156,8 @@ Bốn ví dụ, verify từng bước:
 > Dịch câu: "Mọi số nguyên tố lớn hơn 2 đều là số lẻ" sang ký hiệu.
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Khuôn "Mọi A đều B" = ∀x(A(x) → B(x)); đặc điểm phụ (lớn hơn 2) gộp vào vế trái bằng ∧. Sau ∀ dùng →, không dùng ∧.
+>
 > \`∀x ( NgTố(x) ∧ LớnHơn2(x) → Lẻ(x) )\`
 > — hoặc dùng hằng: \`∀x ( NgTố(x) ∧ x > 2 → Lẻ(x) )\`
 >
@@ -215,6 +217,8 @@ Bốn ví dụ:
 > Dịch câu: "Có người không đồng ý với tôi."
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Khuôn "Có A là B" = ∃x(A(x) ∧ B(x)) — sau ∃ dùng ∧, không dùng →.
+>
 > \`∃x ( Người(x) ∧ ¬ĐồngÝVớiTôi(x) )\`
 >
 > Đọc: "Tồn tại ít nhất một x vừa là người vừa không đồng ý với tôi."
@@ -268,6 +272,8 @@ Chiều ngược:
 > 🔁 **Thực hành.**
 > Phủ định câu: "Không ai trong lớp hiểu bài" — \`∀x(TrongLớp(x)→¬HiểuBài(x))\`.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đẩy ¬ qua lượng từ: ¬∀ ≡ ∃¬, rồi khai triển ¬(A→B) ≡ A∧¬B.
 >
 > \`¬∀x(TrongLớp(x)→¬HiểuBài(x))\`
 > ≡ \`∃x¬(TrongLớp(x)→¬HiểuBài(x))\`

@@ -123,6 +123,8 @@ Bảng chân lý của \`p → q, q ∴ p\`:
 > "Nếu là kim loại thì dẫn điện. Đồng dẫn điện. ∴ Đồng là kim loại."
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Ký hiệu hóa về khuôn p→q, q ∴ p rồi so với modus ponens. Kết luận tình cờ đúng không cứu được cấu trúc sai — tìm phản ví dụ cùng khuôn (vật dẫn điện không phải kim loại).
+>
 > **Có** — đây là khẳng định hậu kiện (\`p → q, q ∴ p\`). Tuy nhiên kết luận tình cờ đúng (đồng đúng là kim loại). Nhưng lập luận vẫn **không hợp lệ** vì cấu trúc sai: graphite (than chì) cũng dẫn điện nhưng không phải kim loại — phản ví dụ cho thấy dạng lập luận này có thể dẫn đến kết luận sai.
 > Lập luận hợp lệ phải là: "Đồng là kim loại. Mọi kim loại dẫn điện. ∴ Đồng dẫn điện." (modus ponens)
 > </details>
@@ -200,6 +202,8 @@ Dòng phản ví dụ chứng minh lập luận **không hợp lệ**.
 > "Nếu học đại học thì kiếm được việc tốt. Lan không học đại học. ∴ Lan không kiếm được việc tốt."
 > Lập luận này mắc ngụy biện gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Ký hiệu hóa: p→q, ¬p ∴ ¬q. Tìm trường hợp p = F mà q = T (đạt q bằng con đường khác) — tiền đề đều T, kết luận F.
 >
 > **Phủ định tiền kiện**: \`p → q, ¬p ∴ ¬q\`. Sai vì Lan có thể học nghề, tự kinh doanh, hay có kỹ năng đặc biệt mà không cần bằng đại học — đây là dòng p = F, q = T (phản ví dụ).
 > </details>

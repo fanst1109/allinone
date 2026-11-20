@@ -78,6 +78,8 @@ Phát biểu trong lễ nhậm chức → tạo ra nghĩa vụ pháp lý và đ�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Hỏi: nói câu này có THỰC HIỆN luôn hành động nó nêu không (xin lỗi, cá cược)? Có = performative (không đánh giá T/F); chỉ mô tả = constative.
+>
 > 1. **Constative — T.** Câu mô tả sự kiện thiên nhiên, có thể kiểm tra.
 > 2. **Performative.** Nói câu này = thực hiện hành động xin lỗi. Không thể đánh giá "đúng/sai" — chỉ "thành thật/không thành thật", "phù hợp ngữ cảnh/không".
 > 3. **Performative.** Nói câu này trong đúng hoàn cảnh cá cược = tạo ra nghĩa vụ trả tiền nếu thua.
@@ -151,6 +153,8 @@ Lấy ví dụ cụ thể: Trong cuộc họp, sếp nói với nhân viên:
 > Phân tích câu sau thành 3 tầng: *"Anh có biết đèn đỏ không?"* — nói với tài xế vừa vượt đèn đỏ.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tách 3 tầng Austin: locutionary = nghĩa đen của câu; illocutionary = hành động người nói định thực hiện; perlocutionary = hiệu ứng gây ra ở người nghe.
 >
 > - **Locutionary:** Câu hỏi về nhận thức của tài xế đối với đèn đỏ.
 > - **Illocutionary:** Khiển trách (reproach) / cáo buộc vi phạm — không phải hỏi thật về kiến thức.
@@ -241,6 +245,8 @@ John Searle (1969, *Speech Acts*; 1979, *Expression and Meaning*) hệ thống h
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Soi "hướng khớp" của từng câu: mô tả thế giới (assertive), đòi người nghe làm (directive), ràng buộc chính mình (commissive), bộc lộ cảm xúc (expressive), thay đổi thực tại thể chế (declaration).
+>
 > 1. **Assertive** — khẳng định sự kiện thiên văn (đúng/sai được).
 > 2. **Directive** — yêu cầu hành động từ người nghe (giữ im lặng).
 > 3. **Commissive** — cam kết hành động trong tương lai.
@@ -307,6 +313,8 @@ Austin phân biệt:
 > 2. Một quan chức tuyên bố mở phiên họp theo đúng thủ tục, nhưng thầm nghĩ *"buổi họp này vô nghĩa"* — phiên họp có mở không?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tách 2 nhóm điều kiện Austin: A/B (thẩm quyền, thủ tục, ngữ cảnh) hỏng → misfire (hành động không xảy ra); Γ (thành thật) hỏng → abuse (hành động vẫn có hiệu lực).
 >
 > 1. **Misfire.** Diễn viên không có thẩm quyền (vi phạm A2), ngữ cảnh không phải thật (sân khấu). Không có phiên tòa nào được mở. Austin gọi đây là "hollow performative" — lời nói rỗng, không có force.
 > 2. **Không phải misfire — là abuse (hoặc không bất thành).** Phiên họp vẫn được mở theo nghĩa thể chế — điều kiện A và B được thỏa. Điều kiện Γ1 (tư tưởng phù hợp) không thỏa, nhưng đây là abuse, không phải misfire. Phiên họp vẫn có hiệu lực pháp lý.

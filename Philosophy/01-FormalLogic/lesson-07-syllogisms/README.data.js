@@ -70,6 +70,8 @@ Một hạn từ (term) được gọi là **chu diên** trong mệnh đề nế
 > - (b) "Một số hoa hồng là màu đỏ."
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Xác định dạng câu A/E/I/O trước, rồi tra quy tắc chu diên: chủ ngữ chu diên ở A và E, vị ngữ chu diên ở E và O.
+>
 > (a) **E** — "Không người nào là thiên thần." S = người: chu diên; P = thiên thần: chu diên.
 >
 > (b) **I** — "Một số hoa hồng là màu đỏ." S = hoa hồng: không chu diên; P = màu đỏ: không chu diên.
@@ -216,6 +218,8 @@ Ba vòng S, P, M tạo ra **8 vùng**:
 > ∴ Một số sinh viên là người nhạy cảm. (I)
 > \`\`\`
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Vẽ 3 vòng S, P, M; xử lý tiền đề A (tô vùng trống) trước tiền đề I (đặt ×); hợp lệ khi dấu × bắt buộc rơi vào vùng mà kết luận đòi hỏi.
 >
 > S = sinh viên, P = người nhạy cảm, M = nhà thơ.
 >

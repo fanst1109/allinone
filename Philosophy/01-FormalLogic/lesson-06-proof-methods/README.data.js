@@ -109,6 +109,8 @@ Sau bài này, bạn có thể:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Viết n = 2k+1 theo định nghĩa số lẻ, khai triển $n^2$, rồi nhóm về dạng 2·(số nguyên)+1.
+>
 > 1. Giả sử n lẻ. (Giả thiết)
 > 2. n = 2k + 1 với k ∈ ℤ. (Định nghĩa số lẻ)
 > 3. n² = (2k + 1)² = 4k² + 4k + 1. (Khai triển)
@@ -197,6 +199,8 @@ Giả sử a chẵn (trường hợp b chẵn hoàn toàn đối xứng):
 > 🔁 **Thực hành.** Dùng phản đảo để chứng minh: "Nếu 3n + 1 chẵn thì n lẻ."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Lập phản đảo "n chẵn → 3n+1 lẻ" rồi chứng minh trực tiếp: đặt n = 2k, biến đổi 3n+1 về dạng 2·(số nguyên)+1.
 >
 > Phản đảo: "n chẵn → 3n + 1 lẻ."
 >
@@ -304,6 +308,8 @@ Giả sử log₂(3) = p/q với p, q ∈ ℤ, q > 0, phân số tối giản.
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Giả sử tồn tại r = a/b tối giản với r² = 2, suy ra a² = 2b², truy tính chẵn của a rồi b đến khi mâu thuẫn với "tối giản".
+>
 > Giả sử tồn tại r ∈ ℚ với r² = 2. Thì r = a/b tối giản với a, b ∈ ℤ, b ≠ 0. Từ đây, a² = 2b², dẫn đến a và b đều chẵn, mâu thuẫn với a/b tối giản. (Chính xác là chứng minh ví dụ √2 ở trên, chỉ đổi cách đặt vấn đề.) ∎
 > </details>
 
@@ -381,6 +387,8 @@ Giả sử log₂(3) = p/q với p, q ∈ ℤ, q > 0, phân số tối giản.
 > 🔁 **Thực hành.** Tìm phản ví dụ cho: "Với mọi số thực a, b: nếu a² = b² thì a = b."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tìm cặp a ≠ b có bình phương bằng nhau — nghĩ tới hai số đối nhau (dấu biến mất khi bình phương).
 >
 > a = 1, b = −1. Ta có a² = 1 = (−1)² = b², nhưng a = 1 ≠ −1 = b. ∎
 > (Mệnh đề đúng là: a² = b² ↔ |a| = |b| ↔ a = b hoặc a = −b.)

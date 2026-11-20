@@ -116,6 +116,8 @@ Ngữ cảnh "biết rằng...", "tin rằng...", "nghĩ rằng..." — gọi l�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tách 3 tầng Frege: giá trị chân lý của câu, quy chiếu của chủ ngữ (chỉ AI), nghĩa/Sinn (cách trình hiện) — chỉ tầng cuối khác nhau giữa hai tên gọi cùng một người.
+>
 > - Giá trị chân lý: cả hai đều T — cùng nói đúng về một sự thật lịch sử.
 > - Quy chiếu của chủ ngữ: giống nhau — cùng chỉ Nguyễn Du.
 > - Nghĩa (Sinn) của chủ ngữ: khác nhau — "Nguyễn Du" là tên riêng trực tiếp; "Ông Tố Như" tiếp cận qua tên hiệu/biệt danh của ông. Hai cách trình hiện khác nhau.
@@ -158,6 +160,8 @@ Frege mở rộng lý thuyết sang cả câu (sentence):
 > 🔁 **Thực hành.** Theo lý thuyết Frege, hai câu "2 + 2 = 4" và "Paris là thủ đô của Pháp" có cùng quy chiếu không? Có cùng nghĩa không?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp nguyên lý Frege: quy chiếu của CÂU là giá trị chân lý của nó, nghĩa là tư tưởng nó biểu đạt — hai câu cùng đúng thì cùng quy chiếu, nghĩa vẫn khác.
 >
 > - Quy chiếu: **Cùng nhau** — cả hai đều đúng, quy chiếu về giá trị chân lý **T**.
 > - Nghĩa (tư tưởng): **Khác hoàn toàn** — "2+2=4" biểu đạt tư tưởng về số học; "Paris là thủ đô của Pháp" biểu đạt tư tưởng về địa lý chính trị. Đây là hai tư tưởng hoàn toàn độc lập.
@@ -260,6 +264,8 @@ Nếu **thiếu bất kỳ điều kiện nào**, câu là **SAI** — không ph
 > 🔁 **Thực hành.** Phân tích theo Russell: "Người đầu tiên đi bộ trên Mặt Trăng là người Mỹ." Câu đúng hay sai? Ba điều kiện là gì?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Khai triển "the X" theo Russell thành 3 điều kiện: tồn tại + duy nhất + vị từ; kiểm tra từng điều kiện với sự kiện lịch sử (Apollo 11).
 >
 > Phân tích: ∃x(NTĐầuTiên_MặtTrăng(x) ∧ ∀y(NTĐầuTiên_MặtTrăng(y)→y=x) ∧ NgườiMỹ(x))
 >

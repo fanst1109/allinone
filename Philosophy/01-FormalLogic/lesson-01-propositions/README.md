@@ -63,6 +63,8 @@ Hai điều kiện *đồng thời* phải thỏa:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp định nghĩa mệnh đề — câu trần thuật có giá trị chân lý T/F xác định. Soi từng câu: câu hỏi/mệnh lệnh loại ngay; câu chứa biến chưa gán thì kiểm tra chân lý có xác định không.
+>
 > 1. **Mệnh đề — T.** Phép nhân đúng.
 > 2. **Không phải mệnh đề.** Câu hỏi, không có giá trị chân lý.
 > 3. **Mệnh đề — F.** Thủ đô Anh là London; Paris là thủ đô Pháp.
@@ -144,6 +146,8 @@ Câu tự đề cập đến giá trị chân lý của chính nó theo cách g�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Dò 4 dấu hiệu: biến tự do (chân lý phụ thuộc giá trị biến), mệnh lệnh/câu hỏi (không có chân lý), câu tự-phủ định (nghịch lý), câu trần thuật thường (mệnh đề).
+>
 > 1. **Câu mở chứa biến tự do x** → không phải mệnh đề. (Nếu x = 5 thì T, x ≠ 5 thì F.)
 > 2. **Mệnh lệnh** → không phải mệnh đề.
 > 3. **Nghịch lý tự-phủ định** → không phải mệnh đề.
@@ -198,6 +202,8 @@ Trong bài này ta chỉ làm việc với mệnh đề đơn. Mệnh đề ph�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Đối chiếu từng câu với thực tế khoa học: phân loại sao của Mặt Trời, tính chẵn/lẻ của 8, điểm đóng băng của nước ở áp suất tiêu chuẩn.
+>
 > - p = T: Mặt Trời là ngôi sao (loại G2V).
 > - q = F: 8 = 2×4 là số chẵn.
 > - r = T: Ở áp suất tiêu chuẩn, nước đóng băng ở 0°C.
@@ -249,6 +255,8 @@ Ví dụ 4: s = "Có vô hạn số nguyên tố dạng 4k+1" (Định lý Diric
 > 3. "−1 > −2"
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Câu 1 và 3 tính trực tiếp ($10^2$, vị trí trên trục số). Câu 2: phân biệt "là mệnh đề" với "đã biết giá trị chân lý" — chân lý tồn tại khách quan dù chưa ai chứng minh được.
 >
 > 1. **T.** 100 = 10² → là số chính phương.
 > 2. **Chưa biết** (chưa được chứng minh hay bác bỏ tính đến nay) — nhưng **là mệnh đề** vì giá trị chân lý xác định tồn tại.

@@ -94,6 +94,8 @@ Nhà tâm lý học Peter Wason (1966) thiết kế bài kiểm tra này để �
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp định nghĩa confirmation bias: lọc/tìm thông tin ủng hộ niềm tin sẵn có một cách HỆ THỐNG. Loại các ca lỗi vô ý và heuristic giá cả.
+>
 > **Câu 2** là điển hình. Câu 1 là lỗi vô ý (không phải bias hệ thống). Câu 3 là hiệu ứng giá cả (price-quality heuristic) — liên quan đến anchoring và availability, không phải confirmation bias thuần túy.
 > </details>
 
@@ -131,6 +133,8 @@ Nhà tâm lý học Peter Wason (1966) thiết kế bài kiểm tra này để �
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Hỏi: con số nào được đưa ra TRƯỚC làm mốc so sánh? Giá trị cảm nhận thay đổi theo mỏ neo, không theo giá trị tuyệt đối.
+>
 > Tình huống đầu tiên (thấy 35 triệu trước). Mỏ neo 35 triệu làm cho 20 triệu trông "rẻ hơn" so với tham chiếu tuyệt đối của nó. Cách đối phó: trước khi nghe đề xuất, tự nghiên cứu và đặt ra giá tham chiếu của mình dựa trên dữ liệu khách quan.
 > </details>
 
@@ -161,6 +165,8 @@ Nhà tâm lý học Peter Wason (1966) thiết kế bài kiểm tra này để �
 > Sau khi đọc bài báo về hacker tấn công ngân hàng, bạn chuyển tiền qua ví điện tử thay vì ngân hàng, dù ngân hàng có bảo mật tốt hơn. Đây là ví dụ của bias nào?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Hỏi: điều gì khiến rủi ro này DỄ NHỚ (tin tức mới, hình ảnh sốc)? Dễ nhớ ≠ xác suất cao.
 >
 > **Availability heuristic**. Bài báo về hacker làm bộ não dễ dàng nghĩ đến ví dụ về ngân hàng bị tấn công, khiến bạn đánh giá quá cao rủi ro này. Ví điện tử thực ra có thể kém bảo mật hơn nhưng không có sự kiện nổi bật nào gần đây để bộ não nhớ tới.
 > </details>
@@ -211,6 +217,8 @@ Kết quả: **78% chọn D** (chấp nhận rủi ro để tránh cái chết c
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Kiểm tra hai phát biểu có cùng thông tin không (1/10 thất bại = 9/10 thành công). Cùng thông tin mà cảm nhận khác → hiệu ứng đóng khung.
+>
 > **Framing effect** — hai cách diễn đạt giống nhau hoàn toàn về thông tin, nhưng cách thứ nhất kích hoạt tâm lý tránh mất mát (loss aversion), cách thứ hai kích hoạt tâm lý tìm kiếm lợi ích (gain). Cách tránh: luôn yêu cầu cả hai khung ("tỷ lệ thành công bao nhiêu? tỷ lệ thất bại bao nhiêu?") và xem xét số tuyệt đối thay vì chỉ dùng một cách đóng khung.
 > </details>
 
@@ -244,6 +252,8 @@ Kết quả: **78% chọn D** (chấp nhận rủi ro để tránh cái chết c
 > c) Cả hai như nhau.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp nguyên tắc chi phí chìm: tiền đã mất không thu hồi được — chỉ triển vọng và chi phí cơ hội TỪ NAY về sau mới liên quan tới quyết định.
 >
 > **b)** Quyết định tốt nhất chỉ dựa trên tương lai. Chi phí quá khứ đã mất, không lấy lại được — không nên ảnh hưởng đến quyết định từ thời điểm hiện tại trở đi. Đây là nguyên tắc nền tảng của kinh tế học quyết định hợp lý.
 > </details>
@@ -286,6 +296,8 @@ Kết quả: **78% chọn D** (chấp nhận rủi ro để tránh cái chết c
 > c) Người có năng lực cao thực sự.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Nhớ hai nhánh Dunning–Kruger: người mới đánh giá CAO mình (không biết mình không biết); người giỏi đánh giá THẤP mình (tưởng ai cũng làm được).
 >
 > **c)** Người có năng lực cao thường đánh giá thấp mình vì họ cho rằng nếu mình làm được thì người khác cũng làm được — hiệu ứng này gọi là "false consensus effect". Họ cũng nhận thức rõ giới hạn kiến thức của mình hơn người mới bắt đầu.
 > </details>

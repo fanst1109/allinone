@@ -345,6 +345,8 @@ Anselm nói về GCB — Gaunilo dùng cùng logic cho "hòn đảo hoàn hảo 
 > 3. Steelman là gì và tại sao nó quan trọng hơn straw man?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Trả lời bằng định nghĩa chuẩn từng cặp: valid/sound (cấu trúc vs cấu trúc + tiền đề thật), □/◇ (mọi thế giới vs ít nhất một thế giới), steelman/straw man (dựng mạnh nhất vs bóp méo cho yếu).
+>
 > 1. **Valid:** cấu trúc đúng — nếu tiền đề đúng thì kết luận chắc chắn đúng. **Sound:** valid + tất cả tiền đề thực sự đúng. Valid là điều kiện cần; sound là điều kiện đủ để kết luận chắc đúng.
 > 2. **□P** = P đúng ở *mọi* thế giới khả dĩ (tất yếu). **◇P** = P đúng ở *ít nhất một* thế giới khả dĩ (khả dĩ). □P → ◇P (tất yếu suy ra khả dĩ), nhưng ngược lại không.
 > 3. **Steelman** = xây dựng phiên bản *mạnh nhất* của lập luận đối phương trước khi phản bác — trái ngược với **straw man** (tấn công phiên bản yếu/biến dạng). Steelman quan trọng vì: (a) tránh phản bác sai mục tiêu, (b) dẫn đến tranh luận có giá trị hơn, (c) đôi khi sau steelman ta thấy lập luận đối phương mạnh hơn tưởng.

@@ -107,6 +107,8 @@ Khi nào ta có thể bắt đầu tin rằng X *có thể* gây Y? Austin Bradf
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Khuôn 3 bước: (1) viết rõ chiều nhân quả được giả định X→Y; (2) tìm biến ẩn Z gây ra cả X lẫn Y; (3) thiết kế RCT tách X khỏi Z.
+>
 > 1. Đề xuất giả định: sách (X) → thành tích học tập (Y). Tức là "có sách" là nguyên nhân.
 > 2. Confounder Z có thể là: thu nhập gia đình (nhà giàu → mua nhiều sách VÀ có điều kiện hỗ trợ học tập tốt hơn); trình độ học vấn của cha mẹ (cha mẹ học cao → mua sách VÀ dạy con tốt hơn).
 > 3. RCT: phân ngẫu nhiên các gia đình có điều kiện tương đồng thành hai nhóm — nhóm thực nghiệm được tặng sách, nhóm đối chứng không được tặng — theo dõi thành tích học tập sau 1–2 năm. (Thực tế: các RCT như vậy đã được thực hiện — kết quả cho thấy việc tặng sách đơn thuần có hiệu ứng nhỏ hơn nhiều so với can thiệp giáo dục toàn diện, ủng hộ giả thuyết confounder quan trọng.)
@@ -147,6 +149,8 @@ Lập luận: "Từ 1998 đến 2012, nhiệt độ Trái Đất không tăng �
 > 2. Dữ liệu nào cần thiết để đánh giá công bằng?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đặt con số vào bối cảnh: xu hướng TRƯỚC thời điểm nhậm chức, nhóm so sánh cùng kỳ — con số thật vẫn có thể tạo ấn tượng nhân quả giả.
 >
 > 1. Có — ứng viên chọn con số thật (5% đúng là thấp hơn 8%) nhưng bỏ qua bối cảnh: (a) xu hướng đã bắt đầu trước nhiệm kỳ (temporal cherry-picking); (b) yếu tố quốc tế/chu kỳ kinh tế (confounder). Câu phát biểu đúng về con số nhưng gây ấn tượng nhân quả không được chứng minh.
 > 2. Cần: đồ thị tỷ lệ thất nghiệp cả giai đoạn dài (trước và sau nhiệm kỳ); so sánh với các nước/khu vực tương đồng; phân tích yếu tố nào khác thay đổi trong cùng thời gian.
@@ -202,6 +206,8 @@ Một bác sĩ báo cáo ca lâm sàng hiếm gặp: bệnh nhân có triệu ch
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Gọi tên loại bằng chứng (giai thoại, n = 1), rồi soi survivorship bias: ai không còn ở đó để kể câu chuyện ngược lại?
+>
 > 1. Giai thoại cá nhân — một trường hợp đơn lẻ.
 > 2. (a) Survivorship bias: người bị tai nạn chết hoặc không chia sẻ câu chuyện "không đeo dây và bị thương nặng". (b) Từ "chưa xảy ra với tôi" rút ra "không cần thiết" — lỗi inductive generalization quá mức từ n=1. (c) Không kiểm soát được base rate: bao nhiêu % chuyến đi có va chạm đủ mạnh để cần dây an toàn?
 > 3. Dữ liệu: tỷ lệ tử vong và thương tật nặng trong tai nạn xe hơi ở nhóm đeo và không đeo dây an toàn (nghiên cứu trên hàng triệu ca tai nạn — dây an toàn giảm khoảng 45% nguy cơ tử vong).
@@ -251,6 +257,8 @@ Literary Digest dự đoán cuộc bầu cử Mỹ 1936 từ 2.4 triệu phiếu
 > 2. Bạn cần thông tin gì thêm để đánh giá con số 92%?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chạy checklist phương pháp: cỡ mẫu, tính đại diện của mẫu, nhóm đối chứng, mù đôi, cách đo (tự đánh giá?), ai tài trợ nghiên cứu.
 >
 > 1. Vấn đề: (a) Cỡ mẫu nhỏ (n=25) — kết quả không ổn định thống kê. (b) Mẫu lệch — chỉ phụ nữ 25–35, không đại diện cho người dùng rộng hơn. (c) Tự đánh giá (self-reported) — thiên lệch do kỳ vọng (expectation bias); không có nhóm đối chứng (placebo group); không mù đôi (double-blind). (d) Công ty tự tuyển chọn — không phải mẫu ngẫu nhiên; người tham gia có thể được khuyến khích báo cáo tích cực (xung đột lợi ích).
 > 2. Cần: nhóm đối chứng (dùng kem không hoạt chất) để loại hiệu ứng placebo; đo lường khách quan (colorimetry, không phải tự đánh giá); cỡ mẫu lớn hơn và đa dạng hơn; nghiên cứu độc lập (không do công ty tài trợ hay thực hiện).
@@ -345,6 +353,8 @@ Peer review **không đảm bảo**:
 > 2. Bạn cần tìm nguồn nào để đánh giá tuyên bố này?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chạy checklist nguồn: chuyên môn có đúng lĩnh vực? xung đột lợi ích? tạp chí có peer review độc lập? — rồi tìm systematic review/meta-analysis độc lập.
 >
 > 1. Dấu hiệu: (a) Xung đột lợi ích rõ ràng: người phát biểu là người sáng lập và có lợi ích tài chính trực tiếp từ kết quả "thực phẩm hữu cơ tốt hơn". (b) Tạp chí do công ty tự xuất bản — không có peer review độc lập thực sự. (c) Bằng hóa học có thể liên quan nhưng không phải chuyên môn dinh dưỡng học — cần kiểm tra chuyên môn cụ thể. (d) "Journal of Organic Wellness" không phải tạp chí peer-reviewed uy tín — dấu hiệu predatory journal hoặc trade publication.
 > 2. Cần tìm: systematic review và meta-analysis độc lập về thực phẩm hữu cơ vs thông thường trên tạp chí y học/dinh dưỡng uy tín (ví dụ: Annals of Internal Medicine, American Journal of Clinical Nutrition); xem đồng thuận của các tổ chức y tế độc lập (WHO, các hội dinh dưỡng học chuyên ngành).

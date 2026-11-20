@@ -86,6 +86,8 @@ Kết luận:  Trời KHÔNG mưa. ✓ CHẮC CHẮN
 > \`\`\`
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tách 2 tầng: cấu trúc (tiền đề T có ép kết luận T không?) và nội dung (tiền đề có thật T không?). Hợp lệ + mọi tiền đề T = đúng đắn.
+>
 > (A) **Hợp lệ + đúng đắn**: tiền đề đúng, cấu trúc đúng → kết luận đúng.
 >
 > (B) **Hợp lệ + không đúng đắn**: cấu trúc đúng, nhưng tiền đề 1 ("mọi sinh vật sống dưới nước") sai → kết luận sai dù cấu trúc hợp lệ.
@@ -268,6 +270,8 @@ Vì quy nạp không cho chắc chắn tuyệt đối, ta cần tiêu chí đán
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Chấm theo tiêu chí quy nạp: cỡ mẫu, tính nhất quán, đa dạng điều kiện — rồi nhớ giới hạn Hume: quy nạp không bao giờ đạt chắc chắn logic.
+>
 > **Quy nạp rất mạnh, nhưng không chắc chắn.** Mẫu ~10.950 quan sát, nhất quán tuyệt đối, đa dạng điều kiện thời tiết, bối cảnh. Nhưng đây chính là ví dụ Hume dùng để chỉ ra "vấn đề quy nạp": không có bảo đảm *logic* nào rằng tương lai sẽ giống quá khứ. Mặt trời có thể không mọc nếu Trái Đất ngừng quay — chỉ là cực kỳ khó xảy ra, không phải không thể về mặt logic.
 > </details>
 
@@ -336,6 +340,8 @@ ABDUCTION:
 >     → Có thể DB đang quá tải.
 > \`\`\`
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Soi chiều suy luận: quy tắc chung → ca cụ thể = diễn dịch; pattern quá khứ → dự đoán = quy nạp; hiện tượng → giả thuyết giải thích tốt nhất = abduction.
 >
 > (A) **Diễn dịch** — từ quy tắc chung (mọi kim cương...) + trường hợp cụ thể → kết luận tất yếu.
 >

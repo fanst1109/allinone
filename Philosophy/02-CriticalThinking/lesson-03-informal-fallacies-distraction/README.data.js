@@ -101,6 +101,8 @@ Bằng cấp có thể ảnh hưởng đến độ tin cậy, nhưng không quy�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Phân biệt: công kích cá nhân để BÁC BỎ luận điểm (ngụy biện) vs chỉ ra xung đột lợi ích để đòi THÊM bằng chứng (hợp lệ).
+>
 > 1. **Không phải ad hominem** — chỉ ra xung đột lợi ích để yêu cầu thêm bằng chứng là hợp lệ.
 > 2. **Ad hominem** — bác bỏ luận điểm kinh tế bằng cách công kích kinh nghiệm cá nhân, thay vì xét phân tích kinh tế.
 > </details>
@@ -210,6 +212,8 @@ Việc dọn nhà không liên quan đến câu hỏi về bài tập.
 > 2. A hỏi: "Thuốc này có tác dụng phụ gì?" B trả lời: "Theo nghiên cứu 2023, tác dụng phụ phổ biến là buồn nôn và chóng mặt."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: So câu trả lời với câu hỏi: có trả lời đúng điều được hỏi không, hay lái sang chủ đề khác nghe có vẻ liên quan?
 >
 > 1. **Red herring** — thành tích bán hàng không trả lời câu hỏi về lý do thu hồi.
 > 2. **Không phải red herring** — trả lời trực tiếp câu hỏi.
@@ -406,6 +410,8 @@ Kích động tức giận để thúc đẩy hành động mà không xét bằ
 > 2. "Trẻ em đang chết đói — vậy bạn còn ngồi đó tranh luận về chính sách làm gì?"
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Cảm xúc không tự động là ngụy biện — soi xem cảm xúc đi KÈM bằng chứng/lý lẽ hay THAY THẾ bằng chứng.
 >
 > 1. **Không phải ngụy biện** — cảm xúc đi kèm bằng chứng, kêu gọi hành động có cơ sở.
 > 2. **Appeal to emotion (kết hợp red herring)** — dùng hình ảnh cảm xúc để tắt thảo luận chính sách, không cung cấp lý lẽ thay thế.

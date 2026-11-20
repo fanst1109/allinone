@@ -88,6 +88,8 @@ Một tiền đề là đủ để rút kết luận (dù lập luận này bỏ
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tìm quan hệ "ủng hộ": có câu nào làm lý do cho câu khác không? Liệt kê sự kiện rời rạc hay mô tả đặc điểm đều không phải lập luận.
+>
 > 1. **Không phải lập luận.** Đây là tập hợp ba mô tả rời rạc — không có câu nào ủng hộ câu nào.
 > 2. **Là lập luận.** Tiền đề: "dự báo thời tiết nói trời sẽ mưa chiều nay". Kết luận: "Bạn nên mang ô". Tiền đề ủng hộ kết luận.
 > 3. **Không phải lập luận.** Đây là mô tả (description) — liệt kê đặc điểm của xe, không kết luận gì từ những đặc điểm đó.
@@ -147,6 +149,8 @@ Các từ/cụm từ thường đứng trước hoặc kèm theo kết luận:
 > 2. "Nhiệt độ Trái Đất đang tăng do lượng CO₂ trong khí quyển tăng. Vì thế, ta cần giảm sử dụng nhiên liệu hóa thạch."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Khoanh từ chỉ dẫn: "bởi vì/do" mở tiền đề, "suy ra/vì thế" mở kết luận; cẩn thận "do" nêu nguyên nhân bên trong một tiền đề, không phải tiền đề riêng.
 >
 > 1. Từ chỉ dẫn tiền đề: "bởi vì". Từ chỉ dẫn kết luận: "suy ra".
 >    - Tiền đề 1: "chó là động vật có vú"
@@ -275,6 +279,8 @@ T1 → KL_phụ → KL_chính
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Test bằng cách bỏ một tiền đề: tiền đề còn lại vẫn tự đứng được làm lý do → độc lập (convergent); sụp → liên kết (linked).
+>
 > 1. **Tiền đề độc lập (convergent).** T1: "tiếng Anh là ngôn ngữ quốc tế" tự mình đã là lý do nên học. T2: "công ty bạn muốn vào yêu cầu tiếng Anh" cũng tự mình là lý do. Bác bỏ T1 không ảnh hưởng đến sức mạnh của T2.
 >
 > 2. **Tiền đề liên kết (linked).** T1: "Nếu thức khuya thì mệt sáng hôm sau" (quy tắc) cần T2: "Bạn đang thức khuya" (điều kiện) để rút ra kết luận. Thiếu T2, T1 không nói gì về bạn cụ thể.
@@ -353,6 +359,8 @@ Nhiều tiền đề ẩn kết hợp — quảng cáo ẩn hết để câu ng�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tìm "cây cầu" nối tiền đề nói ra với kết luận: quy tắc tổng quát dạng "Mọi A đều B" nào phải đúng thì suy luận mới chạy? Rồi chất vấn chính quy tắc đó.
+>
 > - Tiền đề nói ra: "Bạn học CNTT."
 > - Tiền đề ẩn: "Mọi người học CNTT đều biết lập trình."
 > - Kết luận: "Bạn biết lập trình."
@@ -421,6 +429,8 @@ và các khoản nợ ngắn hạn đã vượt quá tiền mặt hiện có."
 > 2. "Anh ấy đang bị ốm, vì vậy anh ấy sẽ không đến cuộc họp được."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Hỏi: điều đứng sau "vì" dẫn tới có được thừa nhận là sự thật rồi không? Rồi = giải thích nguyên nhân; chưa (cần thuyết phục) = lập luận.
 >
 > 1. **Giải thích.** "Anh ấy không đến cuộc họp" — sự thật đã xảy ra và được thừa nhận. "Vì bị ốm" — nêu nguyên nhân.
 >

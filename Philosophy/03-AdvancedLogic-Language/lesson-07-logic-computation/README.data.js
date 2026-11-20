@@ -108,6 +108,8 @@ Trong thực tế: chip bán dẫn thường chỉ chế tạo NAND/NOR (đơn g
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: NAND = ¬(p∧q): tính AND trước rồi đảo. Dựng cổng khác từ NAND qua NOT(p) = NAND(p,p) rồi áp De Morgan.
+>
 > 1. NAND(0,1) = ¬(0∧1) = ¬0 = **1**. NAND(1,1) = ¬(1∧1) = ¬1 = **0**.
 > 2. OR(p,q) = NAND(NAND(p,p), NAND(q,q)). Bước: NOT(p) = NAND(p,p); NOT(q) = NAND(q,q); OR(p,q) = NAND(NOT p, NOT q) = ¬(¬p ∧ ¬q) = p ∨ q (De Morgan).
 > 3. sum = XOR(0,0) = 0; carry = AND(0,0) = 0. Kết quả: "00" = 0. Đúng: 0+0=0.
@@ -199,6 +201,8 @@ Trong thực tế, SAT solver hiện đại (như MiniSat, Glucose, Z3) dùng he
 > 2. Sự khác biệt giữa "φ là tautology" và "φ thỏa được" là gì?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Duyệt các cách gán T/F (hoặc suy luận modus tollens) xem có dòng nào làm cả 3 vế cùng T; phân biệt "mọi dòng T" (tautology) với "ít nhất một dòng T" (thỏa được).
 >
 > 1. Với p=T, q=F: (T→F)=F → vế đầu sai. Thử p=T, q=T: (T→T)=T, ¬T=F → vế ¬q sai. Thử p=F: vế ¬q∧p = ¬q∧F = F. Mọi cách gán đều sai → **UNSAT**. (Đây là chuỗi lập luận: p→q, ¬q → ¬p; nhưng ta có p → mâu thuẫn.)
 > 2. **Tautology**: mọi dòng bảng chân lý = T (100%). **Thỏa được**: ít nhất một dòng = T (≥1 trong 2ⁿ dòng). Mọi tautology đều thỏa được, nhưng không phải mọi công thức thỏa được đều là tautology.
@@ -303,6 +307,8 @@ Mâu thuẫn → H không thể tồn tại.
 > 3. Kỹ thuật tự-tham chiếu xuất hiện ở đâu trong cả Gödel và Turing?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tiêu chí decidable: thuật toán hữu hạn bước, luôn dừng, luôn trả lời đúng. $2^n$ dòng là hữu hạn; thuộc tính ngữ nghĩa tổng quát của chương trình quy về halting problem (Rice).
 >
 > 1. Với n biến mệnh đề, có đúng 2ⁿ tổ hợp giá trị T/F. Bảng chân lý kiểm tra đủ 2ⁿ dòng — hữu hạn, luôn dừng, luôn cho đáp án. Do đó thuật toán tồn tại và đúng → decidable.
 > 2. **Undecidable** trong trường hợp tổng quát. Tương đương hỏi "chương trình tính f có xuất ra 0 cho mọi input không?" — quy về halting problem. (Đây là Rice's theorem: mọi thuộc tính ngữ nghĩa không tầm thường của chương trình đều undecidable.)

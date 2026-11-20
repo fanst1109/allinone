@@ -63,6 +63,8 @@ Kết luận:        Vậy phải chọn Y.
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Đếm lựa chọn thực tế: mệnh đề ép "hoặc A hoặc B" — liệt kê các phương án C, D bị bỏ qua, kể cả trường hợp A mà vẫn B.
+>
 > Đây là false dilemma rõ ràng. Các lựa chọn bị bỏ qua:
 > - Học nghề, cao đẳng, hoặc tự học.
 > - Khởi nghiệp không cần bằng đại học.
@@ -113,6 +115,8 @@ Vậy không được để A xảy ra.
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tách chuỗi thành từng mắt xích rồi chất vấn bằng chứng/xác suất của MỖI bước — chuỗi chỉ mạnh bằng mắt xích yếu nhất.
+>
 > Đây là slippery slope ngụy biện vì:
 > - Bước "cần sa hợp pháp → dùng đại trà": Kinh nghiệm các tiểu bang Mỹ và Canada cho thấy tỷ lệ dùng trong giới trẻ không tăng đáng kể sau hợp pháp hóa.
 > - Bước "dùng đại trà → chuyển sang ma túy nặng": Lý thuyết "gateway drug" vẫn còn tranh cãi khoa học.
@@ -161,6 +165,8 @@ Kết luận: [Kết luận]
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Vẽ sơ đồ "A dựa trên B, B dựa trên gì?" — nếu quay về A là vòng tròn; hỏi có bằng chứng ĐỘC LẬP nào phá vòng không.
+>
 > Cấu trúc vòng:
 > - P1: Người này đáng tin (A)
 > - Bằng chứng cho A: "anh ấy không nói dối" (B)
@@ -205,6 +211,8 @@ Kết luận: [Kết luận]
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Soi 3 yếu tố mẫu: cỡ mẫu (n bao nhiêu?), cách chọn (ngẫu nhiên hay tự chọn?), và tổng thể cần khái quát rộng cỡ nào.
+>
 > Hasty generalization vì:
 > - Mẫu: n=2, không ngẫu nhiên (chọn theo sở thích ban đầu).
 > - Tổng thể: hàng nghìn khóa học online, đa dạng chủ đề, chất lượng, phương pháp.
@@ -247,6 +255,8 @@ Kết luận: [Kết luận]
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tìm từ xuất hiện ở cả hai tiền đề; viết định nghĩa của nó trong TỪNG tiền đề — hai định nghĩa khác nhau = đánh tráo khái niệm.
+>
 > Từ bị đánh tráo: **"khoa học"**
 > - Nghĩa 1 (tiền đề 1): phương pháp khoa học nghiêm ngặt — có kiểm tra thực nghiệm, có thể bác bỏ, peer-reviewed.
 > - Nghĩa 2 (tiền đề 2): "khoa học" gắn vào tên "phong thủy" như nhãn hiệu, không có phương pháp khoa học thực sự.
@@ -287,6 +297,8 @@ Kết luận: [Kết luận]
 > Xác định giả định ẩn trong câu: "Khi nào chính phủ sẽ thừa nhận rằng chính sách này là thất bại?"
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tách câu hỏi thành các mệnh đề được giả định sẵn là đúng; hỏi: trả lời kiểu gì cũng phải chấp nhận giả định nào?
 >
 > Giả định ẩn: **chính sách này đã thất bại** — điều này chưa được thừa nhận và có thể còn tranh cãi.
 > Cách phản bác: "Câu hỏi này giả định chính sách đã thất bại. Điều đó cần được chứng minh trước khi hỏi về thời điểm thừa nhận."
@@ -334,6 +346,8 @@ Vậy A gây ra B.
 > "Từ khi cài ứng dụng mới, máy tính chậm hơn. Ứng dụng đó làm máy chậm." Đây có phải post hoc không, hay có thể hợp lý?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Phân biệt "sau đó nên do đó" thuần túy (không cơ chế) với giả thuyết nhân quả có cơ chế kiểm tra được — rồi thiết kế phép thử (gỡ ứng dụng, quan sát).
 >
 > Đây là *suy diễn có khả năng hợp lý* chứ không nhất thiết là post hoc ngụy biện hoàn toàn — nhưng chưa đủ bằng chứng kết luận.
 >

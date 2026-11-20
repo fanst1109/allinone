@@ -64,6 +64,8 @@ Logic modal bổ sung hai toán tử vào ngôn ngữ của logic:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Dịch từ khóa: "tất yếu" → □, "có thể" → ◇, "không thể" → □¬ (tương đương ¬◇); chú ý vị trí dấu ¬ so với toán tử modal.
+>
 > 1. □(2 + 2 = 4) — tất yếu, đúng ở mọi thế giới khả dĩ.
 > 2. ◇(tồn tại hành tinh có sự sống) — khả dĩ, đúng ở ít nhất một thế giới.
 > 3. □¬(tồn tại số nguyên tố lớn nhất) — tất yếu không có số nguyên tố lớn nhất, hoặc tương đương: ¬◇(tồn tại số nguyên tố lớn nhất).
@@ -123,6 +125,8 @@ Giá trị mệnh đề p tại từng thế giới: V(p, w₁) = F, V(p, w₂) 
 > 3. □p tại b là T hay F?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Với mỗi thế giới, liệt kê tập thế giới truy cập được từ nó theo R; □p đòi p đúng ở TẤT CẢ thế giới truy cập được, ◇p chỉ cần MỘT.
 >
 > 1. Thế giới truy cập từ a: {b, c}. V(p, b) = F → □p tại a = **F** (có một thế giới truy cập được mà p sai).
 > 2. Thế giới truy cập từ b: {c}. V(p, c) = T → ◇p tại b = **T** (có một thế giới truy cập được mà p đúng).
@@ -191,6 +195,8 @@ Ví dụ: □¬(2 + 2 = 5) = ¬◇(2 + 2 = 5). "Tất yếu 2+2≠5" tương đ�
 > 3. ¬◇p — đơn giản hóa thành dạng □.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp cặp đối ngẫu □φ ≡ ¬◇¬φ và ◇φ ≡ ¬□¬φ, rồi đẩy ¬ vào trong bằng De Morgan khi cần.
 >
 > 1. □(p ∧ q) ≡ ¬◇¬(p ∧ q) ≡ ¬◇(¬p ∨ ¬q).
 > 2. ◇(p → q) ≡ ¬□¬(p → q) ≡ ¬□(p ∧ ¬q).

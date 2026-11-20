@@ -90,6 +90,8 @@ Có dòng T (dòng 1) lẫn dòng F → khả thỏa ✓
 > 🔁 **Thực hành.** Công thức `(p ∧ q) ∨ ¬(p ∧ q)` là hằng đúng, hằng sai, hay khả thỏa?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Đặt biến phụ r = p ∧ q cho công thức gọn lại; nhận ra khuôn r ∨ ¬r (luật bài trung).
+>
 > Đặt r = p ∧ q. Công thức trở thành r ∨ ¬r — luôn T dù r là T hay F. Vậy đây là **hằng đúng**, dù nhìn có vẻ phức tạp.
 > </details>
 
@@ -169,6 +171,8 @@ Có dòng khác nhau → p∧q ≢ p∨q.
 
 > 🔁 **Thực hành.** Kiểm tra bằng bảng chân lý: p ∨ (p ∧ q) có tương đương p không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Lập bảng 4 dòng (2 biến), tính cột p∧q rồi cột p∨(p∧q); tương đương ⇔ cột kết quả trùng cột p ở cả 4 dòng.
 >
 > | p | q | p∧q | p∨(p∧q) |
 > |:-:|:-:|:---:|:-------:|
@@ -434,6 +438,8 @@ Gốc: "Nếu n là số chẵn (p) thì n² là số chẵn (q)." — Đúng.
 
 > 🔁 **Thực hành.** Cho "Nếu học giỏi (p) thì được học bổng (q)." Viết: (a) đảo, (b) phản, (c) phản đảo. Cái nào tương đương mệnh đề gốc?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Từ p→q: đảo = q→p (hoán vế), phản = ¬p→¬q (phủ định cả hai vế), phản đảo = ¬q→¬p (vừa hoán vừa phủ định). Chỉ phản đảo tương đương gốc.
 >
 > (a) Đảo: "Nếu được học bổng thì học giỏi." (q→p) — **Không** tương đương gốc.
 >

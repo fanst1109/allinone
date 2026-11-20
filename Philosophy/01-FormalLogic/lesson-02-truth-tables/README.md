@@ -69,6 +69,8 @@ Một **liên từ logic** (logical connective) là phép toán nhận một ho�
 > Cho p = F. Tính ¬p, ¬(¬p), ¬(¬(¬p)).
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Thay p = F rồi áp bảng ¬ từng lớp từ trong ra ngoài; đếm số lần phủ định để rút quy luật chẵn/lẻ.
+>
 > ¬p = ¬F = **T**. ¬(¬p) = ¬T = **F**. ¬(¬(¬p)) = ¬F = **T**.
 > Quy luật: phủ định lẻ lần → đảo; phủ định chẵn lần → giữ nguyên.
 > </details>
@@ -104,6 +106,8 @@ Một **liên từ logic** (logical connective) là phép toán nhận một ho�
 > 🔁 **Thực hành.**
 > Không cần biết nội dung cụ thể, chỉ biết p = T và q = F. Tính p ∧ q, ¬p ∧ q, p ∧ ¬q.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp bảng ∧ — chỉ T khi cả hai vế T. Tính ¬ trước rồi mới ∧.
 >
 > p ∧ q = T ∧ F = **F**. ¬p ∧ q = F ∧ F = **F**. p ∧ ¬q = T ∧ T = **T**.
 > </details>
@@ -143,6 +147,8 @@ Một **liên từ logic** (logical connective) là phép toán nhận một ho�
 > 🔁 **Thực hành.**
 > p = F, q = F. Tính p ∨ q, ¬p ∨ q, p ∨ ¬p.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp bảng ∨ — chỉ F khi cả hai vế F. Chú ý p ∨ ¬p: hai vế luôn trái giá trị nhau.
 >
 > p ∨ q = F ∨ F = **F**. ¬p ∨ q = T ∨ F = **T**. p ∨ ¬p = F ∨ T = **T** (luôn đúng! — đây là tautology, sẽ gặp lại ở bài 3).
 > </details>
@@ -192,6 +198,8 @@ Một **liên từ logic** (logical connective) là phép toán nhận một ho�
 > Cho p = T, q = F. Tính p→q, q→p, ¬q→¬p.
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp bảng → — chỉ F ở dòng T→F. Với ¬q→¬p: tính ¬q và ¬p trước rồi tra bảng.
+>
 > p→q = T→F = **F**. q→p = F→T = **T**. ¬q→¬p = ¬F→¬T = T→F = **F**.
 > Nhận xét: p→q = ¬q→¬p = F (đều sai). Đây không phải ngẫu nhiên — contrapositive luôn có cùng chân lý với điều kiện gốc.
 > </details>
@@ -231,6 +239,8 @@ Một **liên từ logic** (logical connective) là phép toán nhận một ho�
 > 🔁 **Thực hành.**
 > Cho p = F, q = T. Tính p↔q và (p→q) ∧ (q→p).
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: p↔q = T khi hai vế cùng giá trị. Vế phải: tính riêng từng mũi tên rồi ∧ hai kết quả; so với vế trái.
 >
 > p↔q = F↔T = **F** (khác nhau). (p→q) = F→T = T. (q→p) = T→F = F. (p→q)∧(q→p) = T∧F = **F**. Hai biểu thức cho cùng kết quả ✓.
 > </details>

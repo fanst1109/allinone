@@ -52,6 +52,8 @@ Sau bài này, bạn có thể:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Chấm theo tiêu chí quy nạp: cỡ mẫu, phương pháp lấy mẫu (RCT?), tỷ lệ quan sát — rồi liệt kê những gì còn thiếu (placebo, mù đôi, tái lập).
+>
 > **Mạnh.** Cỡ mẫu 200 tương đối lớn cho thử nghiệm lâm sàng, phương pháp kiểm soát ngẫu nhiên giảm lệch. Tỷ lệ 90% là bằng chứng mạnh. Tuy nhiên, để thực sự mạnh trong y học cần: nhóm đối chứng (placebo), mù đôi (double-blind), tái lập kết quả. Lập luận như vậy là điểm khởi đầu tốt, nhưng không kết luận tuyệt đối.
 > </details>
 
@@ -104,6 +106,8 @@ Mẫu phải phản ánh đa dạng của tổng thể. Lệch mẫu (sampling b
 > Đánh giá lập luận: "Chúng tôi khảo sát 500 người dùng app của chúng tôi — 92% hài lòng với dịch vụ. Vậy 92% khách hàng hài lòng."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: So khung mẫu (người dùng app) với tổng thể của kết luận (toàn bộ khách hàng) — nhóm nào bị loại khỏi mẫu một cách hệ thống?
 >
 > **Yếu — lệch mẫu.** "Người dùng app" là nhóm đã chọn dùng app, không đại diện cho toàn bộ khách hàng (bao gồm những người không dùng app, không muốn đánh giá, hoặc đã rời đi vì không hài lòng). Đây là dạng **survivorship bias** (lệch người sống sót): chỉ khảo sát những người còn ở lại, bỏ qua những người đã rời đi vì không hài lòng.
 > </details>
@@ -170,6 +174,8 @@ Lỗi: các điểm tương đồng (xử lý thông tin, lưu trữ) là phép 
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Chấm loại suy theo 2 cột: điểm tương đồng CÓ LIÊN QUAN tới kết luận, và điểm dị biệt tiềm năng bị bỏ qua; từ đó định mức độ kết luận được phép mạnh đến đâu.
+>
 > **Trung bình — cần thêm thông tin.** Các điểm tương đồng (dân số trẻ, nông nghiệp, mở cửa) có liên quan nhất định tới tăng trưởng kinh tế. Tuy nhiên, loại suy này bỏ qua nhiều điểm dị biệt tiềm năng có liên quan cao: thể chế chính trị, cơ sở hạ tầng, địa lý, đối tác thương mại, chính sách tiền tệ, vốn đầu tư nước ngoài. Kết luận "cũng sẽ tăng trưởng tương tự" vươn quá xa — đúng hơn là "có tiềm năng tương tự nếu các yếu tố khác tương đồng".
 > </details>
 
@@ -218,6 +224,8 @@ Kết luận:  x có thể (có xác suất X%) là B.
 > Đánh giá: "80% bệnh nhân dùng thuốc B hồi phục trong 2 tuần. Chị Hoa mắc bệnh này và dùng thuốc B. Vậy chị Hoa sẽ hồi phục trong 2 tuần."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp tỷ lệ 80% cho ca riêng (statistical syllogism): kiểm tra chị Hoa có thuộc nhóm tham chiếu không (yếu tố đặc biệt?) và chỉnh độ mạnh của từ kết luận ("sẽ" → "khả năng cao").
 >
 > **Khá mạnh nhưng cần lưu ý.** Tỷ lệ 80% là cao và đủ để là bằng chứng lạc quan. Tuy nhiên: (1) cần biết chị Hoa có gì đặc biệt không (ví dụ: dị ứng thuốc, bệnh nền...); (2) "sẽ" thay vì "có khả năng cao" là cách diễn đạt quá mạnh. Kết luận đúng hơn: "Chị Hoa có xác suất khoảng 80% hồi phục trong 2 tuần, nếu không có yếu tố đặc biệt nào."
 > </details>
@@ -269,6 +277,8 @@ Kết luận: H có khả năng đúng.
 > Quan sát: Mỗi sáng tôi vào văn phòng, cốc cà phê trên bàn làm việc của tôi đã được pha sẵn. Điều này xảy ra đều đặn trong 3 tháng. Giả thuyết tốt nhất là gì?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: So các giả thuyết theo 3 tiêu chí abduction: giản tiện, giải thích toàn diện, nhất quán với hiểu biết sẵn có — rồi nêu bước kiểm chứng tiếp theo.
 >
 > Giả thuyết tốt nhất: Có một người (đồng nghiệp, nhân viên tạp vụ, hoặc người thân) biết lịch làm việc của bạn và pha cà phê giúp. Giả thuyết này giản tiện, toàn diện, nhất quán. Tốt hơn "cốc cà phê tự pha" (vi phạm vật lý đã biết) hay "trùng hợp ngẫu nhiên 3 tháng" (xác suất quá thấp để là giải thích tốt). Bước tiếp theo: kiểm chứng bằng cách hỏi đồng nghiệp — abduction chỉ là khởi điểm, không thay thế việc kiểm chứng.
 > </details>

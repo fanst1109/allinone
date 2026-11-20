@@ -132,6 +132,8 @@ Nếu phần lớn là sai → câu này có thể đúng → nhưng "phần l�
 >
 > <details><summary>Gợi ý phân tích</summary>
 >
+> **Hướng dẫn**: Xét 2 nhánh "chứng minh được / không chứng minh được": nhánh nào dẫn tới mâu thuẫn, nhánh nào chỉ dẫn tới "đúng nhưng không chứng minh được" — so với kẻ nói dối (mâu thuẫn cả 2 nhánh).
+>
 > Đây chính là nền tảng của Định lý bất toàn Gödel (Lesson 03). Câu "Tôi không thể chứng minh được" (Gödel sentence G) trong một hệ hình thức đủ mạnh:
 > - Nếu G chứng minh được → hệ thống mâu thuẫn (chứng minh điều sai).
 > - Nếu G không chứng minh được → G là đúng nhưng không chứng minh được → hệ thống bất toàn.
@@ -220,6 +222,8 @@ Trong ZFC: Phải có tập A trước, rồi mới lấy: {x ∈ A : x ∉ x}. 
 > Tập S = {x : x = x} ("tập tất cả mọi thứ bằng chính nó") có gây nghịch lý trong lý thuyết tập hợp ngây thơ không?
 >
 > <details><summary>Phân tích</summary>
+>
+> **Hướng dẫn**: Kiểm tra S ∈ S có tự gây mâu thuẫn không; rồi thử dùng separation tách R = {x ∈ S : x ∉ x} từ S — nghịch lý Russell quay lại.
 >
 > S = {x : x = x} là "tập vũ trụ" (universal set) — mọi thứ đều bằng chính nó, nên S chứa mọi tập, kể cả chính S.
 >
@@ -313,6 +317,8 @@ Ngôn ngữ tự nhiên vốn mơ hồ — không có nghĩa là lỗi, mà là 
 > Vị từ "cao" áp dụng cho người: 1m50 rõ ràng không cao, 2m20 rõ ràng cao. Hãy xây dựng lập luận sorites với vị từ này.
 >
 > <details><summary>Phân tích</summary>
+>
+> **Hướng dẫn**: Dựng đúng khuôn sorites 2 tiền đề: ca rõ ràng (2m20 là cao) + bước quy nạp (bớt 1cm vẫn cao); lặp bước nhỏ nhiều lần tới kết luận vô lý.
 >
 > **Tiền đề 1:** Người cao 2m20 là người cao.
 >

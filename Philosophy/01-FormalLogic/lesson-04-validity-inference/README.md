@@ -147,6 +147,8 @@ Hợp lệ (cấu trúc đúng) nhưng không đúng đắn vì tiền đề 1 s
 > ```
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Hợp lệ = không thể có trường hợp tiền đề đều T mà kết luận F. Tìm phản ví dụ thỏa cả hai tiền đề nhưng kết luận sai; đối chiếu khuôn "khẳng định hậu kiện" (p→q, q ∴ p).
+>
 > **Không hợp lệ.** An có thể thi đậu vì may mắn, vì đề dễ, hoặc vì gian lận — không phải chỉ vì chăm chỉ. Dòng phản ví dụ: Tiền đề 1 = T (quy tắc tổng quát đúng), Tiền đề 2 = T (An thi đậu), nhưng kết luận (An chăm chỉ) vẫn có thể = F. Đây là ngụy biện **khẳng định hậu kiện** — xem mục 5.
 > </details>
 

@@ -68,6 +68,8 @@ Hệ quả trực tiếp: *không chứng minh được sai* không có nghĩa l
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp nguyên tắc: ai KHẲNG ĐỊNH (nhất là khẳng định phi thường) người đó phải chứng minh; đòi đối phương chứng minh điều phủ định = đảo gánh nặng bất hợp lệ.
+>
 > 1. **A** gánh burden of proof. B không cần chứng minh "vitamin C không chữa ung thư" — chỉ cần chỉ ra A chưa đưa ra bằng chứng thuyết phục.
 > 2. **A** gánh burden of proof. Khẳng định phi thường về sự kiện lịch sử cần bằng chứng khảo cổ, văn bản, v.v.
 > 3. Đây là *burden shifting* bất hợp lệ. A đang đảo ngược gánh nặng — A không cáo buộc bằng bằng chứng cụ thể mà yêu cầu B chứng minh vô tội. Trong tòa án, điều này vi phạm nguyên tắc pháp lý. Trong tranh luận, đây là thao túng.
@@ -147,6 +149,8 @@ Hệ quả trực tiếp: *không chứng minh được sai* không có nghĩa l
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: So phiên bản được phản hồi với luận điểm gốc: bị bóp méo cho yếu đi (straw man) hay được dựng thành dạng mạnh nhất rồi mới phản biện (steelman)?
+>
 > 1. **Straw man.** B diễn giải cực đoan và sai lệch — A không hề nói "ngồi chơi cả ngày".
 > 2. **Steelman.** B dựng phiên bản mạnh nhất (dựa trên nghiên cứu cognitive load), thừa nhận lý do chính đáng, *rồi mới* nêu vấn đề thực tiễn để phản biện.
 > </details>
@@ -221,6 +225,8 @@ Thay vì tấn công lập luận của đối phương, *xây dựng một lậ
 > 2. "Nhiệt độ hôm nay cao hơn hôm qua. Nhiệt độ hôm qua cao hơn hôm kia. Vậy nhiệt độ đang tăng liên tục và sẽ tăng mãi."
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chọn vũ khí theo dạng mệnh đề: khẳng định "mọi" → một phản ví dụ đủ bác; suy luận vươn quá dữ liệu → bác bước suy luận, không cần bác tiền đề.
 >
 > 1. **Phản ví dụ** phù hợp nhất: Elon Musk (cha là kỹ sư), Bill Gates (gia đình trung lưu khá giả, được học MIT), Warren Buffett (cha là nghị sĩ). Nhiều doanh nhân hàng đầu xuất thân từ gia đình không nghèo. Một ví dụ duy nhất đủ để bác "mọi".
 > 2. **Bác suy luận**: Suy luận từ hai điểm dữ liệu sang "sẽ tăng mãi" không hợp lệ. Xu hướng ngắn hạn không đảm bảo xu hướng dài hạn — nhiệt độ có chu kỳ ngày/đêm, mùa, v.v.

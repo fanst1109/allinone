@@ -61,6 +61,8 @@ Sau bài này, bạn có thể:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Kiểm tra: kết luận có rút được từ tiên đề bằng luật cho phép không — thay giá trị cụ thể (số 5) vào tiên đề tổng quát "mọi số".
+>
 > Có, "5 > 0" chứng minh được trực tiếp từ tiên đề "mọi số đều lớn hơn 0" bằng cách đặt số = 5. Chú ý: đây là hệ đơn giản hóa không phải Peano Arithmetic thật — chỉ để minh họa khái niệm.
 > </details>
 
@@ -159,6 +161,8 @@ G("x = x") = 2^17 × 3^9 × 5^17
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Mã hóa từng ký tự theo bảng, rồi gán mã vào lũy thừa các số nguyên tố liên tiếp: $2^{m_1} \times 3^{m_2} \times 5^{m_3}$.
+>
 > Chuỗi "0 + 0" có mã lần lượt: 0→1, +→5, 0→1.
 > G("0 + 0") = 2^1 × 3^5 × 5^1 = 2 × 243 × 5 = **2430**.
 > Số 2430 là địa chỉ duy nhất của công thức "0 + 0" trong vũ trụ số tự nhiên.
@@ -228,6 +232,8 @@ Giả sử hệ H là **nhất quán** và **đủ mạnh** để diễn đạt 
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Chạy 2 nhánh gán chân lý cho mỗi câu: kẻ nói dối mâu thuẫn ở CẢ 2 nhánh; câu G chỉ bị loại 1 nhánh, nhánh còn lại nhất quán → bất toàn chứ không nghịch lý.
+>
 > Kẻ nói dối: gán T → "câu này sai" là đúng → câu là sai → F ≠ T, mâu thuẫn. Gán F → "câu này sai" là sai → câu không sai → đúng → T ≠ F, mâu thuẫn. Cả hai hướng đều mâu thuẫn.
 >
 > Câu Gödel: giả sử G chứng minh được → G nói "tôi không chứng minh được" → mâu thuẫn với giả sử (trong hệ nhất quán, điều này không thể) → G không chứng minh được. Câu G nói "tôi không chứng minh được" — và điều đó là **đúng**! Không có mâu thuẫn. Chỉ có kết luận: G đúng nhưng không chứng minh được.
@@ -288,6 +294,8 @@ Ký hiệu: nếu F nhất quán, thì F ⊬ Con(F) (Con(F) là câu nói "F nh�
 > Định lý 2 nói hệ F không thể chứng minh Con(F). Điều đó có nghĩa là hệ *không nhất quán* không? Giải thích.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đọc kỹ dạng điều kiện của Định lý 2: "NẾU F nhất quán THÌ F không tự chứng minh được Con(F)" — không chứng minh được ≠ không nhất quán; hệ chỉ không đủ mạnh để tự xác nhận.
 >
 > Không. Định lý 2 nói: *nếu F nhất quán*, thì F không chứng minh được Con(F). Điều ngược lại — nếu F chứng minh Con(F), thì F không nhất quán. Nhưng không chứng minh được Con(F) không có nghĩa F không nhất quán; chỉ nghĩa là F không đủ mạnh để tự xác nhận điều đó. Chúng ta *bên ngoài* hệ (trong một hệ mạnh hơn như ZFC) có thể biết PA nhất quán.
 > </details>

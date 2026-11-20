@@ -153,6 +153,8 @@ Trực giác: phủ định "không xác định" vẫn là "không xác định
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tra bảng chân lý 3 giá trị Kleene cho từng phép; với → dùng định nghĩa p → q = ¬p ∨ q.
+>
 > (a) ¬U = **U**.
 > (b) U ∧ T: hàng U, cột T → **U**.
 > (c) U ∨ T: hàng U, cột T → **T**.
@@ -219,6 +221,8 @@ Công thức xấp xỉ: μ(h) = max(0, min(1, (h − 160) / 20))
 > Dùng hàm μ("cao") = max(0, min(1, (h−160)/20)). Tính μ cho: (a) h=162; (b) h=178; (c) h=193.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Thay h vào công thức (h−160)/20 rồi kẹp kết quả về đoạn [0, 1] bằng min/max.
 >
 > (a) μ(162) = max(0, min(1, 2/20)) = max(0, 0.1) = **0.1**.
 > (b) μ(178) = max(0, min(1, 18/20)) = max(0, 0.9) = **0.9**.
@@ -288,6 +292,8 @@ Tại sao không dùng phép nhân (x × y) cho AND? Hoặc (x + y − x×y) cho
 > Cho p = 0.6, q = 0.4. Tính: (a) ¬q; (b) p∧q; (c) p∨¬q; (d) ¬(p∧q) vs ¬p∨¬q (kiểm tra De Morgan).
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp bộ toán tử Zadeh: ¬x = 1−x, ∧ = min, ∨ = max; kiểm De Morgan bằng cách tính riêng hai vế rồi so.
 >
 > (a) ¬q = 1−0.4 = **0.6**.
 > (b) p∧q = min(0.6, 0.4) = **0.4**.

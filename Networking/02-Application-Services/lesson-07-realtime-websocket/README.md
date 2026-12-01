@@ -191,6 +191,9 @@ Tính overhead với 10.000 client hỏi mỗi 2 giây, 90% lần trả lời l�
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Soi chiều dữ liệu: chỉ server → client, người dùng không gửi gì → chọn kỹ thuật một chiều đơn giản nhất đủ dùng, đừng lấy búa tạ đập ruồi.
+
+
 SSE là lựa chọn tốt nhất. Dữ liệu chỉ đi một chiều (server → client), SSE xử lý tốt kịch bản này và đơn giản hơn WebSocket. Long polling cũng được nhưng overhead hơn vì phải reconnect liên tục. WebSocket là overkill nếu client không cần gửi dữ liệu.
 
 </details>

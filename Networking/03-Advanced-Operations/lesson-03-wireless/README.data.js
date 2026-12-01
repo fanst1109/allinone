@@ -115,6 +115,9 @@ Tốc độ lý thuyết giả định: kênh rộng nhất (160 MHz), mã đi�
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Đánh đổi hai băng tần: 2.4 GHz xuyên vật cản tốt nhưng chậm/nhiễu, 5 GHz nhanh nhưng kém xuyên — đề bài có mấy tầng bê tông?
+
 2.4 GHz — vì cần xuyên qua nhiều tầng bê tông. Tuy nhiên nếu tốc độ là ưu tiên và bạn đặt thêm AP ở tầng 2, dùng 5 GHz sẽ cho tốc độ cao hơn.
 </details>
 
@@ -220,6 +223,9 @@ Quyết định:
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Trong 2.4 GHz chỉ ba kênh 1/6/11 không chồng lấn; đếm số AP trên từng kênh rồi chọn kênh vắng nhất.
+
 Kênh 6 hoặc kênh 11 — có ít AP dùng nhất. Nếu AP kênh 6 và kênh 11 đều có signal yếu (< -75 dBm), chọn kênh 6 hay 11 đều được. Không chọn kênh 1 vì đã có 3 AP cùng kênh.
 </details>
 

@@ -140,6 +140,9 @@ Cho tên miền `api.dev.company.co.vn.`, hãy xác định từng phần.
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Đọc tên miền từ PHẢI sang trái: root (dấu chấm cuối) → TLD → second-level → các subdomain chồng dần về bên trái.
+
+
 - Root: `.` (dấu chấm cuối ngầm)
 - TLD cấp 1: `vn`
 - TLD cấp 2 (second-level ccTLD): `co` — đây là TLD phụ của Việt Nam cho công ty.
@@ -352,6 +355,9 @@ Resolver nhận được câu trả lời từ TLD server: "domain `hackerspace.
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Theo chuỗi ủy quyền iterative: TLD chỉ sang authoritative nào thì resolver hỏi tiếp đúng server đó; gặp CNAME thì phân giải tiếp tên mới.
+
 
 Resolver gửi truy vấn iterative đến `ns1.cloudflare.com` hỏi bản ghi A (hoặc AAAA) của `hackerspace.vn`. Nếu câu hỏi là cho `www.hackerspace.vn` và authoritative có CNAME, resolver tiếp tục phân giải CNAME đó.
 

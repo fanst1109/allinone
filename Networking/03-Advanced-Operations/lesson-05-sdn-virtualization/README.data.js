@@ -284,6 +284,9 @@ Switch có port 3 cấu hình "access VLAN 20". Máy A (VLAN 10) gửi frame bro
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Nhớ VLAN = broadcast domain riêng: broadcast chỉ lan trong VLAN của nó; port access thuộc VLAN khác nằm ngoài miền đó.
+
 Không. Broadcast ARP từ VLAN 10 chỉ phát trong VLAN 10. Port 3 (VLAN 20) thuộc broadcast domain khác — switch hoàn toàn không chuyển frame đó tới port 3.
 </details>
 

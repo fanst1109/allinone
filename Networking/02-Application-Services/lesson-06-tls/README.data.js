@@ -223,6 +223,9 @@ Trong TLS handshake, thứ tự nào đúng?
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Nhớ ai nói trước: client chào (ClientHello) → server đáp kèm chứng chỉ → trao đổi khóa → Finished hai bên.
+
+
 Đáp án 2: ClientHello (client gửi trước) → ServerHello + Certificate (server phản hồi) → Key Exchange → Finished (cả hai bên). Đây là thứ tự chuẩn của TLS.
 
 </details>
@@ -320,6 +323,9 @@ Trình duyệt thấy cảnh báo "Chứng chỉ hết hạn" nhưng bạn chắ
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Nguyên tắc TLS: xác thực thất bại = không có kênh an toàn; liệt kê cả hai kịch bản (admin quên gia hạn vs MITM) — cả hai đều dẫn tới quyết định không tiếp tục.
+
 
 Không nên. Dù trang có vẻ quen thuộc, chứng chỉ hết hạn nghĩa là xác thực TLS thất bại. Có thể (1) admin ngân hàng quên gia hạn — vẫn an toàn nhưng cần báo cho ngân hàng; hoặc (2) bạn đang bị MITM với chứng chỉ cũ bị lộ. Cách an toàn: không tiếp tục, liên hệ ngân hàng qua kênh khác.
 

@@ -187,6 +187,9 @@ Câu hỏi: Trong phiên SMTP trên, bước nào là quan trọng nhất về b
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Hỏi: TRƯỚC bước nào mọi thứ (kể cả mật khẩu) còn truyền plaintext? Và phân biệt bảo vệ trên đường truyền (TLS) với bảo vệ đầu-cuối (PGP/S-MIME).
+
+
 Bước \`STARTTLS\`. Trước khi có TLS, toàn bộ nội dung thư (bao gồm username/password nếu có xác thực) truyền dưới dạng văn bản thuần có thể bị nghe lén. Sau STARTTLS, kết nối được mã hóa. Tuy nhiên TLS chỉ bảo vệ **trong quá trình truyền** (transport security) — không bảo vệ thư khi nằm trên server. Để bảo vệ đầu-cuối cần dùng PGP hoặc S/MIME.
 
 </details>
@@ -570,6 +573,9 @@ Câu hỏi: Trong công ty có firewall cho phép client ra ngoài internet như
 
 <details>
 <summary>Xem đáp án</summary>
+
+**Hướng dẫn**: Soi CHIỀU mở kênh dữ liệu của từng mode: active = server mở kết nối VÀO client (inbound — firewall chặn); passive = client mở RA server (outbound — được phép).
+
 
 **Passive mode** sẽ hoạt động. Lý do: trong passive mode, client luôn chủ động mở cả kênh điều khiển (→ port 21 server) và kênh dữ liệu (→ port ngẫu nhiên của server). Firewall chặn kết nối từ ngoài vào không ảnh hưởng vì client không bao giờ nhận kết nối inbound.
 

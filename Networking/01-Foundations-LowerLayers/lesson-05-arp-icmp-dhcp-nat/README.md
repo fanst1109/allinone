@@ -111,6 +111,9 @@ Router nhận frame, lột Ethernet, đọc IP đích, định tuyến tiếp.
 Máy A (`192.168.1.10/24`) muốn gửi tới `10.0.0.5`. A broadcast ARP tìm MAC của `10.0.0.5` không?
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Bước đầu luôn là so đích với subnet của mình: đích ngoài subnet → ARP tìm MAC của default GATEWAY, không phải MAC của đích.
+
 Không. `10.0.0.5` nằm ngoài subnet `192.168.1.0/24`. A gửi ARP tìm MAC của **default gateway** (ví dụ `192.168.1.1`), rồi gửi gói IP cho router. Router lo việc định tuyến tới `10.0.0.5`.
 </details>
 
@@ -216,6 +219,9 @@ Một số router cấu hình không gửi ICMP Time Exceeded ra ngoài (vì lý
 Traceroute gửi gói TTL=3. Cái gì xảy ra ở router hop thứ 3?
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Mỗi router giảm TTL đi 1 trước khi forward; lần theo gói đến khi TTL chạm 0 — router đó hủy gói và trả ICMP Time Exceeded về nguồn.
+
 Router hop 1 nhận TTL=3 → forward với TTL=2. Router hop 2 nhận TTL=2 → forward với TTL=1. Router hop 3 nhận TTL=1 → giảm xuống 0 → **hủy gói** và gửi ICMP Type 11 (Time Exceeded) về nguồn, lộ IP của router hop 3 và RTT tới đó.
 </details>
 
@@ -313,6 +319,9 @@ Thường là không. Khi client khởi động lại, nó gửi DHCP Request tr
 Điều gì xảy ra nếu có 2 DHCP server trong cùng LAN?
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Chạy đủ 4 bước DORA khi có 2 server cùng Offer: client chọn một rồi BROADCAST Request nêu rõ server được chọn; nghĩ tiếp rủi ro nếu server lạ là rogue.
+
 Cả hai đều nhận Discover và gửi Offer. Client nhận được cả hai Offer, chọn Offer đến trước (thường vậy) hoặc theo logic ưu tiên nào đó, rồi broadcast DHCP Request nêu rõ đã chọn server nào. Server không được chọn rút lại Offer. Đây gọi là "rogue DHCP server" nếu server thứ hai không phải của quản trị mạng — nguy hiểm vì có thể cấp gateway giả (tấn công man-in-the-middle).
 </details>
 
@@ -417,6 +426,9 @@ Có. Mỗi entry chiếm bộ nhớ. Entry hết hạn (TCP FIN/RST, hoặc idle
 Bảng NAT có entry: `192.168.1.50:43210 ↔ 203.113.5.100:2000`. Gói về từ Internet có `Dst=203.113.5.100:2001` thì xảy ra gì?
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Tra bảng NAT theo cặp (IP:port) đích của gói về: không có entry thì router không biết dịch về máy trong nào — suy ra số phận gói.
+
 Port 2001 không có entry trong bảng NAT → router không biết forward tới đâu → **bỏ (drop) gói**. Máy 192.168.1.50 không nhận được gói đó.
 </details>
 

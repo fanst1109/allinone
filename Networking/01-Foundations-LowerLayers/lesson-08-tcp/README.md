@@ -130,6 +130,9 @@ IP (tầng mạng) chỉ "cố gắng tốt nhất" (best effort) để chuyển
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: ACK = SEQ + số byte đã nhận — chính là "byte tiếp theo mong nhận".
+
+
 $\text{ACK} = 200 + 300 = 500$. Nghĩa là receiver đã nhận đến byte 499, mong nhận byte 500 tiếp theo.
 </details>
 

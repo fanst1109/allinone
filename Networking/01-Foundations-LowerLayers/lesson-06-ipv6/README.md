@@ -154,6 +154,9 @@ Rút gọn địa chỉ: `0000:0000:1234:0000:0000:5678:0000:0001`
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Áp 2 luật rút gọn: bỏ 0 đầu mỗi nhóm; chuỗi nhóm-0 liên tiếp DÀI NHẤT (chỉ một lần — chuỗi đầu tiên nếu hòa) thay bằng `::`.
+
+
 Bước 1 — bỏ 0 đầu từng nhóm: `0:0:1234:0:0:5678:0:1`
 
 Bước 2 — tìm chuỗi 0 dài nhất: nhóm 1-2 (2 nhóm 0), nhóm 4-5 (2 nhóm 0), nhóm 7 (1 nhóm 0). Hai chuỗi đầu tiên bằng nhau (2 nhóm), áp dụng `::` cho chuỗi đầu tiên:

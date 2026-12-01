@@ -122,6 +122,9 @@ Nếu phản hồi > 512 bytes (vd DNSSEC), chuyển sang TCP 53.
 Lệnh \`dig +trace www.example.com\` cho thấy gì? Tại sao cần cờ \`+trace\`?
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Phân biệt hai cách hỏi: không cờ = hỏi resolver cục bộ (có thể trả từ cache); \`+trace\` = tự đi đủ chuỗi ủy quyền root → TLD → authoritative, lộ từng bước.
+
 \`dig +trace\` yêu cầu dig tự thực hiện full resolution (giả lập resolver từ root), hiển thị từng bước: root → TLD → authoritative. Không có \`+trace\`, dig chỉ hỏi resolver cục bộ và cho kết quả cuối cùng ngay (có thể là từ cache).
 </details>
 

@@ -99,6 +99,9 @@ bit7=1 bit6=1 bit5=0 bit4=0 bit3=1 bit2=1 bit1=0 bit0=0
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Tách từng octet rồi phân tích thành tổng lũy thừa 2 (128, 64, 32, 16, 8, 4, 2, 1).
+
+
 \`\`\`
 172 = 128+32+8+4     = 10101100
  31 = 16+8+4+2+1     = 00011111
@@ -224,6 +227,9 @@ Bảng các prefix phổ biến:
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Số bit host $H = 32 - \\text{prefix}$; host khả dụng $= 2^H - 2$; octet mask = đếm bit 1 còn lại trong octet đó từ trái.
+
 
 - $H = 32 - 27 = 5$ bit host → $2^5 = 32$ địa chỉ → $32 - 2 =$ **30 host khả dụng**.
 - Octet 4 mask: 5 bit 0, 3 bit 1 (từ trái): \`11100000\` = 128+64+32 = **224**.
@@ -366,6 +372,9 @@ Lưu ý: host \`203.0.113.77\` (IP đề bài) thuộc subnet này, là first ho
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: AND từng bit IP với mask ra network address; broadcast = network với toàn bit host bằng 1; host đầu/cuối = network+1 và broadcast−1.
+
 
 $H = 5$, $2^5 = 32$ địa chỉ, 30 host.
 \`\`\`

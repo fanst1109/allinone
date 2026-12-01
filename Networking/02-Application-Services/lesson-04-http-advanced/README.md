@@ -116,6 +116,9 @@ Response 204 No Content (không có body — đã xóa thành công).
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Map CRUD lên method: GET đọc (collection và item), POST tạo mới, PATCH sửa một phần, DELETE xóa; URL là danh từ số nhiều + id, không chứa động từ.
+
+
 ```
 GET    /posts          — danh sách bài (có thể ?page=1&limit=20)
 GET    /posts/5        — bài id=5

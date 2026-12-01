@@ -95,6 +95,9 @@ Máy \`10.0.0.5/24\` muốn gửi đến \`10.0.0.7\`. Nó có cần qua router 
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: So network address của hai IP (AND với mask): cùng subnet → giao tiếp trực tiếp qua switch bằng MAC, router không tham gia.
+
 Không. Cả hai đều nằm trong subnet \`10.0.0.0/24\` — switch trong mạng LAN chuyển trực tiếp dựa vào MAC. Router không tham gia.
 </details>
 
@@ -223,6 +226,9 @@ Bảng định tuyến có các dòng sau. IP đích \`10.10.10.5\` sẽ dùng d
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Liệt kê mọi dòng khớp với IP đích rồi áp luật longest prefix match — prefix dài nhất (cụ thể nhất) thắng.
+
 Cả 4 dòng đều khớp với \`10.10.10.5\`. Chọn dòng có prefix dài nhất: \`10.10.10.0/24\` (next-hop C) — cụ thể nhất.
 </details>
 

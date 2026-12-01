@@ -160,6 +160,9 @@ Server duy trì **SYN backlog**: hàng đợi các kết nối ở trạng thái
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Đọc triệu chứng: SYN_RCVD chất đống = kết nối half-open lấp backlog (SYN flood); thuốc tức thời là bật SYN cookies qua sysctl (không cần restart); tầng trên nhờ ISP/dịch vụ lọc upstream.
+
+
 Server đang bị SYN flood: 12.847 kết nối half-open lấp đầy SYN backlog, người dùng hợp lệ không kết nối được. Việc cần làm ngay: `sysctl -w net.ipv4.tcp_syncookies=1` để bật SYN cookies (không cần restart). Đồng thời liên hệ ISP hoặc dịch vụ DDoS protection để lọc upstream.
 </details>
 
@@ -360,6 +363,9 @@ Resolver gửi query (UDP, port 53) và đặt một **Transaction ID** 16-bit �
 
 <details>
 <summary>Xem đáp án</summary>
+
+**Hướng dẫn**: Dựng chuỗi tấn công: ARP spoofing → MITM → SSL stripping; chống theo từng mắt xích: HSTS (browser từ chối HTTP), DHCP snooping + DAI trên switch, user kiểm tra padlock.
+
 
 Đây có thể là ARP spoofing trên LAN → MITM → kẻ tấn công intercept và strip HTTPS (SSL stripping). Giải pháp ngay: (1) Bật HSTS với `max-age` dài cho bank.example.com (browser không bao giờ cho phép HTTP với HSTS). (2) Bật DHCP snooping và DAI trên switch. (3) Yêu cầu người dùng kiểm tra HTTPS padlock trước khi nhập thông tin.
 </details>

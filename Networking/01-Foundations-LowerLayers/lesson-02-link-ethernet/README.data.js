@@ -257,6 +257,9 @@ Ví dụ multicast:
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Soi bit thấp nhất của octet ĐẦU (bit I/G): 0 = unicast, 1 = multicast; broadcast là ca đặc biệt FF:FF:FF:FF:FF:FF.
+
+
 \`0x01\` = \`0000 0001\` → bit 0 = 1 → **Multicast**. Đây là địa chỉ multicast dùng cho Spanning Tree Protocol (STP).
 
 </details>

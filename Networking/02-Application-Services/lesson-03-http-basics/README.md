@@ -237,6 +237,9 @@ Câu hỏi: API endpoint `/api/orders` nhận POST. Client gọi 3 lần liên t
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Hỏi: POST có idempotent không — mỗi retry tạo thêm hiệu ứng gì? Phòng bằng idempotency key (server nhớ key đã xử lý) hoặc chuyển sang PUT với ID do client cấp.
+
+
 3 đơn hàng được tạo vì POST không idempotent. Phòng tránh: dùng **idempotency key** — client gửi header `Idempotency-Key: <uuid>` trong mỗi request; server kiểm tra nếu đã xử lý key này thì trả kết quả cũ thay vì tạo mới. Hoặc dùng PUT với ID do client tạo ra (`PUT /api/orders/<uuid>`).
 
 </details>

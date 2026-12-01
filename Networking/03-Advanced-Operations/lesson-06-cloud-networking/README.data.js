@@ -135,6 +135,9 @@ Sự khác biệt **không phải** nằm ở subnet tự nó — mà ở **rout
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Host bits = 32 − prefix; tổng địa chỉ $2^{12}$; trừ network + broadcast (và 5 địa chỉ cloud provider giữ nếu đề hỏi AWS).
+
+
 \`/20\` → prefix 20 bit, host bits = 32 - 20 = 12 bit → 2^12 = **4096 địa chỉ**. Host khả dụng: 4096 - 2 (network + broadcast) = **4094**. Nếu AWS giữ 5 địa chỉ thì còn 4091.
 
 </details>
@@ -228,6 +231,9 @@ So sánh với IGW:
 - Instance \`10.0.11.5\` (private subnet) muốn tải file từ \`52.84.10.20\` (server ngoài internet). Liệt kê các bước gói tin đi qua.
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Lần theo route table từng chặng: private subnet → NAT GW (đổi SRC, ghi bảng NAT), public subnet → IGW ra internet; chiều về tra bảng NAT dịch ngược DST.
+
 
 1. \`10.0.11.5\` gửi gói \`SRC=10.0.11.5 DST=52.84.10.20\` tới router VPC.
 2. Route table private: \`0.0.0.0/0 → nat-gw-xxx\` → forward tới NAT Gateway.

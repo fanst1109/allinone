@@ -214,6 +214,9 @@ Mẹo nhớ (từ tầng 7 xuống 1): **A**ll **P**eople **S**eem **T**o **N**e
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Phân biệt "giao thức tự định nghĩa cái gì" (tầng của chính nó) với "nó đi nhờ tầng nào bên dưới" — DNS định nghĩa query/response, còn UDP/IP chỉ là phương tiện chuyên chở.
+
+
 DNS hoạt động ở **tầng 7 (Application)** — DNS định nghĩa giao thức truy vấn tên miền (query/response). Về transport, DNS thường dùng UDP cổng 53 (tầng 4), đi qua IP (tầng 3), Ethernet (tầng 2), dây vật lý (tầng 1). Nhưng bản thân giao thức DNS là tầng Application.
 
 </details>
@@ -392,6 +395,9 @@ Với packet 38 byte HTTP, overhead là 58 byte (header chiếm 60%). Nghe nhi�
 <details>
 <summary>Xem đáp án</summary>
 
+**Hướng dẫn**: Nhớ phạm vi hiệu lực hai loại địa chỉ: MAC chỉ có nghĩa trong MỘT LAN (đổi mỗi lần qua router), IP đích giữ nguyên đầu-cuối; tầng nào đóng frame thì tầng đó ghi MAC.
+
+
 **Tầng 2 (Data Link)** thêm địa chỉ MAC vào Ethernet header.
 
 Quan trọng: **MAC đích thay đổi tại mỗi router** dọc đường đi, còn **IP đích giữ nguyên** từ đầu đến cuối.
@@ -465,6 +471,9 @@ PDU là tên gọi cho "đơn vị dữ liệu" tại mỗi tầng — bao gồm
 
 <details>
 <summary>Xem đáp án</summary>
+
+**Hướng dẫn**: Gán từng việc theo chức năng tầng: mã hóa/xác thực phiên = Application; cổng + đúng thứ tự + tin cậy = Transport; định tuyến theo IP = Network; frame + MAC/ARP = Link.
+
 
 - **Application (Tầng 7/4)**: Giao thức SSH — mã hóa phiên đăng nhập, xác thực user.
 - **Transport (Tầng 4/3)**: TCP — kết nối đến cổng 22 của máy đích. Đảm bảo các lệnh gõ đến đúng thứ tự và không mất.

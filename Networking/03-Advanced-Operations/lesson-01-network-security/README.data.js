@@ -64,6 +64,9 @@ Gồm 3 loại chính:
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Map triệu chứng lên 3 trụ CIA: dữ liệu có bị đọc trộm (C)? bị sửa (I)? hay chỉ không truy cập được (A)?
+
+
 **Availability (A)** — server không phục vụ được người dùng hợp lệ. Confidentiality và Integrity không bị vi phạm trực tiếp (dữ liệu không bị đọc hoặc sửa, chỉ bị làm cho không thể tiếp cận).
 
 </details>
@@ -158,6 +161,9 @@ Router gia đình có NAT không có nghĩa là được bảo vệ bởi firewa
 🔁 **Thực hành**: Viết rule firewall để: (1) cho phép DNS từ mọi host trong mạng 192.168.0.0/16 đến server DNS 1.1.1.1, (2) chặn mọi thứ còn lại.
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Viết rule theo khuôn (src, dst, dport, proto) cho đúng luồng được phép, chốt bằng DENY all cuối cùng; nhớ DNS cần cả UDP lẫn TCP cổng 53.
+
 
 \`\`\`
 ALLOW  src=192.168.0.0/16  dst=1.1.1.1  dport=53  proto=UDP
@@ -296,6 +302,9 @@ Nhân viên WFH         Internet                   Mạng công ty
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Cân hai loại rủi ro: IPS chặn nhầm traffic hợp lệ (cực đắt với uptime 99.99%) vs IDS chỉ cảnh báo (cần người xử lý) — đối chiếu từng điều kiện đề cho.
+
+
 **IDS** phù hợp hơn trong trường hợp này, vì: (1) uptime 99.99% đòi hỏi không được chặn traffic hợp lệ (FP của IPS cực kỳ đắt giá), (2) nhóm bảo mật đủ lực xử lý cảnh báo, (3) pattern traffic rõ ràng giúp giảm FP. Có thể kết hợp: IDS cho production, IPS cho môi trường kém quan trọng hơn để thu thập kinh nghiệm tune rule trước.
 
 </details>
@@ -395,6 +404,9 @@ Ví dụ cụ thể: trong ruleset DMZ ở trên, \`ALLOW src=10.0.1.10 dst=10.0
 🔁 **Thực hành**: Server cơ sở dữ liệu khách hàng nên đặt ở vùng nào: DMZ hay Internal? Vì sao?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Hỏi then chốt: dịch vụ này có CẦN nhận kết nối trực tiếp từ internet không? Không → Internal, nằm sau hai lớp firewall.
+
 
 **Internal** — Database chứa dữ liệu nhạy cảm, không bao giờ cần tiếp nhận kết nối trực tiếp từ internet. Chỉ web server hoặc app server (qua firewall trong) mới cần truy cập database. Đặt ở DMZ sẽ phơi bày database trực tiếp với rủi ro từ internet nếu firewall ngoài bị bypass.
 

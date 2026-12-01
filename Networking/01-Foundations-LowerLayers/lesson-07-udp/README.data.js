@@ -148,6 +148,9 @@ Bốn giá trị \`(src_IP, src_port, dst_IP, dst_port)\` gọi là **4-tuple**,
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Xếp đúng khuôn (src_IP, src_port, dst_IP, dst_port); DNS server nghe cổng 53; chiều response đảo ngược tuple.
+
 src_IP=172.16.0.10, src_port=50123, dst_IP=1.1.1.1, dst_port=53.
 Khi response về, hướng ngược lại: src=1.1.1.1:53, dst=172.16.0.10:50123.
 </details>
@@ -237,6 +240,9 @@ Phân tích từng 2 byte:
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Cắt header 8 byte thành 4 trường 2-byte (src port, dst port, length, checksum) rồi đổi hex → dec; payload = length − 8; tra cổng đích ra dịch vụ.
+
 - Source Port: 0xCFA4 = 53156 (ephemeral)
 - Destination Port: 0x0043 = 67 → DHCP server!
 - Length: 0x0012 = 18 byte → payload = 18 − 8 = 10 byte
@@ -312,6 +318,9 @@ Ví dụ số thực tế:
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Tính số gói mất mỗi giây = rate × tỉ lệ mất; rồi so hậu quả: UDP mất điểm nhỏ (crackle) vs TCP retransmit tạo khoảng lặng + congestion control gây jitter.
+
 Với UDP: mất 2% gói → người nghe cảm thấy tiếng "crackle" nhẹ ~1 gói/giây (50×2% = 1 gói/s). Hầu hết người nghe không nhận ra hoặc thấy nhỏ. Ứng dụng có thể dùng error concealment.
 Với TCP: khi mất gói, TCP retransmit — có thể mất 100–200ms để timeout và gửi lại. Trong 100ms đó, không có audio nào → nghe thấy im lặng đột ngột, tệ hơn crackle nhiều. Ngoài ra TCP congestion control sẽ giảm tốc độ → jitter tăng.
 Kết luận: UDP mất gói ít ảnh hưởng hơn TCP delay/jitter trong real-time audio.

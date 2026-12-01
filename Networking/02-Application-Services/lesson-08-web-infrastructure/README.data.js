@@ -234,6 +234,9 @@ LB định kỳ gửi **health check** đến từng backend:
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Câu 1: một chu kỳ WRR = tổng trọng số request, mỗi server nhận đúng bằng trọng số của nó. Câu 2: loại server DOWN khỏi pool rồi xoay vòng phần còn lại.
+
+
 **Câu 1**: Tổng trọng số = 3+2+2+1 = 8. Trong 8 request: S1 nhận 3, S2 nhận 2, S3 nhận 2, S4 nhận 1.
 
 **Câu 2**: S2 bị loại khỏi pool. LB xoay vòng giữa S1 và S3. Nếu #42 đi S3 → #43 đi S1. Nếu #42 đi S1 → #43 đi S3.
@@ -561,6 +564,9 @@ Client chọn một địa chỉ trong danh sách (thường là ngẫu nhiên h
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Lần theo 2 request liên tiếp qua LB round-robin đến 2 server khác nhau — session nằm trong RAM server nào? Hai hướng chữa: ghim user vào một server, hoặc đưa session ra store chung ngoài server.
+
 
 **Vấn đề**: Request #1 (login) → Server 1 lưu session. Request #2 (xem profile) → LB gửi đến Server 2 → không có session → user bị coi là chưa đăng nhập.
 

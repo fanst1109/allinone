@@ -74,6 +74,9 @@ Ngưỡng chấp nhận VoIP: jitter < 30 ms (sau jitter buffer). Gói 4 (35 ms)
 🔁 **Thực hành**: Dãy inter-arrival: 10, 10, 10, 40, 10 (ms). Tính jitter mean absolute deviation.
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: Tính trung bình inter-arrival trước, rồi mean absolute deviation = trung bình các |lệch|; so gói trễ nhất với kích thước jitter buffer.
+
 Trung bình = (10+10+10+40+10)/5 = 16 ms. Deviation = 6+6+6+24+6 = 48. Jitter = 48/5 = 9.6 ms. Gói thứ 4 bị trễ 40 ms sẽ gây tiếng nói bị gián đoạn nhỏ với jitter buffer cỡ 20 ms.
 </details>
 

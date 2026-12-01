@@ -257,6 +257,9 @@ connect(fd, (93.184.216.34, 80))
 <details>
 <summary>Đáp án</summary>
 
+**Hướng dẫn**: Nhớ vòng đời server: tạo socket → gắn địa chỉ (bind) → nghe (listen) → nhận kết nối (accept) → trao đổi dữ liệu → đóng.
+
+
 \`socket()\` → \`bind()\` → \`listen()\` → \`accept()\` → \`send()/recv()\` → \`close()\`
 
 </details>
@@ -328,6 +331,9 @@ Giới hạn thực tế đến từ tài nguyên OS: mỗi socket tiêu tốn f
 
 <details>
 <summary>Đáp án</summary>
+
+**Hướng dẫn**: So đủ 4 thành phần của tuple — chỉ cần MỘT thành phần khác (ở đây src IP) là hai kết nối đã phân biệt được.
+
 
 **Không**. Client A: \`(10.0.0.1, 60000, 10.0.0.3, 443)\`. Client B: \`(10.0.0.2, 60000, 10.0.0.3, 443)\`. Src IP khác nhau → 4-tuple khác nhau → hai kết nối riêng biệt.
 

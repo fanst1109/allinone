@@ -125,6 +125,9 @@ Bước 4 — kiểm tra: khoảng cách mới $= |13 - 3| = 10 = L$ ✓. Một 
 🔁 **Thực hành.** Cho $A=(0,0)$, $B=(0,20)$, $L=12$. Sau một lần ép, $A$ và $B$ ở đâu?
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Tính $\vec d$, dist, diff $= (\text{dist} - L)/\text{dist}$; hai đầu tự do thì mỗi đầu dịch nửa phần sai lệch; kiểm lại khoảng cách sau ép đúng bằng $L$.
+
+
 $\vec{d}=(0,20)$, dist $=20$, diff $=(20-12)/20=0.4$. $A \leftarrow (0,0)+0.5(0,20)(0.4)=(0,4)$; $B \leftarrow (0,20)-(0,4)=(0,16)$. Khoảng cách $=16-4=12=L$ ✓.
 </details>
 
@@ -225,6 +228,9 @@ Sau **nhiều frame**, chuỗi rơi và đung đưa thành hình **cong** (giố
 
 🔁 **Thực hành.** Nếu ghim **cả hai đầu** $P_0$ và $P_3$ rồi cho trọng lực kéo, hình dạng dây sẽ ra sao?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Hình dung mỗi điểm giữa chịu trọng lực kéo xuống + hai ràng buộc khoảng cách hai bên giữ lại — dạng cân bằng của dây treo cố định hai đầu.
+
 
 Dây võng xuống ở giữa thành đường cong **catenary** (dây xích treo hai đầu), giống dây điện giữa hai cột. Hai đầu cố định, phần giữa rơi thấp nhất. Đây là cách mô phỏng dây thừng cầu treo, dây điện trong game.
 </details>

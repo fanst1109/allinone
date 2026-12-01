@@ -141,6 +141,8 @@ Sau 1 giây (60 frame): $x \\approx 60 \\times 3.33 \\approx 200$ px ✓ — đ�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Câu 1 hỏi "render vẽ trạng thái nào" — trạng thái trước hay sau update? Câu 2 áp thời gian frame $= 1/\\text{fps}$.
+>
 > 1. Vì \`render\` vẽ trạng thái *hiện tại*. Nếu vẽ trước update, màn hình hiển thị trạng thái cũ của frame trước → trễ 1 frame, cảm giác "lag".
 > 2. 1 giây / 50 = 0.02 s = **20 ms** mỗi frame.
 > </details>
@@ -216,6 +218,8 @@ Dù fps lên xuống thất thường, **tổng quãng đường vẫn = $v \\ti
 > 2. Vì sao \`x += v * dt\` cho ra cùng quãng đường ở 30 fps và 60 fps?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Mỗi frame đi $v \\times \\Delta t$ với $\\Delta t = 1/\\text{fps}$; tổng quãng đường $= v \\times \\sum \\Delta t$ — tổng thời gian thật không phụ thuộc cách chia frame.
 >
 > 1. $\\Delta t = 1/50 = 0.02$ s → mỗi frame $250 \\times 0.02 = 5$ px. 50 frame/giây → $50 \\times 5 = 250$ px $= v \\times 1$ s. ✓
 > 2. Vì tổng quãng đường $= v \\times \\sum \\Delta t = v \\times (\\text{thời gian thật trôi qua})$. $\\sum \\Delta t$ trong 1 giây luôn = 1 giây bất kể chia thành 30 hay 60 mảnh. fps chỉ đổi *kích thước* mỗi bước, không đổi *tổng*.
@@ -386,6 +390,8 @@ Giả sử frame budget 60 fps = 16.67 ms. Một frame tốn:
 > 2. Đo được Δt = 0.025 s — đang chạy bao nhiêu fps? Có đạt 60 fps không?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Budget $= 1/\\text{fps}$; chiều ngược lại fps $= 1/\\Delta t$ — so với budget 16,67 ms của 60 fps.
 >
 > 1. $1/120 = 0.00833$ s = **8.33 ms**.
 > 2. $1/0.025 = 40$ fps. Không đạt 60 fps (budget 16.67 ms bị vượt: 25 ms > 16.67 ms).

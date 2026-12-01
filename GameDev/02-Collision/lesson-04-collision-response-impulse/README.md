@@ -132,6 +132,8 @@ $$v_2' = \frac{(3-2)\cdot(-2) + 2\cdot 2\cdot 4}{5} = \frac{-2 + 16}{5} = \frac{
 
 > 🔁 **Thực hành.** $m_1 = 4, v_1 = 2$ đâm $m_2 = 4, v_2 = 0$ (cùng khối lượng). Vận tốc sau?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Va chạm đàn hồi giữa hai vật CÙNG khối lượng → trao đổi vận tốc cho nhau (hệ quả công thức impulse với $m_1 = m_2$, $e = 1$).
 > Cùng khối lượng → đổi vận tốc cho nhau: $v_1' = 0$, $v_2' = 2$. Vật 1 dừng, vật 2 chạy đi với $2$ m/s.
 > </details>
 
@@ -200,6 +202,8 @@ $$v_1' = \frac{4 + 0.9(-4)}{2} = \frac{4 - 3.6}{2} = 0.2, \qquad v_2' = \frac{4 
 
 > 🔁 **Thực hành.** Thả bóng chạm đất ($e = 0.8$) với vận tốc $5$ m/s xuống. Đất coi như tường tĩnh. Vận tốc nảy lên?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Với tường tĩnh ($m_2 = \infty$), áp $v' = -e\,v$ theo phương pháp tuyến.
 > Tường tĩnh ($m_2 = \infty$, $v_2 = 0$): vận tốc tương đối sau $= -e \times$ trước $= -0.8 \times (-5) = 4$ m/s (đi lên). Bóng nảy lên với $4$ m/s. Tổng quát với tường: $v' = -e \cdot v$.
 > </details>
 
@@ -299,6 +303,8 @@ $$\vec v_2' = (-1, 0) + (3.413,\; 2.560) = (2.413,\; 2.560)$$
 
 > 🔁 **Thực hành.** Trong walk-through, nếu đổi $e$ từ $1$ xuống $0$, $j$ thay đổi thế nào và ý nghĩa?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Thay $e = 0$ vào $j = \dfrac{-(1+e)\,v_{rel}}{1/m_1 + 1/m_2}$ — hệ số $(1+e)$ từ 2 về 1; $e = 0$ nghĩa là chỉ triệt vận tốc tương đối, không bật ra.
 > $j = \frac{-(1+0)(-3.2)}{1.5} = \frac{3.2}{1.5} \approx 2.133$ — bằng **một nửa** $j$ lúc $e=1$. Xung lực nhỏ hơn → hai vật chỉ vừa đủ thôi lao vào nhau (vận tốc tương đối pháp tuyến về $0$) chứ không bật ra. Đó là va chạm dính.
 > </details>
 
@@ -356,6 +362,8 @@ $\vec v_{rel} = \vec v_{wall} - \vec v_1 = (-5, 3)$. $v_n = \vec v_{rel}\cdot\ve
 
 > 🔁 **Thực hành.** Hai vật **đều** là tường ($\frac{1}{m_1} = \frac{1}{m_2} = 0$). Công thức $j$ ra gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Thay $1/m_1 = 1/m_2 = 0$ vào mẫu số công thức $j$ xem chuyện gì xảy ra — từ đó suy ra guard cần thêm trong code.
 > Mẫu số $= 0 + 0 = 0$ → chia cho 0 (NaN). Trong code phải **bỏ qua** cặp tĩnh-tĩnh (cả hai invMass = 0): chúng không bao giờ va chạm động với nhau. Thêm guard `if (invMass1 + invMass2 == 0) return;`.
 > </details>
 

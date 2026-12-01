@@ -106,6 +106,9 @@ Mỗi hạt đi qua đúng 4 giai đoạn, lặp lại mỗi frame ở giai đo�
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Tỉ số tuổi $t = \text{Age}/\text{Lifetime}$; hạt chết khi Age vượt Lifetime — cộng thời gian trôi qua rồi so.
+
+
 (a) $t = Age / Lifetime = 0.6 / 0.8 = 0.75$ → hạt đã sống 75% đời, sắp chết.
 
 (b) Sau 0.3 s, $Age = 0.6 + 0.3 = 0.9 > 0.8 = Lifetime$ → **chết** (đã vượt lifetime). Thực tế nó chết ngay tại frame mà `Age` lần đầu vượt 0.8.
@@ -187,6 +190,9 @@ Ví dụ số: góc trung tâm $-\pi/2$ (lên, hệ trục y hướng xuống), 
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Hạt mỗi frame = rate × $\Delta t$; accumulator giữ phần lẻ nên tổng dài hạn = rate × thời gian, sai lệch tối đa 1 hạt.
+
+
 (a) $90 \times (1/60) = 1.5$ hạt/frame → mỗi frame phun xen kẽ 1 hoặc 2 hạt (acc dao động 0.5 ↔ 1.0 ↔ 1.5).
 
 (b) Sau 1 giây = 60 frame: tổng $90 \times 1 = 90$ hạt (accumulator đảm bảo về dài hạn đúng rate; sai lệch chỉ ≤ 1 hạt đang "treo" trong acc).
@@ -235,6 +241,9 @@ p.Vy += fy * G * dt
 🔁 **Thực hành.** Một hạt nước có `Vy = 60`, `Py = 398`, sàn `floorY = 400`, hệ số nảy 0.5, `Δt = 1/60`. Frame này hạt làm gì?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Theo đúng thứ tự trong frame: cập nhật $V_y$ theo trọng lực trước, rồi $P_y$ theo $V_y$ mới, cuối cùng mới so với sàn.
+
 
 Trọng lực: `Vy += 300·(1/60) = 60 + 5 = 65`. Vị trí: `Py += 65·(1/60) = 398 + 1.083 = 399.08` — **chưa** chạm sàn (399.08 < 400), nên frame này chưa nảy. Vài frame sau khi `Py` vượt 400: kẹp `Py = 400`, `Vy = −65·0.5 = −32.5` → bật ngược lên với nửa tốc độ.
 </details>
@@ -289,6 +298,9 @@ Tàn lửa: `Lifetime = 0.8 s`. Size lerp `5 → 1`, alpha lerp `1.0 → 0.0`. M
 🔁 **Thực hành.** Khói: `Lifetime = 4 s`, size lerp `8 → 30`, alpha lerp `0.6 → 0`. Hạt ở `Age = 3 s`. Size và alpha hiện tại?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Tính $t = \text{Age}/\text{Lifetime}$ rồi lerp $a + (b-a)t$ cho từng thuộc tính (size, alpha).
+
 
 $t = 3/4 = 0.75$. Size = $8 + (30-8)\cdot 0.75 = 8 + 16.5 = 24.5$ px. Alpha = $0.6 + (0-0.6)\cdot 0.75 = 0.6 - 0.45 = 0.15$ → gần như tan hết, đúng lúc cuộn khói loãng ra trước khi biến mất.
 </details>
@@ -350,6 +362,9 @@ func (pl *Pool) Update(dt float64) {
 🔁 **Thực hành.** Vì sao "đánh dấu `Alive = false`" lại tránh được GC, trong khi "xóa khỏi slice" thì không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Hỏi: thao tác nào tạo/hủy object? Đổi một bool giữ nguyên ô nhớ trong pool; xóa khỏi slice hay cấp phát mới sinh rác cho GC dọn.
+
 
 `Alive = false` chỉ đổi một bool — ô bộ nhớ của hạt **vẫn nằm nguyên** trong mảng đã cấp phát, sẵn sàng tái dùng. Không có object nào trở thành rác. "Xóa khỏi slice" (hoặc tạo hạt mới bằng `new`/`append` rồi bỏ) tạo/hủy object liên tục → sinh rác → GC phải dọn → giật.
 </details>

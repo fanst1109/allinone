@@ -113,6 +113,9 @@ Chiều ngược lại (ô → pixel góc trên-trái), $size = 32$:
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp tileX $= \lfloor x/\text{size} \rfloor$, tileY $= \lfloor y/\text{size} \rfloor$ rồi tra grid[tileY][tileX] — chú ý thứ tự [hàng][cột].
+
+
 tileX = ⌊70/32⌋ = 2, tileY = ⌊130/32⌋ = 4 → ô `(2, 4)`. Tra `grid[tileY][tileX] = grid[4][2] = 2` → **nước**.
 </details>
 
@@ -367,6 +370,9 @@ Open = `{ (0,1):8, (4,4):8 }`.
 🔁 **Thực hành.** Tại vòng 5, vì sao A* chọn pop `(4,0)` (f=8, h=4) chứ không phải `(0,1)` (f=8, h=7), dù cả hai cùng f?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Khi hai ô cùng $f$, so $h$: $h$ nhỏ hơn = ước lượng gần đích hơn → pop trước để A* lao về goal thay vì mở thừa.
+
 
 Cùng `f = 8` nên **tie-break theo `h` nhỏ hơn**: `(4,0)` có h=4 < `(0,1)` có h=7. Ô có h nhỏ hơn được coi là "gần đích hơn theo ước lượng", ưu tiên mở trước → A* lao thẳng về phía goal thay vì lãng phí mở nhánh đi xa. Nếu không tie-break, A* vẫn đúng nhưng có thể mở thừa vài ô.
 </details>

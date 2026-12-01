@@ -142,6 +142,9 @@ $v_A \leftarrow v_A + (j_t/m_A) \cdot t = (3, 0) + (-2.4/2)(1, 0) = (3 - 1.2, 0)
 🔁 **Thực hành.** Vật A $m_A = 1$, $v_{rel} = (5, 0)$ sau khi đã xử lý pháp tuyến, $j_n = 10$, $\mu = 0.2$, sàn $1/m_B = 0$. $j_t$ cuối cùng (sau kẹp) là bao nhiêu?
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Tính $j_t$ thô theo phương tiếp tuyến rồi KẸP theo nón ma sát $|j_t| \le \mu j_n$; cập nhật vận tốc bằng $j_t / m$.
+
+
 $t = (1,0)$, $v_{rel} \cdot t = 5$, $j_t$ chưa kẹp $= -5 / (1/1+0) = -5$. Giới hạn $\mu \cdot j_n = 0.2 \times 10 = 2$. Vì $5 > 2$ → kẹp về $-2$. Vận tốc mới $= 5 + (-2/1) = 3$. Trượt động, còn trượt tiếp.
 </details>
 
@@ -246,6 +249,9 @@ slop = 0.01,  percent = 0.2
 🔁 **Thực hành.** $\text{penetration} = 0.05$, $\text{slop} = 0.01$, $\text{percent} = 0.5$, A $m_A = 1$ trên sàn ($1/m_B = 0$). A dịch lên bao nhiêu frame này?
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp công thức correction $= \max(\text{pen} - \text{slop}, 0) / (\sum 1/m) \times \text{percent}$, phân bổ theo invMass từng vật.
+
+
 $\max(0.05-0.01,0)=0.04$; $0.04/(1+0)=0.04$; $\times 0.5 = 0.02$. A dịch lên $0.02$. Lún còn $0.03$.
 </details>
 
@@ -308,6 +314,9 @@ percent hiệu dụng mỗi iter = 0.5 (đã gồm slop)
 
 🔁 **Thực hành.** Lún ban đầu $0.40$, mỗi iter sửa $50\%$. Sau 3 iter còn bao nhiêu?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Mỗi iter phần lún còn lại nhân với $(1 - \text{percent})$; lặp 3 lần liên tiếp.
+
 
 $0.40 \to 0.20 \to 0.10 \to 0.05$. Còn $0.05$.
 </details>

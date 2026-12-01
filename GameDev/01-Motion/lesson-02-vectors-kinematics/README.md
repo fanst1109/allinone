@@ -131,6 +131,8 @@ $$\vec{v} = (\cos\theta,\; \sin\theta) \cdot \text{speed}$$
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Độ dài $= \sqrt{x^2+y^2}$; chuẩn hóa = chia từng thành phần cho độ dài; nhớ canvas có trục y đảo (y dương đi xuống).
+>
 > 1. $|(8,6)| = \sqrt{64+36} = \sqrt{100} = 10$. Chuẩn hoá: $(8/10, 6/10) = (0.8, 0.6)$.
 > 2. Trỏ **xuống** — vì trong canvas y dương = đi xuống. Muốn trỏ lên phải là `(0, -5)`.
 > </details>
@@ -219,6 +221,8 @@ Quan sát: `vx` không đổi (không có gia tốc ngang); `vy` tăng đều +2
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Semi-implicit: cập nhật $\vec v_1 = \vec v_0 + \vec a\,\Delta t$ TRƯỚC, rồi $\vec p_1 = \vec p_0 + \vec v_1\,\Delta t$ — tính riêng từng thành phần x, y.
+>
 > $v_x = 10 + 0 = 10$; $v_y = 10 + 100 \cdot 0.5 = 60$ → $\vec v_1=(10,60)$.
 > $p_x = 0 + 10 \cdot 0.5 = 5$; $p_y = 0 + 60 \cdot 0.5 = 30$ → $\vec p_1=(5,30)$.
 > </details>
@@ -283,6 +287,8 @@ Cho $s = 100$ (pixel/s), $\theta = 30°$, $g = 200$ (pixel/s²). Biết $\sin 30
 > Với $s = 200$, $\theta = 45°$, $g = 200$: tính tầm xa $R$ và độ cao max $H$. ($\sin 90° = 1$, $\sin 45° \approx 0.707$.)
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp $R = \dfrac{s^2 \sin 2\theta}{g}$ và $H = \dfrac{v_{0y}^2}{2g}$ với $v_{0y} = s\sin\theta$.
 >
 > $R = \frac{200^2 \cdot 1}{200} = \frac{40000}{200} = 200$ pixel.
 > $v_{0y} = 200 \cdot 0.707 = 141.4$; $H = \frac{141.4^2}{2 \cdot 200} = \frac{20000}{400} = 50$ pixel.
@@ -378,6 +384,8 @@ Bây giờ đi chéo cũng đúng 200 — bằng đi thẳng.
 > Nhân vật bấm Trái + Xuống, speed = 300. Không normalize thì tốc độ thật bao nhiêu? Có normalize thì vector vận tốc là gì?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Vector chéo $(-1,1)$ có độ dài $\sqrt{2}$: nhân thẳng speed thì tốc độ bị khuếch đại $\sqrt{2}$ lần — phải chuẩn hóa hướng trước rồi mới nhân speed.
 >
 > Không normalize: `dir=(-1,1)`, `v=(-300,300)`, tốc độ $=\sqrt{300^2+300^2}=300\sqrt2\approx424$ (nhanh sai).
 > Có normalize: $\hat{dir}=(-0.707,0.707)$, `v=(-212.1, 212.1)`, tốc độ đúng 300.

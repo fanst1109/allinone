@@ -64,6 +64,8 @@ phải test xuống còn cỡ **vài nghìn** thay vì 500k — giảm ~100 lầ
 
 > 🔁 **Thực hành.** Với $n = 100$ vật, vòng lặp ngây thơ \`for j=i+1\` xét bao nhiêu cặp?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp số cặp $= \\binom{n}{2} = \\dfrac{n(n-1)}{2}$.
 > $\\binom{100}{2} = \\dfrac{100 \\times 99}{2} = 4{.}950$ cặp. Ở 60 FPS là ~297k test/giây — vẫn ổn với 100 vật. $O(n^2)$ chỉ thành vấn đề khi $n$ lớn (hàng nghìn).
 > </details>
 
@@ -130,6 +132,8 @@ Lưới ô $200 \\times 200$ px (mỗi ô rộng 200), bán kính vật $r = 10$
 
 > 🔁 **Thực hành.** Trong 4 ví dụ trên, broad-phase loại được mấy cặp khỏi narrow-phase?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đếm cặp bị loại = cặp không chung ô lưới nào; các cặp còn chung ô thành ứng viên phải qua narrow-phase.
 > Chỉ 1 cặp (#4). Ba cặp còn lại (#1, #2, #3) đều thành ứng viên và phải qua narrow-phase. Với lưới ô to (200 px) và ít vật thì lọc chưa mạnh; lưới mịn hơn / nhiều vật phân tán → broad-phase loại được tỷ lệ lớn hơn nhiều.
 > </details>
 
@@ -230,6 +234,8 @@ tỷ lệ cắt còn mạnh hơn nhiều (vì hầu hết các ô không kề nh
 
 > 🔁 **Thực hành.** Nếu thêm P7 tại $(390, 300)$ — ô (3,3) — thì ô (3,3) có những ai và sinh thêm mấy cặp?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tìm ô bằng $\\lfloor x/\\text{cellSize} \\rfloor$; trong một ô có $k$ vật sinh $\\binom{k}{2}$ cặp; so số cặp trước và sau khi thêm.
 > $\\lfloor 390/100 \\rfloor = 3$, $\\lfloor 300/100 \\rfloor = 3$ → ô (3,3) = {P4, P5, P7}. Trong ô 3 vật → $\\binom{3}{2} = 3$ cặp (P4P5, P4P7, P5P7). Trước có 1 cặp (P4P5) nên **thêm 2 cặp**. Tổng ứng viên thành 6. (So mọi cặp giờ là $\\binom{7}{2} = 21$.)
 > </details>
 
@@ -373,6 +379,8 @@ k-d tree (chia luân phiên theo trục x/y, 2 con), octree (3D, 8 con), BVH (ba
 > 🔁 **Thực hành.** Nếu \`capacity = 4\` thay vì 2 trong ví dụ §4.3, node gốc có phải chia không khi
 > chèn đủ 6 vật (4 ở NW, 1 NE, 1 SE)? Wait — đếm lại: P1,P2,P3 ở NW; P4 NE; P5 SE; P6 SW. Gốc chứa được mấy?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Lá chỉ chia khi số vật VƯỢT capacity: chạy tay từng lần chèn, kiểm điều kiện chia ở mỗi node, nhớ node con cũng theo luật đó.
 > Với capacity 4: chèn P1..P4 → gốc có 4 vật = capacity, vẫn là lá. Chèn P5 (vật thứ 5) → vượt 4 → subdivide gốc, phân P1..P5 về 4 con (NW có P1,P2,P3 = 3 vật ≤ 4 nên NW **không** chia tiếp). Chèn P6 → SW. Cây nông hơn hẳn so với capacity 2 — đó là đánh đổi: capacity lớn → cây nông, lá đông; capacity nhỏ → cây sâu, lá thưa.
 > </details>
 
@@ -452,6 +460,8 @@ mạnh khi vật di chuyển ít giữa các frame — danh sách gần như đ�
 > 🔁 **Thực hành.** Một game bắn súng top-down, kẻ địch thường dồn quanh người chơi (một cụm dày), phần
 > còn lại bản đồ trống. Nên chọn broad-phase nào?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Soi phân bố mật độ vật: đều → grid đơn giản hơn; cụm dày + vùng trống lớn → quadtree tự chia sâu nơi đông, giữ nông nơi vắng.
 > **Quadtree.** Vì mật độ rất không đều (cụm dày quanh player, còn lại trống) — quadtree tự chia sâu ở cụm và giữ nông ở vùng trống, trong khi grid sẽ có một ô siêu đông (gần $O(k^2)$ trong ô đó) còn các ô khác trống lãng phí.
 > </details>
 

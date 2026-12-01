@@ -82,6 +82,9 @@ Tổ hợp giờ là **phép cộng component**, không phải đẻ lớp — $
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Kế thừa đơn phải đẻ lớp cho MỖI TỔ HỢP khả năng = $2^n$ tập con; ECS chỉ cần $n$ component ráp tự do.
+
+
 Kế thừa: tối đa $2^4 = 16$ lớp (mỗi tập con của {bay, bơi, bắn, nổ} là một lớp tiềm năng). ECS: chỉ **4 component**, mọi tổ hợp là một tập con của 4 component này. 4 viên gạch lego ráp ra 16 hình.
 </details>
 
@@ -143,6 +146,9 @@ type AI       struct { Target Entity }     // đang nghĩ/đuổi theo ai?
 🔁 **Thực hành.** Một "rương báu mở được" cần hiện ra, va chạm để người chơi đứng cạnh, và có trạng thái đóng/mở. Nó cần component nào? Có cần `Velocity` không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Liệt kê khả năng rương thật sự cần (hiện hình, chặn va chạm, vị trí, trạng thái riêng) rồi map sang component; không chuyển động thì khỏi gắn Velocity.
+
 
 `Position + Sprite + Collider + Chest{open bool}`. **Không** cần `Velocity` vì rương đứng yên. Trạng thái đóng/mở để trong một component dữ liệu (`Chest`), còn logic "khi player tới gần thì mở" nằm ở `InteractSystem`.
 </details>
@@ -324,6 +330,9 @@ func transition(s State, ev string) State {
 🔁 **Thực hành.** Bắt đầu Idle. Chuỗi: `press_move`, `press_jump`, `land`, `release_move`. Trạng thái cuối là gì?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Lần theo bảng chuyển trạng thái từng sự kiện một; sự kiện không có cạnh ra từ trạng thái hiện tại thì đứng yên.
+
 
 Idle →(press_move)→ Run →(press_jump)→ Jump →(land)→ Idle →(release_move)→ Idle. **Trạng thái cuối: Idle.** Lưu ý sau `land` về Idle (không phải Run) vì FSM đơn giản này reset về Idle khi đáp; nếu muốn giữ Run khi vẫn ấn phím, ta thêm logic kiểm tra phím đang giữ lúc `land`.
 </details>

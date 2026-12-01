@@ -63,6 +63,9 @@ $$\int_0^t v\,d\tau \approx \sum_{i} v_i \cdot \Delta t$$
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Soi $a$ có phụ thuộc $v$ hay không: $a$ hằng → tích phân hai lần ra đa thức kín; $a = g - kv$ → phương trình vi phân, thêm spring/va chạm là hết giải kín.
+
+
 Trọng lực thuần cho $a = g$ là **hằng số** → tích phân 2 lần ra đa thức bậc 2 đẹp. Lực cản cho $a = g - kv$ phụ thuộc $v$, mà $v$ lại đổi theo $a$ → phương trình vi phân $v' = g - kv$. Bài này vẫn giải kín được (nghiệm mũ), nhưng thêm spring/va chạm/nhiều vật là tắc. Trong game ta không phân biệt — cứ dùng integrator cho tất cả.
 
 </details>
@@ -208,6 +211,9 @@ So với explicit (§2.4) leo $0.5 \to 0.625 \to 1.227 \to \ldots$ (phình vô h
 🔁 **Thực hành.** Bạn có một game với 500 hành tinh quay quanh mặt trời, chạy hàng giờ. Dùng explicit hay semi-implicit Euler? Vì sao?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: So hai integrator theo NĂNG LƯỢNG: explicit Euler bơm năng lượng dần (quỹ đạo xoắn ra), semi-implicit (symplectic) bảo toàn — trong khi chi phí mỗi bước y hệt.
+
 
 Semi-implicit. Explicit Euler bơm năng lượng → sau vài phút các hành tinh xoắn ốc bay ra khỏi màn hình. Semi-implicit giữ quỹ đạo ổn định gần như vô thời hạn với chi phí y hệt (cùng 2 phép cộng + 2 phép nhân mỗi frame). Đây là lý do gần như mọi physics engine game (Box2D, Unity 2D mặc định...) dùng semi-implicit chứ không dùng explicit.
 
@@ -362,6 +368,9 @@ Nếu $\Delta t$ thay đổi mỗi frame theo tốc độ máy (variable timeste
 🔁 **Thực hành.** Game của bạn chạy 60fps trên máy mạnh, 20fps trên máy yếu. Dùng variable timestep ($\Delta t = $ thời gian frame thực). Điều gì có thể xảy ra trên máy yếu mà không xảy ra trên máy mạnh?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Tính $\Delta t$ ở 20 fps rồi so $\omega\Delta t$ với ngưỡng ổn định 2 của explicit Euler — điều kiện nổ chỉ đạt trên máy chậm.
+
 
 Trên máy yếu $\Delta t \approx 1/20 = 0.05$ s — lớn gấp 3 lần máy mạnh. Với lò xo cứng (ω lớn), $\omega\Delta t$ có thể vượt ngưỡng 2 → vật lý **nổ** chỉ trên máy yếu. Người chơi máy yếu thấy vật bay loạn, người máy mạnh không tái hiện được → bug "ma". Fix: fixed timestep, dồn nhiều bước vật lý nhỏ trong một frame chậm (accumulator pattern ở Lesson 01).
 

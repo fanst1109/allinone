@@ -108,6 +108,8 @@ Thêm 4 ví dụ với độ cứng khác để thấy vai trò của $k$ — c�
 
 > 🔁 **Thực hành.** Lò xo $k = 80$ N/m bị **nén** $0.05$ m (tức $x = -0.05$). Lực bằng bao nhiêu, hướng nào?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp luật Hooke $F = -kx$ với đúng dấu của $x$ (nén → $x < 0$); dấu của kết quả cho biết hướng lực.
 > $F = -80 \\times (-0.05) = +4.0$ N. Dấu dương → lực đẩy về phía $x$ dương, tức **đẩy lò xo dãn trở lại vị trí nghỉ**. Đúng: nén thì lò xo đẩy ra.
 > </details>
 
@@ -183,6 +185,8 @@ $$f = \\dfrac{1}{T} = \\dfrac{\\omega}{2\\pi} \\quad (\\text{Hz})$$
 
 > 🔁 **Thực hành.** Lò xo $k = 90$ N/m, vật $m = 10$ kg. Tính $\\omega$ và $T$.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp $\\omega = \\sqrt{k/m}$ rồi $T = 2\\pi/\\omega$.
 > $\\omega = \\sqrt{90/10} = \\sqrt{9} = 3.0$ rad/s. $T = 2\\pi/3 \\approx 2.094$ s. Mỗi dao động mất ~2.1 giây.
 > </details>
 
@@ -286,6 +290,8 @@ cản $-60v$ lớn tới mức **kéo gia tốc thành dương** ngay từ bư�
 
 > 🔁 **Thực hành.** Lò xo $k = 64$ N/m, $m = 1$ kg. Hỏi $c$ bằng bao nhiêu để critically damped?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp $c_{\\text{crit}} = 2\\sqrt{km}$; so $c$ với ngưỡng đó: nhỏ hơn thì nảy, lớn hơn thì ì.
 > $c_{\\text{crit}} = 2\\sqrt{k m} = 2\\sqrt{64 \\times 1} = 2 \\times 8 = 16$ N·s/m. Chọn $c = 16$ → về nhanh không nảy. $c < 16$ → nảy; $c > 16$ → ì.
 > </details>
 
@@ -384,6 +390,8 @@ func main() {
 
 > 🔁 **Thực hành.** Camera $k = 120$, $m = 1$. Muốn mượt không nảy thì đặt $c$ bao nhiêu?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Cùng công thức $c = 2\\sqrt{km}$ — critically damped là điểm đuổi mục tiêu nhanh nhất mà không vọt qua.
 > $c = 2\\sqrt{120 \\times 1} = 2 \\times 10.954 \\approx 21.9$. (Đúng giá trị dùng trong code §5.3.) Critically damped → đuổi nhanh nhất không vọt qua.
 > </details>
 
@@ -471,6 +479,8 @@ chu kỳ ($T = 2\\pi/\\sqrt{2000} \\approx 0.14$ s, mà $\\Delta t = 0.1$ s gầ
 
 > 🔁 **Thực hành.** Lò xo $k = 400$, $m = 1$. Ước lượng $\\Delta t$ tối đa để explicit Euler còn ổn định.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp ngưỡng ổn định explicit Euler $\\omega\\Delta t < 2$ → $\\Delta t < 2\\sqrt{m/k}$; đổi sang fps để biết khi nào nguy hiểm.
 > $\\Delta t < 2\\sqrt{m/k} = 2\\sqrt{1/400} = 2 \\times 0.05 = 0.1$ s. Tức ở 60 FPS ($\\Delta t \\approx 0.0167$) thì rất an toàn; nhưng nếu game tụt xuống 8 FPS ($\\Delta t = 0.125$) thì có thể nổ — lý do nên dùng fixed timestep + substep (L01/L03).
 > </details>
 

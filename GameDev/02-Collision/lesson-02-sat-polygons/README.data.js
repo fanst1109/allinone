@@ -89,6 +89,8 @@ Trục đó gọi là **trục tách**. Nói cách khác, dạng phủ định d
 > 🔁 **Thực hành**
 > Cho hai hình vuông cách xa nhau, một bên trái một bên phải. Trục nào dễ thấy là trục tách nhất?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chiếu hai hình lên trục nghi ngờ: hai khoảng chiếu rời nhau (max bên trái < min bên phải) → đó là trục tách, kết luận ngay không chạm.
 > Trục nằm ngang (hướng x). Chiếu cả hai lên trục x: hình trái cho khoảng $[xL_{min}, xL_{max}]$, hình phải cho $[xR_{min}, xR_{max}]$, và $xL_{max} < xR_{min}$ → có khe hở → trục x là trục tách → khẳng định không chạm. Chỉ một trục là đủ.
 > </details>
 
@@ -187,6 +189,8 @@ Bốn ví dụ số:
 > 🔁 **Thực hành**
 > A = [2, 9], B = [10, 12]. Có chồng không? Nếu rời, gap bằng bao nhiêu?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Hai khoảng chồng khi $\\max A \\ge \\min B$ và $\\max B \\ge \\min A$; nếu rời, gap $= \\min B - \\max A$.
 > $maxA = 9$, $minB = 10$. $9 \\ge 10$? Không → **rời nhau**. Gap = $minB - maxA = 10 - 9 = 1$. Trục này là một trục tách → kết luận không chạm.
 > </details>
 
@@ -292,6 +296,8 @@ Giờ kiểm lại từng trục (đầy đủ, vì lần này không tìm thấ
 > 🔁 **Thực hành**
 > Ở case "không chạm", vì sao ta dừng ngay sau trục a2 mà không cần kiểm tra 3 trục còn lại?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Nhớ dạng định lý SAT "nếu-và-chỉ-nếu": tìm được MỘT trục tách là đủ khẳng định không giao — các trục còn lại không đổi được kết luận.
 > Vì SAT là định lý "nếu-và-chỉ-nếu". Chỉ cần **một** trục tách (một khe hở) là đủ để **khẳng định chắc chắn** hai hình không giao. Ba trục còn lại có chồng hay không cũng không đổi kết luận. Đây là tối ưu **dừng sớm (early exit)** quan trọng.
 > </details>
 
@@ -342,6 +348,8 @@ MTV = (1, 0) × 0.61 = (0.61, 0)
 > 🔁 **Thực hành**
 > Nếu overlap các trục là \`{(0,1): 3.0, (1,0): 0.5, (0.6,0.8): 1.2}\`, MTV là vector nào?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: MTV = trục có overlap NHỎ NHẤT nhân với chính lượng overlap đó.
 > Nhỏ nhất = 0.5 trên trục $(1, 0)$. MTV = $(1,0) \\times 0.5 = (0.5, 0)$ (giả sử hướng đã đúng). Đẩy theo trục x, quãng 0.5.
 > </details>
 

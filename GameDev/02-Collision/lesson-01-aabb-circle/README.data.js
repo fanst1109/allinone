@@ -61,6 +61,8 @@ Một lần test AABB là **4 phép so sánh** (sẽ thấy ở §2). So với 2
 
 > 🔁 **Thực hành.** Vì sao test hình bao nhanh hơn test pixel hàng chục nghìn lần?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đếm số phép so sánh mỗi test: hình bao chỉ vài phép so số O(1); test pixel tỉ lệ diện tích hai sprite.
 > Vì test hình bao chỉ so vài con số (toạ độ biên, bán kính), chi phí O(1) không phụ thuộc kích thước sprite. Test pixel là O(số pixel của hai vật) — tăng theo bình phương kích thước.
 > </details>
 
@@ -172,6 +174,8 @@ Cạnh phải của A trùng cạnh trái của B tại \`x = 4\`. Vì dùng \`�
 
 > 🔁 **Thực hành.** Cho \`A = [10, 10, 20, 20]\` và \`B = [15, 25, 25, 35]\`. Chạm không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Test chồng TỪNG trục: $A_{\\min} \\le B_{\\max}$ VÀ $A_{\\max} \\ge B_{\\min}$; chỉ cần một trục rời là kết luận không chạm.
 > Trục x: $10 \\le 25$ ✓ và $20 \\ge 15$ ✓ → chồng x. Trục y: $10 \\le 35$ ✓ nhưng $20 \\ge 25$ ✗ → rời y. Có một vế sai → <strong>KHÔNG CHẠM</strong> (B nằm dưới A một khe từ y=20 tới y=25).
 > </details>
 
@@ -236,6 +240,8 @@ func circleOverlap(a, b Circle) bool {
 
 > 🔁 **Thực hành.** A \`(2,2) r=1\`, B \`(2,6) r=2\`. Chạm không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: So distSq với rSum² để né sqrt: tính $dx, dy$, bình phương rồi so với bình phương tổng bán kính.
 > \`dx=0, dy=4\` → \`distSq\` $= 0+16 = 16$. \`rSum\` $= 3$ → \`rSum²\` $= 9$. $16 < 9$? Sai → <strong>KHÔNG CHẠM</strong> (cách nhau theo trục y, khoảng cách $4 > 3$ = tổng bán kính).
 > </details>
 
@@ -309,6 +315,8 @@ Dùng hộp \`B = [0, 0, 10, 6]\` (minX=0, minY=0, maxX=10, maxY=6) cho mọi v�
 
 > 🔁 **Thực hành.** Hộp \`[0,0,4,4]\`, tròn tâm \`(6, 6) r=2\`. Chạm không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tìm điểm gần nhất trên hộp bằng cách clamp tâm tròn vào hộp, rồi so distSq từ tâm tới điểm đó với $r^2$.
 > Điểm gần nhất = góc \`(4,4)\`. \`dx=2, dy=2\` → \`distSq\` $= 8$. \`r²\` $= 4$. $8 < 4$? Sai → <strong>KHÔNG CHẠM</strong> (góc tròn còn cách góc hộp một chút; cần $r \\ge \\sqrt{8} \\approx 2.83$ mới chạm).
 > </details>
 

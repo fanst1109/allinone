@@ -161,6 +161,9 @@ $$\\textbf{v}_{\\text{desired}} = \\widehat{(\\textbf{target} - \\textbf{pos})} 
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp $\\text{steering} = v_{\\text{desired}} - v$; câu 2 so hành vi tại đích: Seek giữ nguyên maxSpeed (vọt qua), Arrive hãm dần về 0 trong bán kính giảm tốc.
+
+
 1. $steering = (4,0) - (4,0) = (0,0)$. Không cần bẻ lái — boid đã đi đúng hướng & đúng tốc, cứ bay thẳng.
 2. Seek luôn chạy \`maxSpeed\` tới đích → khi tới nơi vận tốc vẫn lớn → vọt qua, dao động. Arrive dùng \`slowing radius\` để giảm tốc về 0 đúng tại đích → dừng êm, không vọt.
 </details>
@@ -282,6 +285,9 @@ Mục §4 sẽ trộn 3 lực này theo trọng số. (Viz module C vẽ đúng 
 2. Các boid gần nhau nhưng bay loạn xạ mỗi con một hướng — yếu luật nào?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Chẩn theo vai trò từng luật: Separation đẩy ra (chống tụ điểm), Alignment đồng bộ hướng, Cohesion kéo vào tâm — triệu chứng nào thì thiếu/yếu luật nấy.
+
 
 1. Thiếu (hoặc quá yếu) **Separation**. Cohesion kéo vào tâm mà không có gì đẩy ra → tụ một điểm.
 2. Yếu **Alignment** — không có lực đồng bộ hướng bay.

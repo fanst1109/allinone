@@ -87,6 +87,9 @@ Hai cách cho cùng $y = [1,3,5,3]$ → đúng.
 🔁 **Thực hành.** Tính $y[2]$ cho $x = [2, 0, 1]$, $h = [1, 1]$.
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp $y[n] = \sum_k x[k]\,h[n-k]$: liệt kê các cặp chỉ số $(k, n-k)$ hợp lệ cho $n = 2$ rồi nhân-cộng.
+
+
 $y[2] = x[1]h[1] + x[2]h[0] = 0\cdot1 + 1\cdot1 = 1$. (Toàn bộ: $y = [2, 2, 1, 1]$.)
 </details>
 
@@ -151,6 +154,9 @@ $$\text{corr}: \;\sum_k x[k]\,h[n+k] \quad (\text{KHÔNG lật}) \qquad\text{vs}
 
 🔁 **Thực hành.** Tích chập $x = [1, 2]$ với $h = [3, 4]$ cho ra gì?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Độ dài kết quả $= N_x + N_h - 1$; tính từng $y[n]$ bằng tổng các tích khi trượt $h$ qua $x$.
+
 
 $y[0] = 1\cdot3 = 3$; $y[1] = 1\cdot4 + 2\cdot3 = 4 + 6 = 10$; $y[2] = 2\cdot4 = 8$. → $y = [3, 10, 8]$.
 </details>
@@ -247,6 +253,9 @@ $$y[n] = T\{x\}[n] = (x * h)[n] = \sum_k x[k]\,h[n-k]$$
 
 🔁 **Thực hành.** Hệ "khuếch đại gấp 3 rồi trễ 1 ô": $y[n] = 3x[n-1]$. Đáp ứng xung $h$ là gì?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Đáp ứng xung = output khi input là $\delta = [1]$; thay vào công thức hệ rồi đọc vị trí và hệ số khác 0.
+
 
 Cho $x = \delta = [1]$: $y[n] = 3\delta[n-1]$ → $h = [0, 3]$ (giá trị 3 tại $n=1$). Kiểm tra: $x*[0,3]$ = nhân 3 và trễ 1 ô ✓.
 </details>

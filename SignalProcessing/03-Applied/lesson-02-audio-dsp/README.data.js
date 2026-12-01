@@ -113,6 +113,8 @@ Cho ba thành phần đầu vào (biên độ): 100 Hz = 1.0, 1 kHz = 1.0, 10 kH
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Hệ số tuyến tính $= 10^{\\text{dB}/20}$; câu 2 kiểm EQ chỉ gồm phép tuyến tính (chập, cộng, nhân hằng) → cả dàn gộp được thành một $H(f)$.
+>
 > 1. $10^{3/20}=1.413$ — tăng ~41% biên độ (≈ gấp đôi *công suất*, vì công suất ∝ biên độ²).
 > 2. Tuyến tính (chỉ gồm tích chập + cộng + nhân hằng). Hệ quả: cả EQ thu gọn thành **một** đáp ứng tần số $H(f)$, và thứ tự các băng không ảnh hưởng kết quả.
 > </details>
@@ -202,6 +204,8 @@ So với reverb IIR (§3.2): IIR là **mô hình** xấp xỉ (rẻ, realtime); 
 > 2. Vì sao reverb dùng IIR còn echo "slapback" một lần dùng FIR?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Thay $n = 3$ vào $y[n] = x[n] + \\alpha\\,x[n-D]$; câu 2 phân biệt MỘT bản dội (FIR đủ) với CHUỖI vọng tắt dần (cần hồi tiếp — IIR).
 >
 > 1. $y[3]=x[3]+0.4\\,x[0]=0+0.4(1)=0.4$. (Chỉ một vọng tại $n=D=3$.)
 > 2. Reverb cần **chuỗi** vọng tắt dần → cần hồi tiếp (IIR). Slapback chỉ cần **một** bản dội → FIR đủ và luôn ổn định.

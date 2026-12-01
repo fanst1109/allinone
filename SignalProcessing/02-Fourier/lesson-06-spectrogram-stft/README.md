@@ -47,6 +47,9 @@ Chạy FFT lên cả 1 giây của A và của B, bạn nhận được phổ **
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Nhớ FFT cộng dồn trên TOÀN khoảng thời gian — thông tin "khi nào" bị tổng xóa mất; muốn giữ nó phải xử lý tín hiệu theo từng đoạn.
+
+
 1. Vì FFT cộng dồn trên toàn khoảng — cả hai tín hiệu đều "chứa" năng lượng ở 440 và 880 Hz trên toàn khoảng 1 giây, nên tổng (biên độ) ra hai đỉnh giống nhau. Sự khác biệt nằm ở *thời điểm*, mà phép tổng toàn cục đã xóa.
 2. Cắt tín hiệu thành các khung ngắn rồi FFT từng khung, sau đó xếp kết quả theo thời gian.
 </details>
@@ -112,6 +115,9 @@ Kết quả: **các khung 0–15** (≈ 0–0.5 s) có đỉnh năng lượng �
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp độ dài khung $= N/f_s$ và $\Delta f = f_s/N$.
+
+
 - Độ dài khung $= 512/16000 = 0.032$ s $= 32$ ms.
 - $\Delta f = 16000/512 = 31.25$ Hz.
 </details>
@@ -174,6 +180,9 @@ Hai biên = 1 → bước nhảy lớn nhất khi "dán" → rò rỉ nhiều nh
 🔁 **Thực hành.** Vì sao Hann có $w[0] = w[N-1] = 0$ còn rectangular thì không? Điều đó ảnh hưởng gì?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Soi giá trị cửa sổ tại hai BIÊN khung: DFT coi khung như tuần hoàn (dán biên phải vào biên trái) — hai biên lệch nhau tạo bước nhảy giả sinh rò rỉ.
+
 
 Hann kéo hai biên về 0 nên khi DFT "dán" biên phải vào biên trái, không có bước nhảy → ít nội dung tần số cao giả → rò rỉ ít. Rectangular giữ biên = 1, bước nhảy lớn → rò rỉ nhiều.
 </details>
@@ -250,6 +259,9 @@ Chú ý: $\Delta t \cdot \Delta f = 1$ ở cả ba hàng ($5.8\text{ms}\times172
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Từ yêu cầu $\Delta f = f_s/N \le 5$ Hz giải ra $N$; rồi đổi $N$ mẫu sang giây để thấy cái giá về độ phân giải thời gian.
+
+
 Cần $\Delta f \le 5 \Rightarrow N \ge f_s/5 = 8000/5 = 1600$ mẫu. Độ dài $= 1600/8000 = 0.2$ s $= 200$ ms — khá dài, nên định vị thời gian sẽ rất thô (đúng với trade-off).
 </details>
 
@@ -288,6 +300,9 @@ $L = 44100$ (1 giây @ 44.1k), $N = 1024$:
 🔁 **Thực hành.** $N = 2048, H = 512$: overlap bao nhiêu %?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp overlap $= 1 - H/N$.
+
 
 Overlap $= 1 - 512/2048 = 1 - 0.25 = 75\%$.
 </details>

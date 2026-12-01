@@ -155,6 +155,9 @@ $$x[1] = \\tfrac14\\big(0\\cdot1 + 2\\cdot i + 0\\cdot(-1) + 2\\cdot(-i)\\big) =
 🔁 **Thực hành.** Tính $X[1]$ cho dãy $x=[1,1,1,1]$.
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp $X[k] = \\sum_n x[n] W_4^{kn}$ với $W_4 = e^{-i2\\pi/4} = -i$; liệt kê 4 số hạng của $k = 1$ rồi cộng.
+
+
 $X[1] = 1\\cdot1 + 1\\cdot(-i) + 1\\cdot(-1) + 1\\cdot i = (1-1) + (-i+i) = 0$. Tín hiệu hằng chỉ có thành phần DC; mọi bin $k\\neq 0$ đều bằng 0. (Và $X[0] = 4$.)
 </details>
 
@@ -195,6 +198,9 @@ $$\\boxed{\\,f_k = k \\cdot \\frac{f_s}{N}\\,} \\quad\\text{(Hz)}, \\qquad \\tex
 
 🔁 **Thực hành.** $f_s = 16000$ Hz, $N = 32$. (a) $\\Delta f$? (b) Bin của 2000 Hz?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp $\\Delta f = f_s/N$; bin $k = f/\\Delta f$.
+
 
 (a) $\\Delta f = 16000/32 = 500$ Hz. (b) $k = f/\\Delta f = 2000/500 = 4$ $\\to$ bin 4.
 </details>

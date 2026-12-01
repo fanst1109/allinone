@@ -43,6 +43,8 @@ Sóng vuông thoả điều kiện Dirichlet (chỉ có 2 điểm nhảy mỗi c
 > 🔁 **Thực hành.** Một tín hiệu có chu kỳ $T = 0.5$ s. Tần số gốc $\omega_0$ và harmonic thứ 3 có tần số bao nhiêu (rad/s)?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp $\omega_0 = 2\pi/T$; harmonic thứ $n$ có tần số $n\omega_0$.
+>
 > $\omega_0 = \dfrac{2\pi}{T} = \dfrac{2\pi}{0.5} = 4\pi \approx 12.57$ rad/s. Harmonic thứ 3: $3\omega_0 = 12\pi \approx 37.70$ rad/s.
 > </details>
 
@@ -100,6 +102,8 @@ Lấy $T = 2\pi$ nên $\omega_0 = 1$.
 
 > 🔁 **Thực hành.** Tín hiệu $f(t) = 4$ trên chu kỳ $T = 1$. Hệ số $b_3$ bằng bao nhiêu?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Viết tích phân $b_3 = \frac{2}{T}\int_0^T f(t)\sin(3\omega_0 t)\,dt$ rồi dùng tính chất: tích phân của sin trên trọn số nguyên chu kỳ bằng 0.
 >
 > $b_3 = \frac{2}{1}\int_0^1 4\sin(3\cdot 2\pi t)\,dt = 8\int_0^1\sin(6\pi t)\,dt = 0$ vì tích phân của sin trên trọn số nguyên chu kỳ luôn bằng 0. Thực ra **mọi** $a_n, b_n$ ($n\ge1$) đều bằng 0 cho hằng số — chỉ còn DC $= 4$.
 > </details>
@@ -164,6 +168,8 @@ $$\frac{4}{\pi}\left(1 - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \cdots\right)
 > 🔁 **Thực hành.** Biên độ harmonic thứ 5 ($b_5$) lớn hơn hay nhỏ hơn harmonic thứ 3, và tỉ lệ bao nhiêu?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Với sóng vuông $b_n = \frac{4}{n\pi}$ ($n$ lẻ); lập tỉ số $b_5/b_3$ — các hằng số $4/\pi$ triệt tiêu.
+>
 > $b_3 = \frac{4}{3\pi} \approx 0.4244$, $b_5 = \frac{4}{5\pi}\approx 0.2546$. $b_5$ nhỏ hơn; tỉ lệ $b_5/b_3 = 3/5 = 0.6$. Biên độ giảm như $1/n$ — harmonic càng cao đóng góp càng ít.
 > </details>
 
@@ -202,6 +208,8 @@ Khi $N$ tăng, $S_N$ tiến càng gần sóng vuông ở vùng phẳng. Nhưng *
 
 > 🔁 **Thực hành.** Với $N \to \infty$, đỉnh Gibbs của một sóng vuông nhảy từ $0$ lên $10$ (biên độ bước nhảy = 10) sẽ chạm tới giá trị bao nhiêu?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Overshoot Gibbs $\approx 8{,}95\%$ của BIÊN ĐỘ BƯỚC NHẢY; nhân ra rồi cộng vào mức trên của bước nhảy.
 >
 > Overshoot $\approx 8.95\%$ của biên độ bước nhảy $= 0.0895 \times 10 \approx 0.895$. Đỉnh chạm $\approx 10.895$.
 > </details>

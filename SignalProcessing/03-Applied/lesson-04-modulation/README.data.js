@@ -179,6 +179,9 @@ Chỉ số $m$ (còn ký hiệu $\\mu$) định nghĩa qua biên độ: $m = \\d
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Phổ AM một tông: ba vạch tại $f_c$ và $f_c \\pm f_m$; băng thông $= 2f_m$; biên độ mỗi dải biên $= m/2$.
+
+
 1. Vạch tại $200$ kHz (carrier), $192$ kHz (LSB), $208$ kHz (USB). Băng thông $= 2\\times 8 = 16$ kHz.
 2. $m/2 = 0{,}5$.
 </details>
@@ -234,6 +237,9 @@ $$\\boxed{\\,B_{FM} \\approx 2(\\Delta f + f_{max})\\,} = 2 f_{max}(\\beta + 1)$
 🔁 **Thực hành.** Một đài FM có $\\Delta f = 50$ kHz, $f_{max} = 12$ kHz. Băng thông Carson? Chỉ số $\\beta$ ứng với tông $f_m = 12$ kHz?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp Carson $B = 2(\\Delta f + f_{\\max})$; chỉ số điều chế $\\beta = \\Delta f / f_m$.
+
 
 $B = 2(50 + 12) = 124$ kHz. $\\beta = \\Delta f / f_m = 50/12 \\approx 4{,}17$.
 </details>
@@ -305,6 +311,9 @@ Số bit mỗi symbol $= \\log_2(\\text{số điểm})$. **Ví dụ:** 16-QAM �
 🔁 **Thực hành.** 64-QAM cõng bao nhiêu bit/symbol? Nếu tốc độ symbol là 1 triệu symbol/giây thì bit rate?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Bit/symbol $= \\log_2 M$; bit rate = bit/symbol × tốc độ symbol.
+
 
 $\\log_2 64 = 6$ bit/symbol → $6\\times10^6 = 6$ Mbit/s.
 </details>

@@ -150,6 +150,8 @@ Cùng tuân nguyên lý bất định (diện tích mỗi ô vẫn $\ge \frac{1}
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp nguyên lý bất định cho MỘT kích thước khung cố định: rộng thì tần số sắc/thời gian mờ, hẹp thì ngược lại; wavelet thoát bằng cách đổi kích thước theo tần số.
+>
 > 1. Vì nguyên lý bất định: khung rộng ⇒ tần số sắc nhưng thời gian mờ (bôi tiếng gõ); khung hẹp ⇒ thời gian sắc nhưng tần số mờ (nhòe nốt trầm). Một khung không thể tốt cả hai.
 > 2. **Hẹp** — để định vị thời gian sắc, bắt đúng thời điểm sự kiện ngắn.
 > </details>
@@ -308,6 +310,8 @@ $$[4,6,10,12] \;\xrightarrow{\text{Haar DWT}}\; \underbrace{[\,8\,]}_{\text{avg}
 
 > 🔁 **Thực hành.** Tính Haar DWT mức 1 cho $[8, 8, 0, 4]$.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chia dãy thành cặp liên tiếp: average $s = (a+b)/2$, detail $d = (a-b)/2$; detail khác 0 đánh dấu đúng chỗ tín hiệu thay đổi.
 >
 > Cặp $(8,8)$: $s_0=8$, $d_0=0$. Cặp $(0,4)$: $s_1=2$, $d_1=-2$. → averages $[8,2]$, details $[0,-2]$. Detail $d_0=0$ vì cặp đầu **không đổi**; $d_1=-2$ vì cặp sau có bước nhảy. Haar "bắt" đúng chỗ thay đổi.
 > </details>

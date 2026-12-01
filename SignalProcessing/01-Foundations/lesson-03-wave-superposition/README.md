@@ -78,6 +78,9 @@ Thêm 4 ví dụ với hai sóng cùng tần số, lệch pha — $y_1 = \sin t$
 
 🔁 **Thực hành.** Cho $y_1 = \sin t$, $y_2 = -\sin t$. Tổng tại $t = \pi/2$ bằng bao nhiêu?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Thay $t$ vào từng sóng rồi cộng; nhận xét $y_2 = -y_1$ tại mọi $t$ trước khi kết luận.
+
 $\sin(\pi/2) + (-\sin(\pi/2)) = 1 + (-1) = 0$. Thực ra tổng bằng $0$ ở **mọi** $t$ — hai sóng ngược pha triệt tiêu nhau hoàn toàn (xem §3).
 </details>
 
@@ -147,6 +150,9 @@ Thêm ví dụ số:
 
 🔁 **Thực hành.** Đánh đồng thời hai âm $300$ Hz và $304$ Hz. Bạn nghe bao nhiêu "phách" mỗi giây, ở cao độ nào?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp $f_{\text{beat}} = |f_1 - f_2|$; cao độ nghe được là trung bình $(f_1+f_2)/2$.
+
 $f_\text{beat} = |300 - 304| = 4$ Hz → 4 phách/giây. Cao độ nghe: $\frac{300+304}{2} = 302$ Hz.
 </details>
 
@@ -236,6 +242,9 @@ Khác sóng vuông ở chỗ: dùng **cả harmonic chẵn**, nên dốc một b
 
 🔁 **Thực hành.** Sóng vuông $f_0 = 100$ Hz. Ba tần số đầu tiên xuất hiện trong nó là gì?
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Nhớ phổ sóng vuông chỉ chứa harmonic LẺ $n f_0$ với $n = 1, 3, 5, \dots$
+
 Chỉ harmonic lẻ: $100$ Hz ($n=1$), $300$ Hz ($n=3$), $500$ Hz ($n=5$). Không có $200$ Hz.
 </details>
 

@@ -98,6 +98,9 @@ Cho sóng $x(t) = \\sin(2\\pi \\cdot 50 \\cdot t)$ (tần số $50$ Hz), lấy m
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp $T_s = 1/f_s$; số mẫu = $f_s \\times$ thời lượng.
+
+
 1. $T_s = 1/16\\,000 = 62.5\\ \\mu s$.
 2. $44\\,100 \\times 10 = 441\\,000$ mẫu.
 </details>
@@ -151,6 +154,9 @@ $$f_{\\text{Nyq}} = \\frac{f_s}{2}$$
 2. $f_s = 48$ kHz thì tần số Nyquist là bao nhiêu? Tín hiệu $25$ kHz có an toàn không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp điều kiện lấy mẫu $f_s > 2f_{\\max}$; tần số Nyquist $= f_s/2$ — so tần số tín hiệu với ngưỡng đó.
+
 
 1. $f_s > 6\\,800$ Hz (lý thuyết); thực tế chọn 8 kHz cho an toàn.
 2. $f_{\\text{Nyq}} = 24$ kHz. Tín hiệu $25 > 24$ kHz → **không an toàn**, sẽ alias.
@@ -222,6 +228,9 @@ Phim quay $f_s = 24$ khung/giây. Một bánh xe có nan, quay sao cho mỗi khu
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: So $f$ với $f_s/2$ để biết có alias; nếu có, áp $f_{\\text{alias}} = |f - k f_s|$ với $k = \\text{round}(f/f_s)$.
+
+
 1. $\\text{round}(1200/1000) = 1$ → $f_{\\text{alias}} = |1200 - 1000| = 200$ Hz.
 2. Nyquist $= 500$ Hz, $700 > 500$ → alias. $\\text{round}(0.7)=1$ → $|700-1000| = 300$ Hz. Không an toàn.
 </details>
@@ -284,6 +293,9 @@ Quy tắc nhớ nhanh: **mỗi bit thêm vào ≈ +6 dB SNR** (vì thêm 1 bit g
 2. Tăng từ 12-bit lên 16-bit thì SNR tăng thêm khoảng bao nhiêu dB?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Số mức $L = 2^B$; SNR $\\approx 6{,}02B + 1{,}76$ dB — mỗi bit thêm xấp xỉ 6 dB.
+
 
 1. $L = 2^{10} = 1024$ mức; SNR $\\approx 6.02 \\times 10 + 1.76 = 61.96$ dB.
 2. Thêm 4 bit → $4 \\times 6.02 \\approx 24$ dB.

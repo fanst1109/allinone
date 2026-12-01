@@ -109,6 +109,9 @@ Vậy hàm tương quan (sắp theo $m$): $\ldots,\ 3\ (m{=}{-}1),\ 8\ (m{=}0),\
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp $(x \star y)[m] = \sum_n x[n]\,y[n+m]$ với $m = 3$; chỉ số vượt phạm vi cho giá trị 0.
+
+
 $m=3$: $y[n+3]$ chỉ còn $x[0]y[3]$, mà $y[3]=0$ (ngoài phạm vi). Vậy $(x\star y)[3]=0$.
 </details>
 
@@ -174,6 +177,9 @@ Nhiễu không lặp nên không sinh đỉnh phụ; chỉ thành phần tuần 
 🔁 **Thực hành.** Cho `x = [3, 0, 3, 0, 3, 0]`. Chu kỳ là bao nhiêu? Tính $R_x[2]$ để xác nhận.
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Đọc chu kỳ $P$ từ pattern lặp; tính $R_x[2] = \sum_n x[n]x[n+2]$ — đỉnh phụ tại $m = P$ xác nhận chu kỳ.
+
 
 Chu kỳ $P=2$. $R_x[2] = x[0]x[2]+x[1]x[3]+x[2]x[4]+x[3]x[5] = (3)(3)+(0)(0)+(3)(3)+(0)(0)=18$ — đỉnh phụ tại $m=2$ xác nhận chu kỳ 2. ($R_x[0]=3^2\cdot3=27$, $R_x[1]=0$.)
 </details>
@@ -263,6 +269,9 @@ Nhận xét: ví dụ 1 và 4 cùng $E=25$ nhưng **công suất khác nhau** (1
 🔁 **Thực hành.** Tính $E$ và $P$ của `x = [0, 6, -8, 0]`.
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp $E = \sum x[n]^2$ rồi $P = E/N$.
+
 
 $E = 0^2 + 6^2 + (-8)^2 + 0^2 = 0+36+64+0 = 100$. $N=4$ ⟹ $P = 100/4 = 25$.
 </details>

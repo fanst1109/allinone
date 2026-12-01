@@ -100,6 +100,9 @@ Ba thuật ngữ chốt:
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Roll-off $= -6N$ dB/octave theo bậc $N$; câu sau giải bất đẳng thức $6N \ge 20$ rồi làm tròn lên.
+
+
 Bậc 3 → $-6 \times 3 = -18$ dB/octave. Muốn $\geq 20$ dB tại 1 octave: cần $6N \geq 20 \Rightarrow N \geq 3.33 \Rightarrow N = 4$ (bậc 4, $-24$ dB/octave). Bậc 3 chỉ cho 18 dB, chưa đủ.
 </details>
 
@@ -269,6 +272,9 @@ $|H|$ đi từ 1 (DC) xuống 0 → đúng là **low-pass**. (Điểm 0 tại $f
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Công suất tỉ lệ BÌNH PHƯƠNG biên độ: tính $0{,}707^2$; đổi sang dB bằng $20\log_{10}$ để khớp con số $-3$ dB.
+
+
 Công suất tỉ lệ **bình phương biên độ**: $|H|^2 = 0.707^2 = 0.5$. Biên độ còn $70.7\%$ nhưng công suất còn đúng **một nửa**. Theo dB: $20\log_{10}(0.707) = -3.01$ dB. Đó là vì sao điểm $-3$ dB = điểm nửa công suất = định nghĩa chuẩn của cutoff.
 </details>
 
@@ -315,6 +321,9 @@ Số tap quyết định độ dốc transition. **4 ví dụ** (low-pass $f_c' 
 🔁 **Thực hành.** Bạn cần FIR low-pass vùng chuyển hẹp $\Delta f' \approx 0.02$. Ước lượng số tap?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp ước lượng $\Delta f' \approx 4/(M+1)$ giải ra số tap; trễ $\approx (M+1)/2$ mẫu — cân nhắc với yêu cầu real-time.
+
 
 $\Delta f' \approx 4/(M{+}1) \Rightarrow M{+}1 \approx 4/0.02 = 200$ tap. Trễ $\approx 100$ mẫu. Hẹp gấp đôi → tap gấp đôi → trễ gấp đôi. Nếu trễ 100 mẫu là quá lớn cho ứng dụng real-time, cân nhắc IIR (ít hệ số) và chấp nhận méo pha.
 </details>

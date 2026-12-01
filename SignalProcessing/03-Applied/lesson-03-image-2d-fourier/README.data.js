@@ -66,6 +66,9 @@ $$
 🔁 **Thực hành**
 <details><summary>Patch nào "tần số cao hơn": <code>[[100,100],[100,100]]</code> hay <code>[[0,255],[255,0]]</code>?</summary>
 
+**Hướng dẫn**: Tần số trong ảnh = tốc độ BIẾN THIÊN độ sáng giữa pixel kề nhau: vùng phẳng = DC, đảo trắng-đen liên tục = tần số cao nhất.
+
+
 Patch thứ hai. Patch đầu hoàn toàn phẳng (mọi pixel bằng nhau) → tần số = 0 (chỉ có thành phần DC). Patch thứ hai đảo trắng-đen theo cả hai chiều như bàn cờ → biến thiên cực nhanh → tần số cao nhất.
 </details>
 
@@ -99,6 +102,9 @@ Patch thứ hai. Patch đầu hoàn toàn phẳng (mọi pixel bằng nhau) → 
 
 🔁 **Thực hành**
 <details><summary>Làm mờ một bức ảnh tương đương với việc làm gì trong miền tần số?</summary>
+
+**Hướng dẫn**: Dịch "mờ" sang ngôn ngữ tần số: chi tiết nhỏ và cạnh là tần số cao — làm mờ là giữ hay bỏ thành phần đó?
+
 
 Loại bỏ (hoặc giảm) các thành phần tần số cao — tức là một bộ lọc **low-pass**. Cạnh và chi tiết nhỏ (tần số cao) bị suy giảm → ảnh trông nhòe.
 </details>
@@ -155,6 +161,9 @@ Nghĩa là: **(1)** làm DFT 1D cho từng **hàng** → ma trận trung gian; *
 🔁 **Thực hành**
 <details><summary>Ảnh chỉ gồm các vạch dọc đều nhau (sọc) sẽ cho phổ trông thế nào?</summary>
 
+**Hướng dẫn**: Sọc dọc = dao động thuần theo chiều NGANG: phổ chỉ sáng dọc một trục; khoảng cách sọc quyết định điểm sáng nằm gần hay xa tâm.
+
+
 Phổ tập trung thành vài điểm sáng nằm trên trục ngang (tần số $v$ ≠ 0, $u$ = 0) — vì sọc dọc là dao động thuần theo chiều ngang. Tần số càng dày (sọc càng sít) thì điểm sáng càng xa tâm.
 </details>
 
@@ -184,6 +193,9 @@ $$G[u,v] = H[u,v] \\cdot F[u,v] \\quad \\xrightarrow{\\text{IDFT}} \\quad g[x,y]
 
 🔁 **Thực hành**
 <details><summary>Muốn phát hiện cạnh trong ảnh, dùng low-pass hay high-pass?</summary>
+
+**Hướng dẫn**: Cạnh = thay đổi độ sáng đột ngột = tần số cao → chọn bộ lọc giữ cao, bỏ thấp.
+
 
 High-pass. Cạnh là tần số cao; bỏ tần số thấp (vùng phẳng) đi thì chỉ còn lại đường viền nổi bật.
 </details>
@@ -247,6 +259,9 @@ Pixel tâm từ $100 \\to 180$. Tổng trọng số kernel $= 0-1+0-1+5-1+0-1+0 
 🔁 **Thực hành**
 <details><summary>Tổng các phần tử của kernel Sobel-x bằng bao nhiêu, và điều đó nói gì?</summary>
 
+**Hướng dẫn**: Cộng cả 9 phần tử kernel; tổng bằng 0 nghĩa là vùng phẳng (mọi pixel bằng nhau) cho output 0 — kernel chỉ phản ứng nơi có biến thiên.
+
+
 $-1+0+1-2+0+2-1+0+1 = 0$. Tổng = 0 nghĩa là áp lên **vùng phẳng** cho ra 0 (đen) — kernel chỉ phản ứng ở nơi có **thay đổi** độ sáng, đúng bản chất "bắt cạnh".
 </details>
 
@@ -300,6 +315,9 @@ Từ 16 số → còn **3 số khác 0**. Quét zig-zag cho chuỗi \`15, 1, 1, 
 
 🔁 **Thực hành**
 <details><summary>Bước nào của JPEG là lossy (mất thông tin không hoàn lại), bước nào lossless?</summary>
+
+**Hướng dẫn**: Soi từng bước JPEG: bước nào LÀM TRÒN/vứt bỏ dữ liệu (không khôi phục được) vs bước khả nghịch về lý thuyết (DCT, mã hóa entropy).
+
 
 **Lossy**: chroma subsampling và đặc biệt **lượng tử hóa** (làm tròn về số nguyên, nhiều hệ số thành 0 — không khôi phục được). **Lossless**: DCT (về lý thuyết khả nghịch), quét zig-zag, run-length + Huffman. Muốn JPEG chất lượng cao hơn ⇒ dùng bảng lượng tử "nhẹ tay" hơn ở bước 4.
 </details>

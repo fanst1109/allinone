@@ -109,6 +109,8 @@ $$\\boxed{X[k] = E[k] + W_N^{k}\\, O[k]}, \\qquad \\boxed{X[k + N/2] = E[k] - W_
 
 > 🔁 **Thực hành.** Với $N = 8$, công thức cho $X[5]$ viết theo $E, O$ nào?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp công thức nửa sau $X[k + N/2] = E[k] - W_N^{k} O[k]$; tách $5 = 1 + N/2$, chỉ số của $E, O$ lấy theo mod $N/2$.
 > $5 = 1 + 8/2 = 1 + 4$, nên $X[5] = X[1+4] = E[1] - W_8^{1}\\,O[1]$. Lưu ý dùng $E[1], O[1]$ (chỉ số $\\bmod\\ N/2$), không phải $E[5]$.
 > </details>
 
@@ -175,6 +177,8 @@ Vậy $\\text{butterfly}(3, 1, -i) = (3 - i,\\; 3 + i)$. Chỉ **một** phép n
 
 > 🔁 **Thực hành.** Tính $\\text{butterfly}(2, 2, W_8^0)$ với $W_8^0 = 1$.
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Butterfly: output trên $= a + W b$, output dưới $= a - W b$; thay số vào.
 > $Wb = 1 \\cdot 2 = 2$. Output trên $= 2 + 2 = 4$. Output dưới $= 2 - 2 = 0$. Kết quả $(4, 0)$.
 > </details>
 
@@ -315,6 +319,8 @@ $$
 
 > 🔁 **Thực hành.** FFT $N=8$ có mấy tầng, mỗi tầng mấy butterfly, tổng cộng bao nhiêu butterfly?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Số tầng $= \\log_2 N$, mỗi tầng $N/2$ butterfly; nhân ra tổng rồi so với $N^2$ phép nhân của DFT trực tiếp.
 > $\\log_2 8 = 3$ tầng, mỗi tầng $N/2 = 4$ butterfly ⟹ $3 \\times 4 = 12$ butterfly. Mỗi butterfly 1 nhân phức ⟹ ~12 nhân phức, so với DFT trực tiếp $N^2 = 64$.
 > </details>
 

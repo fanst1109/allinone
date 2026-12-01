@@ -51,6 +51,8 @@ Tổng đếm vạch ($\sum_n$) đã biến thành **tích phân quét liên t�
 
 > 🔁 **Thực hành.** Vì sao tín hiệu **không tuần hoàn** lại cần phổ **liên tục**, còn tuần hoàn thì rời rạc?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Xuất phát từ răng lược phổ của tín hiệu tuần hoàn (vạch cách nhau $f_0 = 1/T$), rồi cho $T \to \infty$ xem khoảng cách vạch tiến về đâu.
 > Tuần hoàn chu kỳ $T$ ⇒ chỉ chứa các tần số là bội của $f_0 = 1/T$ (răng lược cách $f_0$). Không tuần hoàn = "chu kỳ vô hạn" ⇒ $f_0 = 1/T \to 0$ ⇒ răng lược sít lại thành liên tục. Một xung đơn chứa **mọi** tần số một chút, nên phổ là một hàm liên tục, không phải vài vạch.
 > </details>
 
@@ -166,6 +168,8 @@ Khác biệt cos vs sin nằm ở **pha**: cos cho hai delta cùng pha (thực),
 
 > 🔁 **Thực hành.** Xung vuông rộng $T = 0.5$ s. Zero đầu tiên của $|X(f)|$ ở tần số nào?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Zero đầu tiên của phổ xung vuông rộng $T$ nằm tại $f = 1/T$; đối chiếu nguyên lý bất định: hẹp thời gian ↔ rộng tần số.
 > Zero đầu tiên ở $f = 1/T = 1/0.5 = 2$ Hz. Xung hẹp hơn (T=0.5 < 1) ⇒ zero xa hơn ⇒ phổ rộng hơn. Đúng uncertainty.
 > </details>
 
@@ -245,6 +249,8 @@ Lọc thông thấp lý tưởng: $H(f) = 1$ với $|f| \le 10$ Hz, bằng $0$ n
 
 > 🔁 **Thực hành.** Nhân hai tín hiệu trong thời gian tương ứng phép gì trong tần số?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp tính đối ngẫu của định lý tích chập: chập thời gian ↔ nhân tần số, vậy nhân thời gian ↔ ? trong tần số.
 > Tích chập trong tần số: $x\cdot h \leftrightarrow X * H$ (đối ngẫu của định lý tích chập). Ví dụ: nhân tín hiệu với cửa sổ (windowing) ⇒ phổ bị "bôi nhòe" (convolve với phổ của cửa sổ) — gốc của hiện tượng spectral leakage.
 > </details>
 

@@ -96,6 +96,8 @@ Vì một kết quả nền tảng (sẽ học kỹ ở các bài Fourier sau): 
 
 > 🔁 **Thực hành.** Một micro thu giọng nói. Tín hiệu *trong không khí* là gì, tín hiệu *trong file* là gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Phân biệt theo biến thời gian: sóng áp suất có giá trị tại MỌI $t$ (liên tục) hay chỉ tại các mốc lấy mẫu $n$ (rời rạc); nhớ chuỗi micro → ADC gồm những bước nào.
 > Trong không khí: **liên tục** (áp suất $p(t)$, mọi $t$ có giá trị). Trong file: **rời rạc** (dãy $p[n]$ — micro + ADC đã lấy mẫu). Bước biến liên tục → rời rạc gọi là **analog-to-digital conversion (ADC)**, gồm lấy mẫu + lượng tử hóa.
 > </details>
 
@@ -163,6 +165,8 @@ Kiểm tra: $T = 1/f = 0{,}5$ s, nên $x(0) = x(0{,}5)$ ✓ (sóng lặp đúng 
 
 > 🔁 **Thực hành.** Sóng $x(t) = 10\sin(2\pi \cdot 100 t)$ có chu kỳ bao nhiêu? Tại $t = 0{,}0025$ s giá trị là?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Đọc $f$ từ dạng chuẩn $A\sin(2\pi f t)$ rồi áp $T = 1/f$; thay $t$ vào tính góc pha rồi lấy sin.
 > $T = 1/100 = 0{,}01$ s. Góc $= 2\pi \cdot 100 \cdot 0{,}0025 = 0{,}5\pi$, $\sin(0{,}5\pi) = 1 \Rightarrow x = 10$ (đúng đỉnh, vì $0{,}0025 = T/4$).
 > </details>
 
@@ -222,6 +226,8 @@ Số phức cố định $X = A e^{i\varphi}$ (không phụ thuộc $t$) gói g�
 
 > 🔁 **Thực hành.** Phasor của $5\cos(\omega t - \tfrac{\pi}{2})$ ở dạng $a + bi$ là gì? (Gợi ý: $-\pi/2$ là góc chỉ xuống dưới.)
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Viết $A\cos(\omega t + \varphi)$ thành phasor $Ae^{i\varphi}$ rồi khai triển Euler $A(\cos\varphi + i\sin\varphi)$.
 > $5 e^{-i\pi/2} = 5(\cos(-90°) + i\sin(-90°)) = 5(0 - i) = 0 - 5i$. Mà $\cos(\omega t - \tfrac{\pi}{2}) = \sin(\omega t)$, nên đây cũng là phasor của $5\sin(\omega t)$ — khớp với "sin = phần ảo".
 > </details>
 
@@ -263,6 +269,8 @@ Quy luật cộng: dB **cộng dồn** khi biên độ **nhân**. Gấp 4 lần 
 
 > 🔁 **Thực hành.** Tăng âm lượng từ biên độ 1 lên biên độ 8 là tăng bao nhiêu dB?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp $\Delta\text{dB} = 20\log_{10}(A_2/A_1)$; mẹo kiểm: mỗi lần gấp đôi biên độ là +6 dB.
 > $20\log_{10} 8 = 20\log_{10} 2^3 = 3 \cdot 20\log_{10} 2 \approx 3 \cdot 6{,}02 = +18{,}06$ dB. (Gấp đôi 3 lần = +6 dB × 3.)
 > </details>
 

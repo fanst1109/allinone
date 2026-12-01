@@ -62,7 +62,13 @@ $$C = 0{,}667 \times 100 - 60 = 66{,}7 - 60 = 6{,}67$$
 > - *"Một bước thì quá thô?"* — Đúng. Thực tế chia thành **nhiều bước nhỏ** (cây nhiều tầng); khi số bước → ∞, cây nhị phân **hội tụ về công thức Black–Scholes**.
 
 > 🔁 **Thực hành.** Cây 1 bước, $S=100$, lên 110 / xuống 95, $r=0$, call strike 100. Tính $C_u, C_d, \Delta$.
-> <details><summary>Đáp án</summary>$C_u=\max(110-100,0)=10$; $C_d=\max(95-100,0)=0$; $\Delta=(10-0)/(110-95)=10/15=0{,}667$.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tính payoff từng nhánh $C = \max(S - K, 0)$ rồi áp $\Delta = (C_u - C_d)/(S_u - S_d)$.
+>
+> $C_u=\max(110-100,0)=10$; $C_d=\max(95-100,0)=0$; $\Delta=(10-0)/(110-95)=10/15=0{,}667$.
+> </details>
 
 ---
 

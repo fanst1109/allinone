@@ -42,7 +42,13 @@ Sau bài này bạn sẽ:
 > - *"Có khi nào tiền tương lai đáng giá hơn không?"* — Trong môi trường **lãi suất âm** (hiếm, từng xảy ra ở châu Âu, Nhật), giữ tiền mặt bị "phạt". Nhưng đây là ngoại lệ; mặc định lãi suất dương.
 
 > 🔁 **Thực hành.** Lãi suất 10%/năm. Bạn chọn nhận 100 triệu bây giờ hay 105 triệu sau 1 năm?
-> <details><summary>Đáp án</summary>Nhận 100 triệu bây giờ. Vì 100tr đầu tư 10% → 110tr sau 1 năm > 105tr. "100tr bây giờ" giá trị hơn "105tr sau 1 năm".</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Quy cả hai lựa chọn về CÙNG thời điểm: đem 100 triệu đầu tư lãi 10% một năm rồi so với 105 triệu.
+>
+> Nhận 100 triệu bây giờ. Vì 100tr đầu tư 10% → 110tr sau 1 năm > 105tr. "100tr bây giờ" giá trị hơn "105tr sau 1 năm".
+> </details>
 
 ---
 
@@ -78,7 +84,13 @@ Kiểm chứng năm 2 lãi kép: $100 \times 1{,}1^2 = 100 \times 1{,}21 = 121$ 
 > ⚠ **Lỗi thường gặp.** Nghĩ "lãi 10%/năm trong 30 năm = 300% tổng cộng". Đó là **lãi đơn**. Với lãi kép, 10% trong 30 năm cho tổng tăng **1644%** ($1{,}1^{30} = 17{,}45$ lần). Đừng bao giờ nhân thẳng lãi suất với số năm khi có ghép lãi.
 
 > 🔁 **Thực hành.** $P = 50$ triệu, lãi kép $8\%$/năm, sau 2 năm còn bao nhiêu?
-> <details><summary>Đáp án</summary>$50 \times 1{,}08^2 = 50 \times 1{,}1664 = 58{,}32$ triệu.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp lãi kép $FV = P(1+r)^n$.
+>
+> $50 \times 1{,}08^2 = 50 \times 1{,}1664 = 58{,}32$ triệu.
+> </details>
 
 ---
 
@@ -132,7 +144,13 @@ $$FV = PV \cdot e^{r t}$$
 > ⚠ **Lỗi thường gặp.** Lẫn lộn "lãi suất mỗi kỳ" với "lãi suất năm". Nếu ghép tháng, lãi mỗi kỳ là $r/12$ **không phải** $r$. Mũ cũng phải là số kỳ ($m \cdot t$), không phải số năm.
 
 > 🔁 **Thực hành.** $100$ triệu, $6\%$/năm ghép **tháng**, sau 2 năm?
-> <details><summary>Đáp án</summary>$100 \times (1 + 0{,}06/12)^{12 \times 2} = 100 \times 1{,}005^{24} = 100 \times 1{,}1272 = 112{,}72$ triệu.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp ghép nhiều kỳ $FV = P(1 + r/m)^{mn}$ với $m = 12$ kỳ/năm.
+>
+> $100 \times (1 + 0{,}06/12)^{12 \times 2} = 100 \times 1{,}005^{24} = 100 \times 1{,}1272 = 112{,}72$ triệu.
+> </details>
 
 ---
 
@@ -168,7 +186,13 @@ Ví dụ cuối đáng chú ý: 50 triệu nhận sau **20 năm** với chiết 
 > ⚠ **Lỗi thường gặp.** Cộng thẳng các khoản tiền ở những năm khác nhau. Sai — "100 triệu năm nay + 100 triệu năm thứ 5" **không** bằng 200 triệu hôm nay. Phải chiết khấu từng khoản về hiện tại rồi mới cộng.
 
 > 🔁 **Thực hành.** Lời hứa trả 121 triệu sau 2 năm, discount rate 10%. PV bằng bao nhiêu?
-> <details><summary>Đáp án</summary>$PV = 121 / 1{,}1^2 = 121 / 1{,}21 = 100$ triệu.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chiết khấu về hiện tại: $PV = FV/(1+r)^n$.
+>
+> $PV = 121 / 1{,}1^2 = 121 / 1{,}21 = 100$ triệu.
+> </details>
 
 ---
 
@@ -196,7 +220,13 @@ Thời gian nhân đôi chính xác giải từ $(1+r)^n = 2 \Rightarrow n = \df
 > ⚠ **Lỗi thường gặp.** Dùng $72/0{,}08$ (lãi dạng thập phân) → ra 900 năm, vô lý. Phải dùng **số phần trăm**: $72/8 = 9$.
 
 > 🔁 **Thực hành.** Lãi 9%/năm, bao lâu tiền gấp đôi? Gấp bốn?
-> <details><summary>Đáp án</summary>Gấp đôi: $72/9 = 8$ năm. Gấp bốn = gấp đôi hai lần = $8 \times 2 = 16$ năm.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Quy tắc 72: số năm gấp đôi $\approx 72/\text{lãi suất}$; gấp bốn = gấp đôi hai lần.
+>
+> Gấp đôi: $72/9 = 8$ năm. Gấp bốn = gấp đôi hai lần = $8 \times 2 = 16$ năm.
+> </details>
 
 ---
 

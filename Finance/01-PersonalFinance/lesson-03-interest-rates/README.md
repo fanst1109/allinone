@@ -57,7 +57,13 @@ với $r$ = lãi danh nghĩa năm, $m$ = số lần ghép lãi/năm.
 > ⚠ **Lỗi thường gặp.** Cộng lãi: "1%/tháng = 12%/năm". Sai (dù gần đúng) — đó là APY $= 1{,}01^{12} - 1 = 12{,}68\%$, không phải 12%. Lãi tháng ghép lại **luôn** cho năm cao hơn ×12.
 
 > 🔁 **Thực hành.** Lãi danh nghĩa 6%/năm ghép quý. APY bằng bao nhiêu?
-> <details><summary>Đáp án</summary>$APY = (1 + 0{,}06/4)^4 - 1 = 1{,}015^4 - 1 = 1{,}06136 - 1 = 6{,}14\%$.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp $APY = (1 + r/m)^m - 1$ với $m = 4$ kỳ/năm.
+>
+> $APY = (1 + 0{,}06/4)^4 - 1 = 1{,}015^4 - 1 = 1{,}06136 - 1 = 6{,}14\%$.
+> </details>
 
 ---
 
@@ -109,7 +115,13 @@ Tính chính xác bằng cách giải lãi suất thực của dòng tiền (nh�
 > ⚠ **Lỗi thường gặp.** Lấy tổng lãi chia gốc chia số năm: $14{,}4/120 = 12\%$ rồi tưởng đó là lãi suất. Sai — đó là **lãi phẳng**, bỏ qua việc gốc đã giảm dần. Lãi thực cao gần gấp đôi.
 
 > 🔁 **Thực hành.** Vay 60 triệu, lãi phẳng 0,8%/tháng, 10 tháng. Tổng lãi phẳng? Ước lượng lãi thực/năm.
-> <details><summary>Đáp án</summary>Lãi phẳng/tháng $= 60 \times 0{,}8\% = 0{,}48$ tr; ×10 = 4,8 triệu tổng lãi. Lãi phẳng/năm ≈ $0{,}8\% \times 12 = 9{,}6\%$. Lãi thực ≈ gần gấp đôi ≈ ~17–18%/năm.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Lãi phẳng tính trên GỐC BAN ĐẦU suốt kỳ: lãi/tháng = gốc × suất; lãi thực trên dư nợ giảm dần xấp xỉ GẤP ĐÔI lãi phẳng.
+>
+> Lãi phẳng/tháng $= 60 \times 0{,}8\% = 0{,}48$ tr; ×10 = 4,8 triệu tổng lãi. Lãi phẳng/năm ≈ $0{,}8\% \times 12 = 9{,}6\%$. Lãi thực ≈ gần gấp đôi ≈ ~17–18%/năm.
+> </details>
 
 ---
 

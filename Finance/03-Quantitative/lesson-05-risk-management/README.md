@@ -52,7 +52,13 @@ $$\text{VaR}_{95\%} = 1{,}645 \times 0{,}02 \times 1.000 = 32{,}9 \text{ triệu
 > - *"VaR nhiều ngày tính sao?"* — Dùng căn thời gian (Lesson 01): $\text{VaR}_T = \text{VaR}_{\text{ngày}} \times \sqrt{T}$.
 
 > 🔁 **Thực hành.** Danh mục 500 triệu, σ ngày 1,5%, tin cậy 99% (z=2,326). VaR ngày?
-> <details><summary>Đáp án</summary>$\text{VaR} = 2{,}326 \times 0{,}015 \times 500 = 17{,}4$ triệu.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp VaR tham số $= z \times \sigma \times V$.
+>
+> $\text{VaR} = 2{,}326 \times 0{,}015 \times 500 = 17{,}4$ triệu.
+> </details>
 
 ---
 

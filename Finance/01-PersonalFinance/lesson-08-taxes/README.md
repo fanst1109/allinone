@@ -75,7 +75,13 @@ Sau bài này bạn sẽ:
 > - *"Vì sao suất trung bình luôn thấp hơn suất biên?"* — Vì các bậc đầu chịu suất thấp kéo trung bình xuống. Hai cái chỉ bằng nhau nếu toàn bộ thu nhập nằm trong bậc 1.
 
 > 🔁 **Thực hành.** Thu nhập tính thuế 12 triệu/tháng. Tính tổng thuế, suất biên, suất trung bình.
-> <details><summary>Đáp án</summary>Bậc1 $5{\times}5\%=0{,}25$; bậc2 $5{\times}10\%=0{,}5$; bậc3 $(12{-}10){\times}15\%=0{,}3$. Tổng $=1{,}05$ tr. Suất biên 15%; trung bình $1{,}05/12 = 8{,}75\%$.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Cắt thu nhập theo TỪNG BẬC, mỗi phần nhân suất của bậc đó rồi cộng; suất biên = bậc cao nhất chạm tới, suất trung bình = tổng thuế/thu nhập.
+>
+> Bậc1 $5{\times}5\%=0{,}25$; bậc2 $5{\times}10\%=0{,}5$; bậc3 $(12{-}10){\times}15\%=0{,}3$. Tổng $=1{,}05$ tr. Suất biên 15%; trung bình $1{,}05/12 = 8{,}75\%$.
+> </details>
 
 ---
 

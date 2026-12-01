@@ -46,7 +46,13 @@ Tức trung bình mỗi năm "đáng lẽ" mất 2 triệu vì rủi ro này —
 > ⚠ **Lỗi thường gặp.** Đánh giá rủi ro chỉ bằng xác suất ("hiếm lắm, kệ đi") hoặc chỉ bằng mức độ ("to quá, phải lo"). Phải nhân **cả hai**: rủi ro hiếm-nhưng-thảm khốc (cháy nhà) vẫn cần xử lý.
 
 > 🔁 **Thực hành.** Xác suất hỏng máy 4%/năm, sửa hết 15 triệu. Kỳ vọng tổn thất năm?
-> <details><summary>Đáp án</summary>$E[L] = 0{,}04 \\times 15 = 0{,}6$ triệu/năm.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Kỳ vọng tổn thất $E[L]$ = xác suất × thiệt hại.
+>
+> $E[L] = 0{,}04 \\times 15 = 0{,}6$ triệu/năm.
+> </details>
 
 ---
 
@@ -71,7 +77,13 @@ Tức trung bình mỗi năm "đáng lẽ" mất 2 triệu vì rủi ro này —
 > - *"Rủi ro phải độc lập mới gộp được?"* — Đúng. Bảo hiểm hoạt động tốt khi tổn thất **độc lập** (tai nạn xe ngẫu nhiên). Với rủi ro **tương quan** (động đất phá cả vùng cùng lúc, khủng hoảng tài chính), nhiều người mất cùng lúc → quỹ có thể vỡ. Đây là lý do một số rủi ro khó bảo hiểm.
 
 > 🔁 **Thực hành.** 5.000 người, xác suất cháy 0,4%, thiệt hại 500 triệu. Kỳ vọng số vụ/năm? Phí thuần mỗi người?
-> <details><summary>Đáp án</summary>Số vụ $= 5000 \\times 0{,}4\\% = 20$; tổng bồi thường $= 20 \\times 500 = 10.000$ tr; phí thuần $= 10.000/5000 = 2$ triệu/người (= $0{,}004 \\times 500$).</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Số vụ kỳ vọng = $N$ × xác suất; tổng bồi thường chia đều số người — hoặc tính tắt: phí thuần = xác suất × thiệt hại.
+>
+> Số vụ $= 5000 \\times 0{,}4\\% = 20$; tổng bồi thường $= 20 \\times 500 = 10.000$ tr; phí thuần $= 10.000/5000 = 2$ triệu/người (= $0{,}004 \\times 500$).
+> </details>
 
 ---
 

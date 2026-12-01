@@ -50,7 +50,13 @@ Sau bài này bạn sẽ:
 > - *"Vì sao người thông minh vẫn dính?"* — Áp lực bầy đàn + sợ bỏ lỡ (FOMO) + "giá vẫn đang lên thật". Ngay cả Newton mất tiền trong bong bóng South Sea, nói "tôi tính được chuyển động thiên thể chứ không tính được sự điên rồ của đám đông".
 
 > 🔁 **Thực hành.** Trong giai đoạn nào "lần này khác" và đòn bẩy tràn lan trở nên phổ biến nhất?
-> <details><summary>Đáp án</summary>Giai đoạn 3 — **hưng phấn (euphoria)**: định giá phi lý, niềm tin tuyệt đối, đòn bẩy cực cao trước khi vỡ.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Dò 5 giai đoạn bong bóng (Kindleberger–Minsky): tìm giai đoạn định giá phi lý nhất + đòn bẩy cao nhất — ngay trước khi vỡ.
+>
+> Giai đoạn 3 — **hưng phấn (euphoria)**: định giá phi lý, niềm tin tuyệt đối, đòn bẩy cực cao trước khi vỡ.
+> </details>
 
 ---
 

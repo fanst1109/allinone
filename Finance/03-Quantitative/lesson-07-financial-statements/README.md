@@ -43,7 +43,13 @@ Sau bài này bạn sẽ:
 > ⚠ **Lỗi thường gặp.** Nghĩ "tài sản nhiều = công ty giàu". Nếu phần lớn tài sản đến từ **nợ** (vốn chủ nhỏ), công ty rủi ro cao — đòn bẩy lớn. Phải nhìn cả ba phần.
 
 > 🔁 **Thực hành.** Công ty tài sản 800, nợ phải trả 600. Vốn chủ sở hữu?
-> <details><summary>Đáp án</summary>Vốn chủ $= 800 - 600 = 200$. (Phần lớn tài sản từ nợ → đòn bẩy cao.)</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Phương trình kế toán: vốn chủ sở hữu = tài sản − nợ phải trả.
+>
+> Vốn chủ $= 800 - 600 = 200$. (Phần lớn tài sản từ nợ → đòn bẩy cao.)
+> </details>
 
 ---
 
@@ -99,7 +105,13 @@ Sau bài này bạn sẽ:
 > - *"So tỷ số thế nào?"* — So với **công ty cùng ngành** và **lịch sử của chính nó**, không có con số tuyệt đối "tốt".
 
 > 🔁 **Thực hành.** LN ròng 60, doanh thu 500, vốn chủ 300. Tính biên LN ròng và ROE.
-> <details><summary>Đáp án</summary>Biên LN $= 60/500 = 12\%$; ROE $= 60/300 = 20\%$.</details>
+>
+> <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Biên LN ròng = LN/doanh thu; ROE = LN/vốn chủ sở hữu.
+>
+> Biên LN $= 60/500 = 12\%$; ROE $= 60/300 = 20\%$.
+> </details>
 
 > 📝 **Tóm tắt toàn bài.**
 > - **3 báo cáo**: cân đối (ảnh: có gì/nợ ai), KQKD (phim: doanh thu→lợi nhuận), lưu chuyển tiền (tiền thực ra vào).

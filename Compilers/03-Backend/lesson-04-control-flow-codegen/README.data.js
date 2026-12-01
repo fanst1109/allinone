@@ -152,6 +152,8 @@ Trace: n=1 (1<2 đúng → về 1) → n=2 (2<2 sai → không nhảy) → PRINT
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp ngữ nghĩa JMPF: pop giá trị điều kiện khỏi stack, chỉ nhảy khi false; theo dõi PC qua từng lệnh.
+>
 > 1. In ra **A** (giống Ví dụ 3) — \`true\` thì JMPF không nhảy, chạy lệnh 2-3.
 > 2. Có. \`JMPF\`/\`JMPT\` đều **pop 1 phần tử** (giá trị điều kiện) khỏi stack rồi mới quyết định nhảy. \`JMP\` thì không đụng stack.
 > </details>
@@ -281,6 +283,8 @@ Hai lần chạy, cùng **một** bytecode bất biến, chỉ khác giá trị 
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Lần theo PC: lệnh nhảy chỉ đổi PC, các lệnh bị nhảy qua không chạy; thiếu \`JMP\` cuối nhánh then thì PC rơi thẳng xuống (fall-through) nhánh sau.
+>
 > 1. Không. PC nhảy \`3 → 7\`, hoàn toàn bỏ qua 4, 5, 6.
 > 2. In ra **1** rồi **2**. Sau \`PRINT\` (in 1), không có JMP nên PC chạy tiếp \`7: PUSH 2\`, \`8: PRINT\` (in 2). Chạy cả hai nhánh — đúng lỗi "quên JMP cuối then" ở §3.1.
 > </details>
@@ -401,6 +405,8 @@ Sau lệnh 12, PC = 2 → bắt đầu vòng 2 với i = 1. Vòng tiếp tục c
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Tính điều kiện lần đầu với i = 5 để biết JMPF đưa PC đi đâu; "vòng" tồn tại nhờ lệnh nhảy LÙI — xóa nó thì while thoái hóa thành if.
+>
 > 1. **0 lần**, không in gì. Lệnh 4: \`5 < 3 = false\` → lệnh 5 \`JMPF 13\` nhảy ngay ra ngoài.
 > 2. Lệnh \`12: JMP 2\`. Xóa nó → sau khi in 0 và tăng i, PC chạy thẳng tới 13 (Lend) → thành \`if\`, chỉ in **0** một lần. (Đúng lỗi "quên JMP Lstart" ở §4.1.)
 > </details>
@@ -480,6 +486,8 @@ Với \`while\`, nhãn \`Lstart\` là **nhảy lùi** (backward jump) — lúc s
 > 2. \`here()\` trả về gì ngay sau khi emit \`<A>\` (2 lệnh) ở §5.3?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Phân loại nhảy theo hướng: nhảy TIẾN tới đích chưa sinh → cần backpatch; nhảy LÙI về đích đã biết → điền ngay; \`here()\` = số lệnh đã phát tính đến lúc đó.
 >
 > 1. \`JMPF Lend\` (nhảy tiến, đích chưa sinh) **cần** backpatch. \`JMP Lstart\` (nhảy lùi, đích đã sinh) **không cần**.
 > 2. \`here() = 6\` — đã phát các lệnh 0..5 (6 lệnh), lệnh kế là số 6. (Khớp bước 4 trong bảng.)
@@ -593,6 +601,8 @@ Bốn block:
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Đếm số đường đổ về mỗi block (nhánh then qua JMP + nhánh else fall-through → merge); tìm back edge: có chu trình là while, DAG không chu trình là if.
+>
 > 1. \`B3\` (merge). Vì cả nhánh then (\`JMP Lend\`) và nhánh else (fall-through) đều đổ về nó.
 > 2. \`while\` có **back edge** (cạnh lùi \`B2 → B1\`) tạo chu trình; \`if\` là DAG, không chu trình.
 > </details>
@@ -650,6 +660,8 @@ So với \`while\` ở §4.1: chỉ thêm \`<init>\` trước vòng và \`<updat
 > 2. \`for\` khác \`while\` ở bytecode chỗ nào?
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp sơ đồ codegen \`&&\` short-circuit: vế trái false thì JMPF nhảy thẳng, vế phải không được tính; \`for\` = \`while\` + \`<init>\` trước Lstart + \`<update>\` cuối thân.
 >
 > 1. Không. \`<x != nil>\` cho false → \`JMPF Lfalse\` nhảy thẳng, bỏ qua cả phần tính \`x.f()\`.
 > 2. \`for\` thêm \`<init>\` trước \`Lstart\` và \`<update>\` ở cuối thân (trước \`JMP Lstart\`). Phần cond + JMPF + JMP giống hệt \`while\`.

@@ -72,6 +72,9 @@ Frontend ưu tiên **đơn giản và đúng**, không ưu tiên gọn. Ba ngu�
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Quét từng lệnh qua danh mục phép tối ưu: algebraic (`+0`), copy propagation (chuỗi gán), DCE; câu 2 kiểm điều kiện "biểu thức thuần" trước khi cho phép xóa phép tính.
+
+
 1. Ba: `a + 0 → a` (algebraic), `b = a` rồi `c = b` → propagate `c = a` (copy propagation), nếu `a`/`b` không còn dùng thì DCE. Cuối cùng còn `a = 5` (và `c = 5` nếu `c` được dùng).
 2. **Không hẳn.** Nếu `q` là lời gọi hàm có side effect (in ra màn hình, chia cho 0, truy cập mảng ngoài biên) thì xóa việc tính `q` **làm đổi ngữ nghĩa**. Đây chính là cái bẫy ở §2 và ⚠ §6. `0 * q → 0` chỉ an toàn khi `q` là biểu thức **thuần (pure)**, không có hiệu ứng phụ.
 </details>
@@ -114,6 +117,9 @@ Phạm vi phân tích quyết định tối ưu "nhìn xa" được tới đâu:
 2. Một lệnh `print(y)` mà `y` không được dùng ở đâu sau đó — có phải dead code không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Thử luật đại số trên ca biên của float (−0.0, NaN) trước khi kết luận an toàn; dead code đòi HAI điều kiện: không được dùng về sau VÀ không có side effect.
+
 
 1. Với `int`: an toàn tuyệt đối (`x + 0 = x` mọi `x`). Với `float`: `x + 0.0 = x` đúng cho hầu hết giá trị, nhưng `x = -0.0` thì `-0.0 + 0.0 = +0.0` (đổi dấu zero) — đa số compiler vẫn coi an toàn trừ chế độ IEEE strict. Bài học: **luật đại số trên float có ngoại lệ**, phải cẩn thận.
 2. **Không.** `print` là side effect (ghi ra màn hình). Dù `y` không dùng tiếp, bản thân `print` là kết quả quan sát được → không được xóa.
@@ -177,6 +183,9 @@ Nếu `t1`, `t2` không dùng ở đâu khác, DCE (§5) bỏ chúng, chỉ còn
 🔁 **Thực hành.** Fold `t = 3 * 4 - 2`. (Gợi ý: theo thứ tự `*` trước.)
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Fold hằng theo đúng ưu tiên toán tử: tính node trong trước, thay dần từng hằng ra ngoài.
+
 
 `3 * 4 = 12`, rồi `12 - 2 = 10` → `t = 10`.
 </details>
@@ -243,6 +252,9 @@ n = m * 2
 ```
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Propagate hằng vào mọi chỗ dùng rồi fold; lặp hai bước này tới khi không còn gì thay đổi.
+
 
 `k ≡ 4` → `m = 4 + 4 = 8` → `m ≡ 8` → `n = 8 * 2 = 16`. Kết quả: `k=4; m=8; n=16`.
 </details>
@@ -346,6 +358,9 @@ d = a * b
 ```
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Đánh dấu sống từ các lệnh có side effect (`print`) lan ngược về các biến chúng đọc; lệnh không được đánh dấu và thuần túy = chết, xóa được.
+
 
 `d = a * b` chết (`d` không dùng, `*` thuần khiết) → xóa. `print(c)` giữ (side effect). `c = a + b` giữ (`c` được `print` đọc). `a`, `b` giữ (được `c`/`d` dùng — sau khi xóa `d`, `a,b` vẫn live qua `c`).
 </details>
@@ -451,6 +466,9 @@ Bốn ví dụ verify:
 🔁 **Thực hành.** Rút gọn tối đa: `a = (m + 0) * 1; b = m * 4; c = m - m`.
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp từng luật một: $x+0 \to x$, $x \times 1 \to x$, $x \times 4 \to$ shift trái 2 (strength reduction), $x - x \to 0$.
+
 
 `a = (m+0)*1 → m*1 → m` (algebraic). `b = m*4 → m << 2` (strength reduction). `c = m - m → 0` (algebraic). Kết quả: `a = m; b = m << 2; c = 0`.
 </details>

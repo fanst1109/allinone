@@ -109,6 +109,9 @@ Một cách nói khác: cú pháp đảm bảo *hình dạng* chương trình đ
 <details>
 <summary>1. Kiểu <code>bool</code> là tập gì? Có mấy phần tử?</summary>
 
+**Hướng dẫn**: Áp định nghĩa "kiểu = tập giá trị": liệt kê mọi giá trị một biến bool có thể nhận.
+
+
 `{true, false}` — đúng 2 phần tử. Vì thế một giá trị `bool` về lý thuyết chỉ cần **1 bit** để lưu.
 </details>
 
@@ -197,6 +200,9 @@ y = x + 5            # 💥 LỖI LÚC CHẠY tại ĐÂY: can only concatenate 
 
 <details>
 <summary>1. Python là strong hay weak? Cho ví dụ chứng minh.</summary>
+
+**Hướng dẫn**: Tách 2 trục độc lập: static/dynamic (kiểm KHI NÀO) và strong/weak (có ép kiểu ngầm bừa không); thử `"a" + 1` xem Python ném lỗi hay âm thầm ép.
+
 
 **Strong**. `"a" + 1` ném `TypeError: can only concatenate str (not "int") to str` thay vì âm thầm ép. Nó *dynamic* (kiểm lúc chạy) nhưng *strong* (không ép bừa).
 </details>
@@ -318,6 +324,9 @@ AST của `2 + true`:
 
 <details>
 <summary>1. Typecheck <code>(1 &lt; 2) + 3</code>. Có lỗi không? Tại node nào?</summary>
+
+**Hướng dẫn**: Typecheck bottom-up: gán kiểu cho lá trước, áp quy tắc toán tử tại mỗi node trong; lỗi nằm tại node ĐẦU TIÊN không có quy tắc nào khớp cặp kiểu của con.
+
 
 Bottom-up: `1:int`, `2:int` → `(1 < 2)` áp quy tắc so sánh `int×int → bool`, vậy `(1<2):bool`. `3:int`. Node `+`: con trái `bool`, con phải `int` → không quy tắc `+` nào khớp `bool×int` → **TYPE ERROR tại node `+`**.
 </details>
@@ -453,6 +462,9 @@ Go cố tình **không** ép ngầm số: `var x int = 1; var y float64 = 2.5; x
 
 <details>
 <summary>1. JS: <code>"5" - 1</code> cho gì? Còn <code>"5" + 1</code>?</summary>
+
+**Hướng dẫn**: Soi quy tắc ép kiểu ngầm của JS theo TỪNG toán tử: `-` chỉ có nghĩa số (ép chuỗi → số), `+` ưu tiên nối chuỗi (ép số → chuỗi) — hai hướng ép ngược nhau.
+
 
 `"5" - 1 = 4` (toán tử `-` không định nghĩa cho chuỗi → ép `"5" → 5` rồi trừ). `"5" + 1 = "51"` (toán tử `+` ưu tiên nối chuỗi khi có toán hạng chuỗi → ép `1 → "1"`). Khác nhau hoàn toàn dù cùng toán hạng — minh họa rõ tính khó đoán của weak typing.
 </details>

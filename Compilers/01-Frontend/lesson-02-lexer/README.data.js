@@ -83,6 +83,8 @@ Kết quả lexer trả về cho dòng \`x=12+3\`:
 > 2. Vì sao \`12\` không bị tách thành \`1\` và \`2\`?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Trả lời từ định nghĩa lexer (đầu vào/đầu ra là gì) và quy tắc maximal munch — ngoạm dài nhất có thể trước khi chốt token.
+>
 > 1. Biến **chuỗi ký tự thô** thành **dãy token**. Đầu vào là text, đầu ra là list các \`(loại, giá trị, vị trí)\`.
 > 2. Vì lexer dùng **maximal munch**: khi đã bắt đầu đọc số, nó đọc tham lam mọi chữ số liền nhau cho tới khi gặp ký tự không-phải-số. \`12\` đứng liền nên gom thành một số.
 > </details>
@@ -188,6 +190,8 @@ Quá trình:
 > 🔁 **Thực hành.** Tokenize \`a = b + 1\`.
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Quét trái→phải; với mỗi lexeme chữ, tra bảng keyword trước khi kết luận ID; số thành NUM; đừng quên EOF cuối dãy.
+>
 > \`[ ID(a), EQ, ID(b), PLUS, NUM(1), EOF ]\`. Lưu ý \`b\` là **ID** (không có trong bảng keyword), \`1\` là **NUM**.
 > </details>
 
@@ -286,6 +290,8 @@ kết quả: [ID(a), GE, ID(b)]
 > 1. \`x<=10\` tokenize thế nào?
 > 2. \`whilex\` là gì — keyword \`while\` + \`x\`, hay một ID?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp maximal munch cho cả toán tử (thử ngoạm \`<=\` thành một token) lẫn dãy chữ (ngoạm hết rồi mới tra bảng keyword — khớp toàn bộ mới là keyword).
 >
 > 1. \`[ID(x), LE(<=), NUM(10)]\`. \`<=\` ngoạm thành một token \`LE\` (maximal munch), không phải \`<\` rồi \`=\`.
 > 2. Một ID: \`ID("whilex")\`. Lexer ngoạm cả dãy chữ \`whilex\`, tra bảng — không có → identifier. Keyword \`while\` chỉ khi *toàn bộ* lexeme đúng bằng \`while\`.
@@ -415,6 +421,8 @@ DFA chỉ có **bộ nhớ hữu hạn** (số trạng thái cố định) → k
 
 > 🔁 **Thực hành.** Chạy DFA số nguyên trên chuỗi \`7\`. Nó kết thúc ở trạng thái nào, có chấp nhận không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Dò từng ký tự theo cạnh DFA từ $S_0$; hết input thì nhìn trạng thái đang đứng: thuộc tập accept thì chấp nhận và phát token.
 >
 > \`S0\` --\`7\`--> \`S1\`. Hết chuỗi, đang ở \`S1\` (accept) → **chấp nhận**, phát \`NUM("7")\`. Một chữ số cũng là số hợp lệ vì \`[0-9]+\` yêu cầu ≥1 chữ số.
 > </details>
@@ -617,6 +625,8 @@ Walk-through báo lỗi cho \`x = @5\`:
 
 > 🔁 **Thực hành.** \`12abc\` — lexer xử lý ra sao? Có phải lỗi từ vựng không?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chạy maximal munch từng pattern: \`[0-9]+\` dừng ở đâu, phần còn lại khớp pattern nào; nhớ ranh giới trách nhiệm — lexer chỉ báo lỗi khi ký tự không khớp pattern NÀO.
 >
 > KHÔNG phải lỗi. Maximal munch: \`12\` khớp \`[0-9]+\` → \`NUM(12)\`. Rồi \`abc\` khớp identifier → \`ID(abc)\`. Kết quả \`[NUM(12), ID(abc)]\`. Lexer chấp nhận; *nếu* ngôn ngữ không cho số dính liền tên (vd \`12abc\` là vô nghĩa), việc báo lỗi đó là của **parser/semantic**, không phải lexer. Lexer chỉ báo lỗi khi gặp ký tự không khớp pattern *nào*.
 > </details>

@@ -180,6 +180,8 @@ Dấu ngoặc `(` `)` đã **biến mất** khỏi AST — không phải vì b�
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Nhớ nguyên tắc AST chỉ giữ cấu trúc ngữ nghĩa: dấu ngoặc không thành node; độ ưu tiên toán tử đã được parser mã hóa vào HÌNH DẠNG cây rồi.
+>
 > 1. `Var(a)` — chỉ một node. Dấu ngoặc không mang ngữ nghĩa nên biến mất.
 > 2. Vì `*` vốn ưu tiên hơn `+`, parser đặt `*` dưới `+` ngay cả khi không có ngoặc. Ngoặc trong `2+(3*4)` chỉ khẳng định lại điều đã đúng → cùng một cây.
 > </details>
@@ -267,6 +269,8 @@ Mỗi biểu thức nguồn ↦ một giá trị `Expr` cụ thể:
 > 🔁 **Thực hành.** Viết giá trị `Expr` cho `-(a + 1)`.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Xác định toán tử áp SAU CÙNG (phủ định cả cụm) → đó là node gốc; phần trong ngoặc trở thành cây con của nó.
 >
 > ```go
 > UnaryOp{Op: "-", X: BinaryOp{Op: "+", L: Var{"a"}, R: NumberLit{1}}}
@@ -360,6 +364,8 @@ Cùng cây `(2+3)*4`, node ghi nhãn `*`, `+`, `2`, `3`, `4`:
 > 🔁 **Thực hành.** Cây của `-(2 * 3)`: node ngoài là `UnaryOp(-)`, con là `BinaryOp(*)` với hai lá `2`, `3`. Viết thứ tự **post-order** và tính eval.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Post-order = thăm hết con rồi mới thăm node cha; liệt kê thứ tự thăm rồi eval theo đúng thứ tự đó.
 >
 > Post-order thăm: `2, 3, *, -`. Eval: `eval(2)=2`, `eval(3)=3`, `* → 6`, `- → -6`. Kết quả **-6**.
 > </details>
@@ -482,6 +488,8 @@ Hai cách tương đương về tư tưởng (đều tách thao tác khỏi node
 > 🔁 **Thực hành.** Bạn cần thêm thao tác "thu thập tên mọi biến (`Var`) trong cây". Visitor hay type switch? Phác cấu trúc.
 >
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Thao tác MỚI trên tập node CŨ → visitor (hoặc type switch) là chỗ đúng; mỗi loại node một nhánh: Var thu tên, BinaryOp đệ quy hai con, lá số bỏ qua.
 >
 > Thao tác mới → **visitor** (hoặc một hàm type switch) là phù hợp, không cần sửa node:
 > ```go

@@ -163,6 +163,8 @@ Bài này chọn **stack machine** vì nó **dễ sinh code nhất** (compile = 
 > 🔁 **Thực hành.** Stack đang là `[5, 2]` (đỉnh là `2`). Sau khi chạy `SUB` rồi `PUSH 10` rồi `MUL`, stack là gì?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Mô phỏng từng lệnh: phép 2 ngôi pop 2 phần tử (đỉnh stack là toán hạng PHẢI), đẩy lại kết quả; ghi trạng thái stack sau mỗi lệnh.
+>
 > - `SUB`: pop `b=2`, pop `a=5`, đẩy `a−b = 3`. Stack: `[3]`.
 > - `PUSH 10`: Stack `[3, 10]`.
 > - `MUL`: pop 2, đẩy `3*10 = 30`. Stack: `[30]`.
@@ -312,6 +314,8 @@ Bytecode:  LOAD x · PUSH 1 · ADD · PRINT
 > 🔁 **Thực hành.** Compile `(8 - 2) * (1 + 5)`.
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Dựng cây biểu thức rồi phát lệnh theo post-order (trái → phải → toán tử); chạy thử bytecode trên stack để đối chiếu kết quả số.
+>
 > Cây: gốc `*`, con trái `(8-2)`, con phải `(1+5)`. Post-order:
 > `PUSH 8 · PUSH 2 · SUB · PUSH 1 · PUSH 5 · ADD · MUL`.
 > Chạy thử: `[8,2]→SUB→[6]`, `[6,1,5]→ADD→[6,6]`, `MUL→[36]`. Kết quả `36` = `6*6` ✓.
@@ -420,6 +424,8 @@ Kết quả `6` ✓.
 > 🔁 **Thực hành.** Chạy `PUSH 2 · PUSH 3 · PUSH 4 · ADD · MUL` (đây là bytecode của `2*(3+4)`, ví dụ C mục 4.3). Stack từng bước?
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Mô phỏng VM từng lệnh: PUSH đẩy, phép toán pop 2 đẩy 1; ghi stack sau từng lệnh để không lạc toán hạng.
+>
 > `PUSH 2 → [2]`, `PUSH 3 → [2,3]`, `PUSH 4 → [2,3,4]`, `ADD → [2,7]` (pop 4,3 đẩy 7), `MUL → [14]` (pop 7,2 đẩy 14). Kết quả `14` = `2*(3+4)` ✓.
 > </details>
 
@@ -509,6 +515,8 @@ Mẫu số chung: **tách "ngôn ngữ nguồn" khỏi "nền tảng đích" b�
 
 > 🔁 **Thực hành.** Vì sao Java "chậm khi khởi động nhưng nhanh khi chạy lâu"?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Soi 2 pha của JVM: ban đầu interpret bytecode (chậm hơn native), sau khi đoạn code "nóng" thì JIT dịch sang native; hỏi chương trình ngắn và server chạy lâu hưởng pha nào.
 >
 > Lúc đầu JVM **interpret bytecode** (chậm hơn native) và chưa biết đoạn nào nóng. Sau khi một đoạn chạy đủ nhiều, **JIT dịch nó sang native** → nhanh dần lên. Vậy chương trình ngắn không kịp "nóng" để hưởng JIT (chậm tương đối), còn server chạy nhiều giờ thì gần như mọi hot path đã thành native (nhanh).
 > </details>

@@ -102,6 +102,9 @@ Ngoài lý do "n + m", IR phẳng và độc lập máy còn cho ta **một nơi
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Áp công thức M + N (có IR) vs M × N (không IR) với M = 5, N = 6; câu 2 so hai đặc trưng: độc lập kiến trúc và vô hạn temp.
+
+
 1. Có IR: \`5 + 6 = 11\` module. Không có IR: \`5 × 6 = 30\` bộ dịch trực tiếp.
 2. IR độc lập kiến trúc (không có thanh ghi/lệnh CPU cụ thể) và thường có vô hạn biến tạm; assembly bị ràng buộc bởi tập lệnh và số thanh ghi vật lý của một CPU cụ thể.
 </details>
@@ -226,6 +229,9 @@ Kiểm tra \`a=2,b=3,c=4\`: \`t1=6, t2=8, t3=14\`; \`2*3+2*4=14\` ✓. (Tối ư
 2. Trong walk-through \`(2+3)*4\`, temp nào chứa kết quả cuối cùng?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Phát lệnh TAC theo post-order, mỗi phép toán một temp mới; temp mà node gốc trả về chính là kết quả cuối.
+
 
 1.
 \`\`\`
@@ -373,6 +379,9 @@ mul          ; pop 4, pop 5, push 20
 2. WebAssembly là stack-based hay register-based?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Áp định nghĩa SSA — mỗi biến chỉ được gán ĐÚNG MỘT LẦN: mỗi lần gán lại phải tạo tên mới $s_1, s_2, \\dots$; câu 2 phân loại VM theo nơi chứa toán hạng.
+
 
 1. \`s1 = 0; s2 = s1 + a; s3 = s2 + b\`.
 2. Stack-based (giống JVM bytecode).
@@ -542,6 +551,9 @@ CFG là **cấu trúc dữ liệu nền** cho gần như mọi phân tích/tối
 2. Một block kết thúc bằng \`goto L5\`. Lệnh ngay sau nó (không có label) có là leader không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Đếm cạnh ra theo lệnh KẾT THÚC block: nhảy có điều kiện cho 2 cạnh (đúng/sai); áp quy tắc leader số 3 cho lệnh đứng ngay sau một lệnh nhảy.
+
 
 1. \`B1\` — vì nó kết thúc bằng \`ifFalse t1 goto L2\`: một cạnh khi điều kiện sai (tới B3) và một cạnh khi đúng (rơi xuống B2).
 2. Có. Theo quy tắc 3 (lệnh ngay sau một nhảy là leader), nó bắt đầu một block mới — dù không có nhảy nào tới nó thì block đó là **dead code**.

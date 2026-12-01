@@ -177,6 +177,8 @@ Kiểm chứng \`2 ^ 3 ^ 2\`: \`3^2 = 9\`, rồi \`2^9 = 512\`. Nếu gom sai \`
 >
 > <details><summary>Đáp án</summary>
 >
+> **Hướng dẫn**: Áp tính kết hợp: trái-kết-hợp gom từ trái \`((10−2)−3)\`, phải-kết-hợp gom từ phải \`a=(b=c)\`; tính thử cả hai cách gom để thấy kết quả khác nhau.
+>
 > 1. \`-\` trái-kết-hợp → \`(10 - 2) - 3 = 8 - 3 = 5\`. (Nếu gom phải \`10 - (2 - 3) = 10 - (-1) = 11\` — sai.)
 > 2. \`=\` phải-kết-hợp → \`a = (b = c)\`: gán \`c\` cho \`b\`, rồi (giá trị đó) cho \`a\`. Đây đúng là ngữ nghĩa "gán dây chuyền" trong C/Go-like.
 > </details>

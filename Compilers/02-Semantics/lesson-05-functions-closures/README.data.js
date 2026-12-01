@@ -118,6 +118,8 @@ Bốn ví dụ về lời gọi và environment mới sinh ra:
 
 > 🔁 **Thực hành.** Với \`fn f(a) { return a + b; }\` định nghĩa ở global nơi \`b = 100\`, gọi \`f(5)\` cho ra gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp quy tắc tra env của closure: tham số tra ngay tại callEnv; biến tự do leo lên defEnv — môi trường nơi hàm được ĐỊNH NGHĨA, không phải nơi gọi.
 > \`105\`. \`callEnv\` có \`a → 5\`. Tra \`a\` → 5 ngay tại \`callEnv\`. Tra \`b\` → không có trong \`callEnv\`, leo lên cha (= global, nơi \`f\` định nghĩa) → \`100\`. Kết quả \`5 + 100 = 105\`. Đây là \`b\` được dùng như **biến tự do** (§5).
 > </details>
 
@@ -342,6 +344,8 @@ Bốn ví dụ closure khác nhau:
 
 > 🔁 **Thực hành.** Với \`add5\` và \`add10\` ở trên, \`add5(0)\` và \`add10(0)\` cho gì? Vì sao khác nhau dù cùng đối số \`0\`?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Vẽ defEnv riêng của từng closure: cùng đối số \`n = 0\` nhưng biến tự do \`x\` được chốt ở env nào thì lấy giá trị ở đó.
 > \`add5(0) = 0 + 5 = 5\`; \`add10(0) = 0 + 10 = 10\`. Khác nhau vì hai closure có \`defEnv\` khác: \`add5\` leo lên \`callEnv_A\` thấy \`x = 5\`, \`add10\` leo lên \`callEnv_B\` thấy \`x = 10\`. Đối số \`n = 0\` giống nhau, nhưng biến tự do \`x\` lấy từ hai cái túi khác.
 > </details>
 
@@ -439,6 +443,8 @@ for i = 0; i < 3; i = i + 1 {
 
 > 🔁 **Thực hành.** Nếu vòng lặp chạy \`i\` từ 0 đến 4 (5 vòng) với bug, gọi \`funcs[2]()\` ra gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Hỏi then chốt: closure bắt Ô BIẾN \`i\` hay GIÁ TRỊ của \`i\` lúc tạo? Nếu bắt chung một ô, giá trị đọc được là giá trị của \`i\` SAU khi vòng lặp kết thúc.
 > \`5\`. Tất cả closure bắt cùng ô \`i\`. Sau vòng lặp \`i = 5\` (điều kiện \`5 < 5\` sai). Mọi \`funcs[k]()\` đều ra \`5\`, kể cả \`funcs[2]\`.
 > </details>
 

@@ -91,6 +91,8 @@ Tầng grammar ép sẵn ưu tiên: \`*\` ở luật \`T\` (sâu hơn), \`+\` �
 
 > 🔁 **Thực hành.** Với grammar \`E → E + T | T\`, \`T → T * F | F\`, \`F → (E) | num\`, hàm nào sẽ được gọi để xử lý token \`(\` ?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Tra xem token \`(\` xuất hiện ở vế phải luật của non-terminal nào — mỗi non-terminal một hàm, hàm của luật chứa \`(\` sẽ consume nó.
 > \`parseFactor()\`. Chỉ luật của \`F\` mới bắt đầu bằng \`(\`. Khi \`parseFactor\` thấy \`(\`, nó consume \`(\`, gọi \`parseExpr()\` để đọc biểu thức bên trong, rồi \`expect\` một \`)\`.
 > </details>
 
@@ -180,6 +182,8 @@ Ba hàm này gọi nhau thành đúng một vòng theo grammar: \`parseExpr → 
 
 > 🔁 **Thực hành.** Trong \`parseExpr\` đã khử đệ quy trái, nếu **quên dòng \`t := parseTerm()\` ban đầu** mà nhảy thẳng vào \`for peek() == PLUS\` thì chuyện gì xảy ra với input \`2 + 3\`?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chạy tay code với token đầu là NUM(2): điều kiện \`peek() == PLUS\` đúng hay sai ngay lần đầu? Khi vòng lặp không chạy, biến \`t\` đang mang giá trị gì?
 > Token đầu là \`NUM(2)\`, không phải \`PLUS\`, nên \`peek() == PLUS\` sai ngay → vòng \`for\` không chạy lần nào → hàm trả về \`t\` đang là \`nil\` (chưa gán). Biểu thức \`2+3\` bị parse thành "rỗng", còn \`+ 3\` thì thừa lại → lỗi. Phải đọc toán hạng đầu TRƯỚC vòng lặp.
 > </details>
 
@@ -264,6 +268,8 @@ Kiểm tra vòng lặp \`parseExpr\` lần nữa: \`peek()\` = EOF ≠ \`PLUS\` 
 
 > 🔁 **Thực hành.** Tự parse \`2 * 3 + 4\` (đảo vị trí toán tử). Cây cuối là gì, kết quả bao nhiêu?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Chạy theo chuỗi gọi parseExpr → parseTerm → parseFactor; chú ý parseTerm gom hết \`*\` trước khi trả về cho parseExpr xử lý \`+\` — ưu tiên nằm ở tầng hàm.
 > \`parseExpr → parseTerm\`: \`parseTerm\` đọc \`2\`, thấy \`*\` → lặp, đọc \`3\`, dựng \`(2*3)\`; token kế \`+\` ≠ \`*\` → \`parseTerm\` trả \`(2*3)\`. Về \`parseExpr\`: \`t = (2*3)\`, thấy \`+\` → lặp, đọc Term phải = \`4\`. Cây: \`BinaryOp("+", (2*3), 4)\`. Tính: \`2*3=6\`, \`6+4=10\`.
 > \`\`\`
 >      +
@@ -329,6 +335,8 @@ func (p *Parser) expect(k Kind) Token {
 
 > 🔁 **Thực hành.** Với input \`2 + * 3\`, đúng token nào gây lỗi và message là gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Lần theo chuỗi gọi tới hàm đang chờ token gì (parseFactor cần NUM hoặc \`(\`), đối chiếu với token thực nhận — đó chính là điểm phát lỗi và nội dung message.
 > Token gây lỗi: \`STAR\` (\`*\`) ở vị trí 2. Sau khi \`parseExpr\` consume \`+\`, nó gọi \`parseTerm → parseFactor\`; \`parseFactor\` cần NUM hoặc \`(\` nhưng gặp \`STAR\` → \`syntax error: expect NUM hoặc '(' got STAR\`.
 > </details>
 

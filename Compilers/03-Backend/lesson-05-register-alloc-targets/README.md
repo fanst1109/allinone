@@ -52,6 +52,9 @@ Phân cấp bộ nhớ (xem [OperatingSystems](../../../OperatingSystems/)) — 
 🔁 **Thực hành.** Một hàm có 80 temp nhưng tại mọi điểm tối đa chỉ 6 temp sống cùng lúc. CPU có 16 register. Có cần spill không?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: So REGISTER PRESSURE (số temp sống ĐỒNG THỜI tối đa) với số register vật lý — tổng số temp không liên quan vì chúng tái dùng chỗ qua thời gian.
+
 Không. Register pressure tối đa = 6 ≤ 16. Tổng 80 temp không liên quan — chúng tái dùng chung 6 ghế qua thời gian. Allocator chỉ cần ≤ 6 register.
 </details>
 
@@ -192,6 +195,9 @@ Bảng "temp nào sống ngay SAU mỗi dòng" (đây là thông tin allocator d
 `p` chết sau dòng nào? Pressure tối đa?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Tìm last use của từng temp (dòng cuối cùng còn đọc nó); live set sau mỗi dòng = các temp còn bị đọc về sau; pressure = kích thước live set lớn nhất.
+
 `p` được dùng ở dòng 2 và dòng 3 → last use là dòng 3 → `p` chết sau dòng 3. Live set sau mỗi dòng: sau 1 = {p}; sau 2 = {p, q}; sau 3 = {r}. Pressure tối đa = 2 (sau dòng 2).
 </details>
 
@@ -324,6 +330,9 @@ Bậc `h` = 4, các lá bậc 1. Cần **2 màu**: h→R1, còn p,q,r,s→R2 (ch
 🔁 **Thực hành.** Interference graph có 4 đỉnh tạo thành **hình vuông** `a–b–c–d–a` (chu trình 4 cạnh, không có đường chéo). Cần mấy màu?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Tô màu xen kẽ dọc chu trình: chu trình CHẴN tô được 2 màu, chu trình LẺ mới cần 3; kiểm từng cạnh xem hai đầu khác màu.
+
 2 màu. Chu trình **chẵn** (4 đỉnh) tô được xen kẽ: a→R1, b→R2, c→R1, d→R2 — kiểm tra a≠b, b≠c, c≠d, d≠a đều khác ✓. (Chu trình **lẻ**, vd tam giác 3 đỉnh hay ngũ giác 5 đỉnh, mới cần 3 màu.)
 </details>
 
@@ -374,6 +383,9 @@ $$\text{spill\_cost}(t) = \frac{\text{số lần dùng } t \;(\text{có trọng 
 🔁 **Thực hành.** k = 1 register. Ba temp `a, b, c` đôi một xung đột. Phải spill mấy temp?
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Số màu cần = kích thước clique (3 đỉnh đôi một kề nhau = 3 màu); thiếu register thì spill số temp dư ra bộ nhớ, ưu tiên temp có spill_cost thấp nhất.
+
 Cần 3 màu nhưng chỉ 1 register → phải spill 2 temp (giữ 1 trong register, 2 ra bộ nhớ). Chọn 2 temp có spill_cost thấp nhất.
 </details>
 

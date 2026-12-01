@@ -145,6 +145,9 @@ $L = \{$ `num`, `num + num`, `num * num`, `( num )`, `num + num * num`, ... $\}$
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Terminal = ký hiệu xuất hiện trong chuỗi cuối cùng, non-terminal = ký hiệu đứng vế trái luật. Kiểm tra chuỗi thuộc $L$ bằng cách dựng dẫn xuất từng bước từ start symbol.
+
+
 1. Terminal: `(`, `)`. Non-terminal: `S`. Start symbol: `S`. (`ε` không phải ký hiệu, nó là vế phải rỗng.)
 2. Có. `S → (S)S → ()S → ()(S)S → ()()S → ()()` (dùng `S→ε` cho các `S` còn lại). Sẽ thấy rõ ở mục dẫn xuất.
 </details>
@@ -236,6 +239,9 @@ Dùng grammar D. Một chuỗi token **hợp lệ** (∈ $L(G)$) khi tồn tại
 
 <details><summary>Đáp án</summary>
 
+**Hướng dẫn**: Mỗi bước dẫn xuất thay MỘT non-terminal bằng một vế phải của nó. Muốn chứng minh chuỗi KHÔNG hợp lệ: chỉ ra không luật nào sinh được hình dạng đó (hai E cạnh nhau cần luật E → E E).
+
+
 1. $E \Rightarrow (E) \Rightarrow (\text{num})$. Hai bước.
 2. **Không**. Không luật nào của $E$ sinh ra "hai biểu thức cạnh nhau không có toán tử ở giữa". Để có `num num` ta cần luật kiểu `E → E E`, mà grammar D không có.
 </details>
@@ -310,6 +316,9 @@ Grammar D `E → E + E | E * E | ( E ) | num` là **nhập nhằng**. Chuỗi `2
 1. Với grammar D, vẽ hai cây cho `num * num + num` và tính giá trị mỗi cây (dùng `5 * 2 + 3`).
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Dựng 2 cây bằng cách chọn toán tử đặt ở GỐC khác nhau (`+` trước hay `*` trước), rồi eval từng cây — hai giá trị khác nhau chứng tỏ nhập nhằng.
+
 
 Cây 1 (`+` ở gốc): `(5*2)+3 = 10+3 = 13`. Cây 2 (`*` ở gốc): `5*(2+3) = 5*5 = 25`. Hai giá trị → grammar D nhập nhằng. Đáp án "đúng" theo toán là 13.
 </details>
@@ -400,6 +409,9 @@ Cây phân tích **duy nhất**:
 1. Với grammar phân tầng, viết dẫn xuất cho `num * num + num` (dùng `2 * 3 + 4`) và xác nhận cây cho ra giá trị 10.
 
 <details><summary>Đáp án</summary>
+
+**Hướng dẫn**: Dẫn xuất theo tầng E → T → F: `+` chỉ sinh được ở tầng E, `*` ở tầng T → hình dạng cây bị ép đúng ưu tiên; eval cây để kiểm chứng.
+
 
 $E \Rightarrow E + T \Rightarrow T + T \Rightarrow (T*F) + T \Rightarrow (F*F)+T \Rightarrow (2*3) + T \Rightarrow (2*3)+F \Rightarrow 2*3+4$. Cây: `*` ở tầng `T` (gom `2*3=6`), rồi `+ 4 = 10`. ✓
 </details>

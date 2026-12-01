@@ -99,6 +99,8 @@ Có ba cách phổ biến để "làm cho code chạy". Mỗi cách trả lời 
 > 🔁 **Thực hành**
 > <details><summary>1. Python in ra kết quả ngay khi gõ lệnh — vậy nó "không compile"? Đúng/sai?</summary>
 >
+> **Hướng dẫn**: Phân biệt "không có bước build thủ công" với "không compile": soi pipeline CPython — source code đi qua bước biến đổi nào trước khi được thực thi?
+>
 > **Sai.** CPython vẫn compile source thành **bytecode** rồi mới thông dịch bytecode đó. Nó chỉ không ra mã máy native. "Không có bước build thủ công" ≠ "không compile gì".</details>
 > <details><summary>2. Chạy một script đúng 1 lần rồi thôi — compiled hay interpreted nhanh hơn về tổng thời gian?</summary>
 >
@@ -243,6 +245,8 @@ STORE x
 > 🔁 **Thực hành**
 > <details><summary>Trạm nào biến danh sách token thành cây? Trạm nào phát hiện "biến chưa khai báo"?</summary>
 >
+> **Hướng dẫn**: Gán mỗi việc theo loại thông tin nó cần: dựng cấu trúc từ token là việc của trạm cú pháp; "biến chưa khai báo" là vấn đề ý nghĩa, cần bảng ký hiệu.
+>
 > **Parser** dựng cây (AST) từ token. **Semantic Analysis** phát hiện "biến chưa khai báo" — vì đó là vấn đề *ý nghĩa*, không phải cú pháp.</details>
 
 > 📝 **Tóm tắt §3.** Source → **Lexer** (→ tokens) → **Parser** (→ AST) → **Semantic** (kiểm tra ý nghĩa) → **IR** (mã trung gian) → **Optimizer** (→ IR' gọn) → **CodeGen** (→ mã máy/bytecode) → máy chạy. Mỗi trạm đổi cách biểu diễn, không đổi ý nghĩa.
@@ -273,6 +277,8 @@ Pipeline ở §3 chia tự nhiên làm hai nửa, ranh giới là IR:
 
 > 🔁 **Thực hành**
 > <details><summary>Thêm ngôn ngữ Kotlin vào hệ thống đã có 5 ngôn ngữ và 6 máy đích, dùng IR chung. Phải viết thêm bao nhiêu thành phần?</summary>
+>
+> **Hướng dẫn**: Áp mô hình M front-end + N back-end qua IR chung: thêm một ngôn ngữ mới chỉ chạm phía nào? So M+N với M×N để thấy cái lợi.
 >
 > Chỉ **1** front-end (Kotlin → IR). Nó tự chạy trên cả 6 máy nhờ 6 back-end sẵn có. Không IR chung thì phải viết 6 bộ Kotlin→máy.</details>
 
@@ -451,6 +457,8 @@ gọi method trên giá trị null
 
 > 🔁 **Thực hành**
 > <details><summary>Phân loại 4 lỗi: (a) <code>print(x</code> thiếu ngoặc, (b) dùng biến <code>total</code> chưa gán, (c) <code>3 # 4</code> ký tự lạ, (d) chia cho số người dùng nhập = 0.</summary>
+>
+> **Hướng dẫn**: Gán mỗi lỗi cho trạm ĐẦU TIÊN có đủ thông tin phát hiện nó: ký tự lạ = lexical, sai cấu trúc = syntax, sai ý nghĩa = semantic, phụ thuộc input lúc chạy = runtime.
 >
 > (a) **syntax** (token đúng, thiếu `)`), (b) **semantic** (biến chưa khai báo), (c) **lexical** (`#` không là token — tùy ngôn ngữ), (d) **runtime** (chỉ biết khi chạy với input 0).</details>
 

@@ -129,6 +129,8 @@ Bốn entry trên minh hoạ: entry không chỉ cho biến mà cả **hàm** (l
 
 > 🔁 **Thực hành.** Có đoạn \`int total; total = total + 1;\`. Khi gặp \`total\` ở vế phải, compiler làm gì để biết \`total\` hợp lệ?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Mô phỏng bảng ký hiệu: khai báo = insert, sử dụng = lookup; xét tại thời điểm gặp vế phải, entry nào đã tồn tại trong bảng.
 > Gọi <code>lookup("total")</code> trên bảng ký hiệu. Vì dòng <code>int total;</code> đã thêm entry <code>"total" → {int, ...}</code>, lookup trả về thành công → hợp lệ, kiểu <code>int</code>. Nếu chưa từng khai báo, lookup trả "không tìm thấy" → báo lỗi <em>undefined variable</em>.
 > </details>
 
@@ -214,6 +216,8 @@ func f(p) {            // (B) p: local của f
 
 > 🔁 **Thực hành.** Trong ví dụ §3.3, nếu thêm \`print x;\` *ngay sau* \`func show()\` (ở global), nó in gì với lexical scope?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Áp lexical scope: điểm sử dụng chỉ nhìn thấy biến ở scope bao quanh NÓ VỀ MẶT VĂN BẢN — \`x = 99\` nằm trong hàm khác, không bao quanh điểm print này.
 > In <strong>10</strong>. Ở scope global chỉ có <code>x = 10</code>; biến <code>x = 99</code> nằm trong <code>test</code>, không bao quanh điểm <code>print</code> này về mặt văn bản → không nhìn thấy.
 > </details>
 
@@ -317,6 +321,8 @@ Lấy đoạn dài hơn để thấy \`x\` "đổi nghĩa" theo vị trí:
 
 > 🔁 **Thực hành.** Với \`{ let a=5; { let b=a; let a=9; print a; print b; } }\`, hai lệnh print in gì?
 > <details><summary>Đáp án</summary>
+>
+> **Hướng dẫn**: Xử lý từng khai báo THEO THỨ TỰ dòng: tại dòng \`let b = a\`, khối trong đã có \`a\` riêng chưa? Lookup leo từ scope trong cùng ra ngoài tại đúng thời điểm đó.
 > <code>let b = a</code>: lúc này khối trong <em>chưa</em> khai báo <code>a</code> riêng → lookup leo lên ngoài → <code>a = 5</code> → <code>b = 5</code>. Ngay sau đó <code>let a = 9</code> tạo <code>a</code> mới che ngoài. <code>print a</code> → <strong>9</strong> (a của khối trong). <code>print b</code> → <strong>5</strong> (b đã chốt giá trị 5). Thứ tự khai báo trong cùng khối có ý nghĩa!
 > </details>
 
